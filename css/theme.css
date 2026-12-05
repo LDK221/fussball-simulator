@@ -144,3 +144,11 @@ tr.dim td { opacity: .6; }
 #nav .cap { margin-top: 8px; }
 .mybox .kpis { display: flex; flex-wrap: wrap; gap: 8px; } .mybox .kpi { min-width: 74px; padding: 6px 10px; } .mybox .kpi b { font-size: 18px; }
 .mystat { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--mut); } .mystat b { color: var(--txt); }
+/* Ausbau 2 */
+span.no { display: inline-block; min-width: 20px; margin-right: 6px; color: var(--dim); font: 700 11px var(--bd); text-align: right; }
+table.cmp td { width: 33%; font-size: 15px; } table.cmp td.hl, .hl { color: var(--hl); }
+.achs { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ach { padding: 9px 11px; border: 1px solid var(--line); border-radius: var(--r); opacity: .45; display: flex; flex-direction: column; gap: 2px; } .ach span { font-size: 12px; color: var(--mut); } .ach i { font-style: normal; font-size: 11px; color: var(--hl); }
+.ach.on { opacity: 1; border-color: var(--hl); border-left-width: 3px; background: rgba(242,194,48,.06); }
+.drawbox { max-height: 55vh; overflow: auto; margin-top: 12px; } .drawrow { display: grid; grid-template-columns: 1fr 20px 1fr; gap: 8px; align-items: center; padding: 7px 8px; border-bottom: 1px solid var(--line); animation: drawin .35s ease; } .drawrow .l { justify-self: end; } .drawrow.me { background: rgba(242,194,48,.13); box-shadow: inset 3px 0 0 var(--hl); }
+@keyframes drawin { from { transform: translateY(-6px); } to { transform: none; } }

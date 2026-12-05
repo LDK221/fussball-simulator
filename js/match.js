@@ -32,6 +32,7 @@
     for (let f = 0; f < FORM.length; f++) {
       const F = FORM[f]; let s = 0;
       for (let k = 1; k < 4; k++) for (let i = 0; i < F[k - 1]; i++) s += by[k][i] ? by[k][i][0] : 38;
+      if (!peek && M.favF) s += M.favF(tid, f);
       if (s > bs) { bs = s; best = F; }
     }
     if (cu && FORM[cu.f]) best = FORM[cu.f];
@@ -93,8 +94,8 @@
     const RS = M.resume && M.resume.id === f.id ? M.resume : null, frac = RS ? Math.max(0, 93 - RS.t) / 93 : 1, t0 = RS ? Math.min(92, RS.t + 1) : 1;
     const hadv = f.n ? 0 : 1.7, dh = RS && RS.fm ? RS.fm[0] : R.gauss() * 2.1, da = RS && RS.fm ? RS.fm[1] : R.gauss() * 2.1; M.lastForm = [dh, da];
     let cupA = 0, cupB = 0; if (comp.cup && !f.n) { const d = A.att + A.def - B.att - B.def; if (d < -10) cupA = 1.6; } // Pokal: der Kleine wächst zu Hause über sich hinaus
-    let lh = BASE * Math.exp(SQ(FS.clamp(K * ((A.att + dh + hadv + cupA) - (B.def + da)), -1.7, 1.5)));
-    let la = BASE * Math.exp(SQ(FS.clamp(K * ((B.att + da + cupB) - (A.def + dh + hadv * 0.6 + cupA)), -1.7, 1.5)));
+    let lh = BASE * Math.exp(SQ(FS.clamp(K * ((A.att + dh + hadv + cupA) - (B.def + da)), -1.7, 1.5))) * (M.wxF ? M.wxF(f) : 1);
+    let la = BASE * Math.exp(SQ(FS.clamp(K * ((B.att + da + cupB) - (A.def + dh + hadv * 0.6 + cupA)), -1.7, 1.5))) * (M.wxF ? M.wxF(f) : 1);
     // Taktik des selbst geführten Teams: m = Ausrichtung (0 defensiv, 1 normal, 2 offensiv), s = Spielweise (0 ausgewogen, 1 Pressing, 2 Konter, 3 Ballbesitz)
     let cardX = [1, 1];
     [[A, B, 0], [B, A, 1]].forEach(x => { const tc = (x[0].cu && x[0].cu.tac) || (M.kiTac && x[1].cu && x[1].cu.tac && !x[0].virt ? M.kiTac(x[0], x[1], x[2], f) : null); if (!tc) return; /* Karriere: auch der Gegner wählt eine passende Taktik */ let own = 1, opp = 1; const stronger = x[0].att + x[0].def > x[1].att + x[1].def + 1.5, weaker = x[0].att + x[0].def < x[1].att + x[1].def - 1.5;
@@ -108,7 +109,7 @@
     [A, B].forEach((X, side) => {
       if (X.virt || !X.p.length) return;
       // Karten: höchstens zwei Gelbe je Spieler, die zweite ist Gelb-Rot; nach einem Platzverweis gibt es keine Karte mehr
-      const yc = {}, off = {}, ny = R.poisson(1.8 * frac * cardX[side]); if (RS) RS.ev.forEach(e => { if (e[2] !== side) return; if (e[1] === 'y') yc[e[3]] = e[0]; else if (e[1] === 'yr' || e[1] === 'r') off[e[3]] = 1; });
+      const yc = {}, off = {}, ny = R.poisson(1.8 * frac * cardX[side] * (M.refF ? M.refF(f) : 1)); if (RS) RS.ev.forEach(e => { if (e[2] !== side) return; if (e[1] === 'y') yc[e[3]] = e[0]; else if (e[1] === 'yr' || e[1] === 'r') off[e[3]] = 1; });
       for (let i = 0; i < ny; i++) {
         let p = R.weighted(X.p, q => off[q.id] ? 0 : CW[q.pos] * (yc[q.id] ? 0.25 : 1)); if (!p) break;
         if (yc[p.id]) { const m2 = Math.min(94, Math.max(RS ? t0 : 0, yc[p.id] + R.int(4, 40))); ev.push([m2, 'yr', side, p.id, 0]); off[p.id] = 1; if (!nat) { p.s[5]++; p.s[6]++; p.sus = 1; } }
@@ -148,7 +149,7 @@
     ev.sort((a, b) => a[0] - b[0]);
     if (M.keep || (comp.det || 0) >= 1 || nat || f.fin || comp.cup || comp.pof) f.ev = ev; // M.keep: einzeln angesehenes Spiel, immer mit allen Ereignissen
     // Noten und Statistik
-    const keep = M.keep || (comp.det || 0) >= 2 || nat || f.fin; if (keep) f.l = [[], []];
+    const keep = M.keep || (comp.det || 0) >= 2 || nat || f.fin; if (keep) { f.l = [[], []]; f.fm = [A.f ? A.f.join('-') : '', B.f ? B.f.join('-') : '']; }
     const res = f.hg > f.ag ? 1 : f.hg < f.ag ? -1 : 0;
     [A, B].forEach((X, side) => {
       if (X.virt) return;

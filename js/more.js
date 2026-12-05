@@ -40,7 +40,7 @@
     // Versprechen an einen unzufriedenen Spieler: mehr Einsätze in den nächsten Wochen
     Car.promise = function (pid) { const c = myClub(), p = S.pl[pid]; if (!c || !p || p.cl !== c.id || p.prom) return false; p.prom = { d: S.day, n: p.s[0] }; p.mo = Math.min(100, (p.mo == null ? 70 : p.mo) + 18); if (p.moW) { p.want = 0; delete p.moW; } return true; };
     const promCheck = function () { const c = myClub(), car = S.car; if (!c) return; c.sq.forEach(id => { const p = S.pl[id]; if (!p || !p.prom || S.day - p.prom.d < 50) return; const got = p.s[0] - (p.s[0] < p.prom.n ? 0 : p.prom.n); delete p.prom;
-      if (got >= 4 || p.inj > S.day) { p.mo = Math.min(100, (p.mo == null ? 70 : p.mo) + 6); FS.news('info', p.n + ' ist zufrieden: Du hast dein Versprechen gehalten (' + got + ' Einsätze).', 'career/kader'); }
+      if (got >= 4 || p.inj > S.day) { p.mo = Math.min(100, (p.mo == null ? 70 : p.mo) + 6); car.promOk = (car.promOk || 0) + 1; FS.news('info', p.n + ' ist zufrieden: Du hast dein Versprechen gehalten (' + got + ' Einsätze).', 'career/kader'); }
       else { p.mo = Math.max(0, (p.mo == null ? 70 : p.mo) - 28); car.conf = clamp((car.conf == null ? 60 : car.conf) - 2, 0, 100); FS.news('info', p.n + ' fühlt sich getäuscht: Du hast mehr Einsätze versprochen, er hat aber nur ' + got + ' bekommen.', 'career/kader', 1); } }); };
     { const o = Car.day2; Car.day2 = function () { if (o) o.apply(this, arguments); try { if (S.day % 5 === 0) promCheck(); } catch (e) {} }; }
 
@@ -147,7 +147,7 @@
     const i = h.indexOf('<section class="card "><h3>Eingreifen'); return i >= 0 ? h.slice(0, i) + card + h.slice(i) : h + card; } catch (e) { return h; } }; }
 
   // Saisonvorschau: eigener Reiter unter „Geschichte“ und Karte auf der Übersicht
-  const HT = [['rueckblick', 'Saisonrückblick'], ['vorschau', 'Saisonvorschau'], ['sieger', 'Titelträger'], ['ehrungen', 'Ballon d’Or & Ehrungen'], ['rekorde', 'Rekorde'], ['europa', 'Fünfjahreswertung'], ['news', 'Alle Meldungen']];
+  const HT = [['rueckblick', 'Saisonrückblick'], ['vorschau', 'Saisonvorschau'], ['sieger', 'Titelträger'], ['ehrungen', 'Ballon d’Or & Ehrungen'], ['ruhm', 'Ruhmeshalle'], ['rekorde', 'Rekorde'], ['europa', 'Fünfjahreswertung'], ['news', 'Alle Meldungen']];
   const pvBox = (lg, x, past) => { const c = S.comps[lg], hit = past && x.f.indexOf(x.w) >= 0, dn = past ? x.r.filter(t => x.d.indexOf(t) >= 0).length : 0;
     return '<section class="card flat"><div class="fxh" data-go="comp/' + lg + '"><span>' + esc(c ? c.n : lg) + '</span><span>›</span></div><div style="padding:10px 12px" class="small"><div><span class="mut">Favoriten:</span> ' + teams(x.f) + '</div><div style="margin-top:6px"><span class="mut">Abstiegskandidaten:</span> ' + teams(x.r) + '</div>' +
       (past ? '<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line)"><span class="mut">Meister wurde:</span> ' + U.team(x.w, 18) + ' ' + (hit ? '<span class="chk">✓ Tipp richtig</span>' : '<span class="cx-bad">✗ Überraschung</span>') + '<div class="mut" style="margin-top:4px">' + dn + ' von 3 Abstiegskandidaten landeten wirklich ganz unten.</div></div>' : '') + '</div></section>'; };

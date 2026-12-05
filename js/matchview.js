@@ -65,6 +65,7 @@
     const f = S.fx[fid]; if (!f) return; const comp = S.comps[f.c] || {}, rd = rdTxt(f, comp), me = myP(), mid = me ? me.id : -1;
     let h = '<div class="fxhd c" data-go="comp/' + esc(comp.id || '') + '">' + (U.clogo ? U.clogo(comp, 22) : '') + '<b>' + esc(comp.n || '') + '</b>' + (rd ? '<span>' + esc(rd) + '</span>' : '') + '<span>' + D.fmt(f.d) + '</span>' + (f.n ? '<span>neutraler Platz</span>' : '') + '</div>';
     h += '<div class="mscore"><div>' + U.crest(f.h, 64) + '<div class="tn" data-go="' + U.link(f.h) + '">' + esc(FS.tn(f.h)) + '</div></div><div><div class="big">' + (f.done ? f.hg + ' : ' + f.ag : '– : –') + '</div>' + (f.done && f.pk ? '<div class="mut">Elfmeterschießen ' + f.pk[0] + ':' + f.pk[1] + '</div>' : f.done && f.et ? '<div class="mut">nach Verlängerung</div>' : '') + (f.agg && f.done ? '<div class="mut small">Hinspiel ' + f.agg[0] + ':' + f.agg[1] + '</div>' : '') + '</div><div>' + U.crest(f.a, 64) + '<div class="tn" data-go="' + U.link(f.a) + '">' + esc(FS.tn(f.a)) + '</div></div></div>';
+    if (U.fxInfo) h += U.fxInfo(f);
     if (!f.done) { U.modal(U.prematch(f)); return; }
     const ev = f.ev || [], isG = k => k === 'g' || k === 'p' || k === 'o';
     // eigener Spieler: alles Wichtige auf einen Blick
@@ -92,12 +93,12 @@
     if (f.l) {
       const row = (id, note, sub) => { const p = S.pl[id], m = FS.mins(f, id) || {}; if (!p) return '';
         const mk = (m.g ? ' ' + lab('g sm', m.g > 1 ? m.g + ' Tore' : 'Tor') : '') + (m.a ? ' ' + lab('a sm', m.a > 1 ? m.a + ' Vorlagen' : 'Vorlage') : '') + (m.r ? ' <i class="cd r"></i>' : m.y ? ' <i class="cd y"></i>' : '') + (sub ? ' <span class="mut small"><span class="in">↑</span> ' + m.tin + '\'</span>' : '') + (m.tout >= 0 && !m.r ? ' <span class="mut small"><span class="out">↓</span> ' + m.tout + '\'</span>' : '');
-        return '<tr' + (id === mid ? ' class="me"' : '') + '><td class="mut" style="width:30px">' + FS.POS[p.pos] + '</td><td>' + U.pl(p) + mk + '</td><td class="n mut">' + (m.min ? m.min + '\'' : '') + '</td><td class="n b">' + U.note(note) + '</td></tr>'; };
-      const side = sd => { const l = f.l[sd], subIn = {}, nb = {}; ev.forEach(e => { if (e[1] === 's' && e[2] === sd) subIn[e[3]] = e[0]; }); const sb = (f.sb && f.sb[sd]) || []; for (let i = 0; i < sb.length; i += 2) nb[sb[i]] = sb[i + 1];
+        return '<tr' + (id === mid ? ' class="me"' : '') + '><td class="mut" style="width:30px">' + FS.POS[p.pos] + '</td><td>' + (p.no && typeof f.h === 'number' && (p.nc === f.h || p.nc === f.a) ? '<span class="no">' + p.no + '</span>' : '') + U.pl(p) + mk + '</td><td class="n mut">' + (m.min ? m.min + '\'' : '') + '</td><td class="n b">' + U.note(note) + '</td></tr>'; };
+      const side = sd => { const tid = sd ? f.a : f.h; if (FS.numbers && typeof tid === 'number' && S.clubs[tid]) FS.numbers(S.clubs[tid]); const l = f.l[sd], subIn = {}, nb = {}; ev.forEach(e => { if (e[1] === 's' && e[2] === sd) subIn[e[3]] = e[0]; }); const sb = (f.sb && f.sb[sd]) || []; for (let i = 0; i < sb.length; i += 2) nb[sb[i]] = sb[i + 1];
         let o = '', b = ''; for (let i = 0; i < l.length; i += 2) { if (subIn[l[i]] != null) nb[l[i]] = l[i + 1]; else o += row(l[i], l[i + 1], 0); }
         Object.keys(subIn).sort((x, y) => subIn[x] - subIn[y]).forEach(id => { b += row(+id, nb[id] || 0, 1); });
         return '<table><tbody>' + o + (b ? '<tr class="sbh"><td colspan="4">Eingewechselt</td></tr>' + b : '') + '</tbody></table>'; };
-      h += '<div class="grid g2e mt"><div class="card flat"><div class="fxh">' + esc(FS.tn(f.h)) + '<span>Min. · Note</span></div>' + side(0) + '</div><div class="card flat"><div class="fxh">' + esc(FS.tn(f.a)) + '<span>Min. · Note</span></div>' + side(1) + '</div></div>';
+      h += '<div class="grid g2e mt"><div class="card flat"><div class="fxh">' + esc(FS.tn(f.h)) + (f.fm && f.fm[0] ? ' <span class="mut" style="font-weight:400">' + f.fm[0] + '</span>' : '') + '<span>Min. · Note</span></div>' + side(0) + '</div><div class="card flat"><div class="fxh">' + esc(FS.tn(f.a)) + (f.fm && f.fm[1] ? ' <span class="mut" style="font-weight:400">' + f.fm[1] + '</span>' : '') + '<span>Min. · Note</span></div>' + side(1) + '</div></div>';
     }
     U.modal(h);
   };

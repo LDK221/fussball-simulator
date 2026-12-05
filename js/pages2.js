@@ -100,7 +100,7 @@
   const awardRow = (x, i) => '<tr>' + (i != null ? '<td class="c mut">' + (i + 1) + '</td>' : '') + '<td class="nw">' + U.flag(x[3]) + ' ' + (S.pl[x[2]] ? U.pname(x[2]) : esc(x[0])) + '</td><td class="mut small">' + esc(x[1] || '') + '</td><td class="n nw">' + (x[4] != null ? x[4] + ' Tore' : '') + '</td><td class="n mut nw">' + (x[5] != null ? x[5] + ' Vorl.' : '') + '</td></tr>';
   U.pages.history = function (tab, arg) {
     tab = tab || ((S.review || []).length ? 'rueckblick' : 'sieger');
-    let h = '<h1>Geschichte</h1>' + U.tabs('history', [['rueckblick', 'Saisonrückblick'], ['vorschau', 'Saisonvorschau'], ['sieger', 'Titelträger'], ['ehrungen', 'Ballon d’Or & Ehrungen'], ['rekorde', 'Rekorde'], ['europa', 'Fünfjahreswertung'], ['news', 'Alle Meldungen']], tab);
+    let h = '<h1>Geschichte</h1>' + U.tabs('history', [['rueckblick', 'Saisonrückblick'], ['vorschau', 'Saisonvorschau'], ['sieger', 'Titelträger'], ['ehrungen', 'Ballon d’Or & Ehrungen'], ['ruhm', 'Ruhmeshalle'], ['rekorde', 'Rekorde'], ['europa', 'Fünfjahreswertung'], ['news', 'Alle Meldungen']], tab);
     if (tab === 'rueckblick') return h + U.review(arg);
     if (tab === 'sieger') {
       const keys = Object.keys(S.hist).filter(k => ['BDO', 'GB', 'XI', 'GS'].indexOf(k) < 0 && S.hist[k].length);
