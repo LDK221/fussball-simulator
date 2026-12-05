@@ -163,3 +163,8 @@ table.cmp td { width: 33%; font-size: 15px; } table.cmp td.hl, .hl { color: var(
 @media (max-width: 640px) { .paper h1 { font-size: 25px; } .pfx { font-size: 14px; } }
 /* Ausbau 4 */
 details.oppxi { margin-top: 6px; } details.oppxi summary { cursor: pointer; color: var(--hl); font-size: 13px; } details.oppxi div { margin-top: 6px; line-height: 1.7; }
+/* Ausbau 5: Kästen zuklappen, Zu tun, Hilfe */
+section.card.fold > h3 { cursor: pointer; user-select: none; display: flex; align-items: center; gap: 8px; } section.card.fold > h3::after { content: '–'; margin-left: auto; color: var(--hl); font-weight: 700; } section.card.fold.shut > h3::after { content: '+'; }
+section.card.fold.shut > h3 { margin-bottom: 0; } section.card.fold.shut > *:not(h3) { display: none !important; }
+.todo-i { display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; border-left: 3px solid var(--hl); background: rgba(242,194,48,.06); margin-bottom: 6px; cursor: pointer; border-radius: 0 var(--r) var(--r) 0; } .todo-i:last-child { margin-bottom: 0; }
+details.fold2 > summary { cursor: pointer; font-weight: 700; } details.fold2 { overflow-x: auto; }

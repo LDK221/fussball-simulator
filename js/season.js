@@ -266,7 +266,7 @@
         if (p.pk >= 84) rv.ret.push([p.n, age, p.pk, p.id, p.nat]);
         if (c) { const x = c.sq.indexOf(p.id); if (x >= 0) c.sq.splice(x, 1); }
         if (p.pk >= 87) FS.news('info', p.n + ' beendet mit ' + age + ' Jahren seine Karriere.', 'player/' + p.id, p.pk >= 90 ? 1 : 0);
-        if (p.pk >= 78 && R.rnd() < 0.22) S.coaches.push({ n: p.n, r: FS.clamp(Math.round(52 + (p.pk - 75) * 0.8 + R.gauss() * 6), 45, 88), y: 0 });
+        if (p.pk >= 78 && R.rnd() < 0.22) S.coaches.push({ n: p.n, r: FS.clamp(Math.round(52 + (p.pk - 75) * 0.8 + R.gauss() * 6), 45, 88), y: 0, ex: [p.id, Math.round(p.pk)] }); /* ex: war früher Spieler */
         if (G.notable(p) || (S.car && S.car.pid === p.id)) { p.ret = Ey; p.lc = p.cl; p.cl = 0; } else delete S.pl[id];
         continue;
       }

@@ -12,7 +12,7 @@
   N.players = code => N.index()[code] || [];
   N.select = function (code) {
     const n = S.nats[code], Q = [3, 8, 7, 5], by = [[], [], [], []], y = D.p(S.day).y;
-    N.players(code).forEach(p => { if (p.inj > S.day + 4 || y - p.by < 16) return; by[p.pos].push(p); });
+    N.players(code).forEach(p => { if (p.inj > S.day + 4 || y - p.by < 16 || p.nq) return; /* p.nq: aus dem Nationalteam zurückgetreten */ by[p.pos].push(p); });
     const sq = [], rest = [];
     for (let k = 0; k < 4; k++) { by[k].sort((a, b) => (b.r + Math.min(b.i[0], 40) * 0.02) - (a.r + Math.min(a.i[0], 40) * 0.02)); by[k].forEach((p, i) => (i < Q[k] ? sq : rest).push(p)); }
     rest.sort((a, b) => b.r - a.r); rest.slice(0, 3).forEach(p => { if (p.pos > 0) sq.push(p); });

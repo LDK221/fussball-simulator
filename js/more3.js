@@ -92,7 +92,7 @@
     const r = o.apply(this, arguments);
     try { for (const t in tk) { const c = S.clubs[t]; if (c) { const inc = r1(tk[t] * 4 / 1e6); c.bud += inc; if (c.fin) c.fin.tk = inc; } }
       if (aw) { const L = S.lgaw || (S.lgaw = {}); Object.keys(aw).forEach(lg => { (L[lg] || (L[lg] = [])).push(aw[lg]); if (L[lg].length > 25) L[lg].shift(); const x = aw[lg], ml = me && me.cl && S.clubs[me.cl] ? S.clubs[me.cl].lg : null; if (x.g && (lg === 'GER1' || lg === ml || (me && x.g[0] === me.id))) FS.news('aw', (me && x.g[0] === me.id ? 'Du bist' : x.g[1] + ' ist') + ' Torschützenkönig der ' + x.n + ' ' + FS.seasonName(Y) + ' (' + x.g[3] + ' Tore).', 'comp/' + lg, me && x.g[0] === me.id ? 1 : 0); }); }
-      if (me && me.ret && !wasRet) { const l = FS.fame ? FS.fame(200) : [], i = l.findIndex(x => x[1].id === me.id); FS.news('aw', 'Abschied: ' + me.n + ' beendet seine Karriere nach ' + G.apps(me) + ' Spielen und ' + G.goals(me) + ' Toren..' + (i >= 0 ? ' In der Ruhmeshalle steht er auf Platz ' + (i + 1) + '.' : ''), 'history/ruhm', 1); }
+      if (me && me.ret && !wasRet) { const l = FS.fame ? FS.fame(200) : [], i = l.findIndex(x => x[1].id === me.id); FS.news('aw', 'Abschied: ' + me.n + ' beendet seine Karriere nach ' + G.apps(me) + ' Spielen und ' + G.goals(me) + ' Toren.' + (i >= 0 ? ' In der Ruhmeshalle steht er auf Platz ' + (i + 1) + '.' : ''), 'history/ruhm', 1); }
       FS.shrink(); } catch (e) { if (typeof console !== 'undefined') console.error(e); }
     return r; }; }
 
