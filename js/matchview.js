@@ -71,8 +71,9 @@
     if (me && (f.h === me.cl || f.a === me.cl || f.h === me.nat || f.a === me.nat)) {
       const m = FS.mins(f, mid);
       if (m) { const txt = m.r ? 'In der ' + m.tout + '. Minute vom Platz gestellt' : m.min === 0 ? (me.inj > f.d ? 'Verletzt – nicht dabei' : 'Nicht eingesetzt – der Trainer hat andere gebracht') : m.st ? (m.tout >= 0 ? 'Startelf · in der ' + m.tout + '. Minute ausgewechselt' : 'Startelf · durchgespielt') : 'In der ' + m.tin + '. Minute eingewechselt' + (m.tout >= 0 ? ' · in der ' + m.tout + '. wieder raus' : '');
-        h += '<div class="mybox"><div class="row">' + U.face(me, 44) + '<div><div class="cap">Dein Spiel</div><div class="b">' + esc(me.n) + '</div><div class="mut small">' + txt + '</div></div></div>' + (m.min ? '<div class="kpis">' + kpi(m.min, 'Minuten') + kpi(m.g, m.g === 1 ? 'Tor' : 'Tore') + kpi(m.a, m.a === 1 ? 'Vorlage' : 'Vorlagen') + kpi(m.n ? U.note(m.n) : '–', 'Note') + '</div>' : '') + '</div>'; }
+        h += '<div class="mybox"><div class="row">' + U.face(me, 44) + '<div><div class="cap">Dein Spiel</div><div class="b">' + esc(me.n) + '</div><div class="mut small">' + txt + '</div></div></div>' + (m.min ? '<div class="kpis">' + kpi(m.min, 'Minuten') + kpi(m.g, m.g === 1 ? 'Tor' : 'Tore') + kpi(m.a, m.a === 1 ? 'Vorlage' : 'Vorlagen') + kpi(m.n ? U.note(m.n) : '–', 'Note') + '</div>' : '') + (Car.myStats ? Car.myStats(f) : '') + '</div>'; }
     }
+    if (Car.verdict) h += Car.verdict(f);
     if (ev.length) {
       const tot = [0, 0]; ev.forEach(e => { if (isG(e[1])) tot[e[2]]++; }); const okSc = tot[0] === f.hg && tot[1] === f.ag, sc = [0, 0], many = ev.length >= 40;
       h += '<div class="evs">' + ev.filter(e => e[1] !== 'y' || !many || e[3] === mid).map(e => {

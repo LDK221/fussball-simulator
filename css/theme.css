@@ -143,3 +143,4 @@ tr.dim td { opacity: .6; }
 .worldtag { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; padding: 8px 12px; margin-bottom: 14px; font-size: 13px; border: 1px solid var(--line2); border-left: 3px solid var(--hl); border-radius: var(--r); background: var(--card); }
 #nav .cap { margin-top: 8px; }
 .mybox .kpis { display: flex; flex-wrap: wrap; gap: 8px; } .mybox .kpi { min-width: 74px; padding: 6px 10px; } .mybox .kpi b { font-size: 18px; }
+.mystat { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--mut); } .mystat b { color: var(--txt); }
