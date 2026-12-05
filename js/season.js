@@ -245,7 +245,7 @@
     Object.values(S.clubs).forEach(c => {
       if (c.mv > 0) c.rep = Math.min(97, c.rep + 1); else if (c.mv < 0) c.rep = Math.max(40, c.rep - 1.5);
       const inc = FS.budget(c.rep) * MONEY(c.lg) + (c.prize || 0); c.prize = 0;
-      c.bud = Math.min(c.bud * 0.72 + inc, inc * 3 + 40); /* nicht ausgegebenes Geld bleibt nur zum Teil – sonst werden die Kassen über die Jahre immer voller */
+      c.bud = Math.min(c.bud * 0.6 + inc, inc * 2.5 + 30); /* nicht ausgegebenes Geld bleibt nur zum Teil – sonst werden die Kassen über die Jahre immer voller */
       c.yth = FS.clamp(c.yth + R.gauss() * 1.5 + (c.rep - 8 - c.yth) * 0.05, 30, 95);
       const big = W.L[c.lg] && W.L[c.lg].tier <= 2;
       if (big && R.rnd() < 0.012) { const add = R.int(80, 240); c.bud += add; c.rep = Math.min(97, c.rep + 3); c.inv = Ey; FS.news('info', 'Ein Investor steigt bei ' + c.n + ' ein und stellt ' + add + ' Mio. € für Transfers bereit.', 'club/' + c.id, c.rep > 72 ? 1 : 0); }
@@ -266,12 +266,12 @@
         if (p.pk >= 84) rv.ret.push([p.n, age, p.pk, p.id, p.nat]);
         if (c) { const x = c.sq.indexOf(p.id); if (x >= 0) c.sq.splice(x, 1); }
         if (p.pk >= 87) FS.news('info', p.n + ' beendet mit ' + age + ' Jahren seine Karriere.', 'player/' + p.id, p.pk >= 90 ? 1 : 0);
-        if (p.pk >= 78 && R.rnd() < 0.22) S.coaches.push({ n: p.n, r: FS.clamp(Math.round(52 + (p.pk - 75) * 0.8 + R.gauss() * 6), 45, 88), y: 0, ex: [p.id, Math.round(p.pk)] }); /* ex: war früher Spieler */
+        if (p.pk >= 78 && R.rnd() < 0.22) S.coaches.push({ n: p.n, r: FS.clamp(Math.round(52 + (p.pk - 75) * 0.8 + R.gauss() * 6), 45, 88), y: 0, ex: [p.id, Math.round(p.pk)], by: p.by, st: 1, yt: 1 }); /* ex: war früher Spieler */
         if (G.notable(p) || (S.car && S.car.pid === p.id)) { p.ret = Ey; p.lc = p.cl; p.cl = 0; } else delete S.pl[id];
         continue;
       }
       if (c && p.con <= Ey) {
-        const keep = p.r >= c.lvl - 9 || (age <= 23 && p.pot >= c.lvl - 3);
+        const keep = p.r >= c.lvl - 9 || (age <= 23 && p.pot >= c.lvl - 3) || (G.KEEPSQ && age <= 33 && c.sq.length <= G.KEEPSQ && p.r >= c.lvl - 14); /* kleiner Kader: der Verein behält auch schwächere, erfahrene Spieler */
         const own = S.car && S.car.pid === p.id;
         if (own && keep && !p.want) { p.con = Ey + 2; S.car.note = 'Dein Vertrag bei ' + c.n + ' wurde um zwei Jahre verlängert.'; FS.news('tr', p.n + ' bleibt bei ' + c.n + ': Der Vertrag wurde bis ' + (Ey + 2) + ' verlängert. Wenn du weg willst, äußere einen Wechselwunsch.', 'career', 1); } /* Karriere: ohne Wechselwunsch verlängert der Verein von allein – sonst stünde dein Spieler plötzlich ohne Verein da */
         else if (keep && !own && p.nr !== Ey && R.rnd() < 0.92) p.con = Ey + R.int(1, 4);

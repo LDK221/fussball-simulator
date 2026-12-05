@@ -168,3 +168,8 @@ section.card.fold > h3 { cursor: pointer; user-select: none; display: flex; alig
 section.card.fold.shut > h3 { margin-bottom: 0; } section.card.fold.shut > *:not(h3) { display: none !important; }
 .todo-i { display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; border-left: 3px solid var(--hl); background: rgba(242,194,48,.06); margin-bottom: 6px; cursor: pointer; border-radius: 0 var(--r) var(--r) 0; } .todo-i:last-child { margin-bottom: 0; }
 details.fold2 > summary { cursor: pointer; font-weight: 700; } details.fold2 { overflow-x: auto; }
+/* Ausbau 6: Zurück-Leiste, Hilfe am Kasten */
+.crumb { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 13px; flex-wrap: wrap; }
+button.qm { width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--line2, #3a4048); background: transparent; color: var(--mut, #9aa3ad); font-size: 12px; font-weight: 700; cursor: pointer; padding: 0; margin-left: 8px; line-height: 1; flex: none; } button.qm:hover { color: var(--hl); border-color: var(--hl); }
+section.card.fold > h3 button.qm { order: 2; margin-left: auto; } section.card.fold > h3::after { order: 3; margin-left: 8px; }
+.qhint { border-left: 3px solid var(--hl); padding: 6px 10px; margin: 0 0 10px; font-size: 13px; color: var(--mut, #9aa3ad); background: rgba(242,194,48,.05); }
