@@ -83,7 +83,7 @@
         else if (k === 'y') { tag = '<i class="cd y"></i>'; who = U.pname(e[3]) + ' <span class="mut small">Gelb</span>'; }
         else if (k === 'yr') { tag = '<i class="cd y"></i><i class="cd r"></i>'; who = U.pname(e[3]) + ' <span class="mut small">Gelb-Rot</span>'; }
         else if (k === 'r') { tag = '<i class="cd r"></i>'; who = U.pname(e[3]) + ' <span class="mut small">Rot</span>'; }
-        else if (k === 'i') { tag = lab('i', 'Verletzt'); who = U.pname(e[3]); }
+        else if (k === 'i') { tag = lab('i', 'Verletzt'); who = U.pname(e[3]) + (FS.injName && e[4] ? ' <span class="mut small">' + FS.injName(e[4], e[3]) + ' · ' + FS.injLen(e[4]) + ' Pause</span>' : ''); }
         else { tag = lab('s', 'Wechsel'); who = '<span class="in">↑</span> ' + U.pname(e[3]) + (S.pl[e[4]] ? ' <span class="mut small"><span class="out">↓</span> ' + esc(S.pl[e[4]].n) + '</span>' : ''); }
         const c = mine ? ' me' : '';
         return '<div class="l' + c + '">' + (sd === 0 ? who + ' ' + tag : '') + '</div><div class="m' + c + '">' + e[0] + '\'</div><div class="' + c + '">' + (sd === 1 ? tag + ' ' + who : '') + '</div>';

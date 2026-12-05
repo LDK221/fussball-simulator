@@ -92,7 +92,7 @@
     if (!nat) { const dd = M.now || S.day; A.p.forEach(p => { p.ls = dd; }); B.p.forEach(p => { p.ls = dd; }); }
     // Fortsetzung nach einem Eingriff des Trainers: alles bis Minute RS.t steht fest, nur der Rest wird neu gespielt
     const RS = M.resume && M.resume.id === f.id ? M.resume : null, frac = RS ? Math.max(0, 93 - RS.t) / 93 : 1, t0 = RS ? Math.min(92, RS.t + 1) : 1;
-    const hadv = f.n ? 0 : 1.7, dh = RS && RS.fm ? RS.fm[0] : R.gauss() * 2.1, da = RS && RS.fm ? RS.fm[1] : R.gauss() * 2.1; M.lastForm = [dh, da];
+    const hadv = f.n ? 0 : 1.7 + (M.hadvX ? M.hadvX(f) : 0), dh = RS && RS.fm ? RS.fm[0] : R.gauss() * 2.1, da = RS && RS.fm ? RS.fm[1] : R.gauss() * 2.1; M.lastForm = [dh, da];
     let cupA = 0, cupB = 0; if (comp.cup && !f.n) { const d = A.att + A.def - B.att - B.def; if (d < -10) cupA = 1.6; } // Pokal: der Kleine wächst zu Hause über sich hinaus
     let lh = BASE * Math.exp(SQ(FS.clamp(K * ((A.att + dh + hadv + cupA) - (B.def + da)), -1.7, 1.5))) * (M.wxF ? M.wxF(f) : 1);
     let la = BASE * Math.exp(SQ(FS.clamp(K * ((B.att + da + cupB) - (A.def + dh + hadv * 0.6 + cupA)), -1.7, 1.5))) * (M.wxF ? M.wxF(f) : 1);

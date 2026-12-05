@@ -245,7 +245,7 @@
     Object.values(S.clubs).forEach(c => {
       if (c.mv > 0) c.rep = Math.min(97, c.rep + 1); else if (c.mv < 0) c.rep = Math.max(40, c.rep - 1.5);
       const inc = FS.budget(c.rep) * MONEY(c.lg) + (c.prize || 0); c.prize = 0;
-      c.bud = Math.min(c.bud * 0.9 + inc, inc * 4 + 40);
+      c.bud = Math.min(c.bud * 0.72 + inc, inc * 3 + 40); /* nicht ausgegebenes Geld bleibt nur zum Teil – sonst werden die Kassen über die Jahre immer voller */
       c.yth = FS.clamp(c.yth + R.gauss() * 1.5 + (c.rep - 8 - c.yth) * 0.05, 30, 95);
       const big = W.L[c.lg] && W.L[c.lg].tier <= 2;
       if (big && R.rnd() < 0.012) { const add = R.int(80, 240); c.bud += add; c.rep = Math.min(97, c.rep + 3); c.inv = Ey; FS.news('info', 'Ein Investor steigt bei ' + c.n + ' ein und stellt ' + add + ' Mio. € für Transfers bereit.', 'club/' + c.id, c.rep > 72 ? 1 : 0); }

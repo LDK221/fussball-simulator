@@ -35,7 +35,7 @@
     need.forEach(p => { let n = 0; for (let i = 0; i < PREF[p.pos].length; i++) if (!used[PREF[p.pos][i]]) { n = PREF[p.pos][i]; break; } if (!n) for (n = 37; used[n]; n++); p.no = n; p.nc = c.id; used[n] = p.id; }); return used; };
 
   // ---------- Gehälter ----------
-  FS.wage = function (p, c) { const a = age(p); return r1(Math.max(0.05, 0.12 * Math.exp((p.r - 60) * 0.17) * (a <= 21 ? 0.65 : a >= 32 ? 1.1 : 1) * (c ? 1 + (c.rep - 75) * 0.012 : 1))); };
+  FS.wage = function (p, c) { const a = age(p); return r1(Math.max(0.05, 0.12 * Math.exp((p.r - 60) * 0.17) * (a <= 21 ? 0.65 : a >= 32 ? 1.1 : 1) * (c ? 1 + (c.rep - 75) * 0.012 : 1) * (p.wf || 1))); };
   FS.wages = c => r1(c.sq.reduce((s, id) => s + (S.pl[id] ? FS.wage(S.pl[id]) : 0), 0));
   FS.wageCap = function (c) { const car = S.car; if (car && car.club === c.id) { if (!car.wc || car.wc.y !== S.year || car.wc.c !== c.id) car.wc = { y: S.year, c: c.id, v: r1(Math.max(FS.wages(c) * 1.1, 19 * 0.12 * Math.exp((c.lvl - 60) * 0.17))) }; return car.wc.v; } return r1(Math.max(FS.wages(c) * 1.1, 19 * 0.12 * Math.exp((c.lvl - 60) * 0.17))); };
 

@@ -272,8 +272,8 @@
     if (!T._clubs) T.pools(); const cur = p.cl ? S.clubs[p.cl] : null, kp = cur && p.r >= cur.lvl + 1.5; let best = null, bs = -1e9, bfee = 0;
     for (let i = 0; i < 90; i++) {
       const d = R.pick(T._clubs); if (!d || d.id === p.cl || d.sq.length >= 30 || d.lvl < p.r - 8 || d.lvl > p.r + 5 || car.off.some(o => o.c === d.id)) continue;
-      if (cur && kp && d.rep < cur.rep + 2 && !p.want && !cur.crisis) continue;
-      const fee = cur ? FS.val(p) * (1.1 + (kp ? 0.45 : 0) + R.rnd() * 0.3) * (p.con <= S.year + 1 ? 0.75 : 1) * (p.want ? 0.8 : 1) : 0; if (fee > d.bud) continue; /* mit Wechselwunsch lässt dich der Verein günstiger gehen */
+      if (cur && kp && d.rep < cur.rep + 2 && !p.want && !cur.crisis && !p.rc) continue;
+      let fee = cur ? FS.val(p) * (1.1 + (kp ? 0.45 : 0) + R.rnd() * 0.3) * (p.con <= S.year + 1 ? 0.75 : 1) * (p.want ? 0.8 : 1) : 0; if (p.rc && fee > p.rc) fee = p.rc; /* Ausstiegsklausel */ if (fee > d.bud) continue; /* mit Wechselwunsch lässt dich der Verein günstiger gehen */
       const sc = d.rep + R.gauss() * 4; if (sc > bs) { bs = sc; best = d; bfee = fee; }
     }
     if (!best) return;
@@ -323,7 +323,7 @@
       else if (k === 'reset') { iv.on = st.on.slice(); iv.subs = []; iv.sel = 0; }
       else if (k === 'cancel') { back(); return; }
       else if (k === 'go') {
-        if (!iv.subs.length && iv.tac.m === tac0.m && iv.tac.s === tac0.s) { back(); return; }
+        if (!iv.subs.length && iv.tac.m === tac0.m && iv.tac.s === tac0.s && !Car._talkNew) { back(); return; } Car._talkNew = 0;
         const keep = Car._snap; try { Car.replay(fid, t, { ids: iv.on, subs: iv.subs, tac: iv.tac, co: iv.co }); S.car.coSub = iv.co ? 1 : 0; } catch (x) { console.error(x); U.toast('Fehler: ' + x.message); return; }
         FS.Store.save(); U.render(true); Car._snap = keep; U.live(fid, { own: own, from: t }); return;
       }
