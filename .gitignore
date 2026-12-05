@@ -1,0 +1,7 @@
+# Nur die Seite selbst wird veröffentlicht – keine Spielstände, keine Werkzeuge
+saves/
+.claude/
+tools/
+test/
+server.js
+veroeffentlichen.cmd

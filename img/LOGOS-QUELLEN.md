@@ -1,0 +1,800 @@
+# Quellen der Vereinswappen
+
+Die Wappen stammen aus Wikipedia. Sie sind geschützte Marken der jeweiligen Vereine und hier nur für den privaten Gebrauch auf dem eigenen Rechner gedacht. Bitte die Seite mit diesen Wappen nicht veröffentlichen oder weitergeben.
+
+- FC Augsburg – https://en.wikipedia.org/wiki/File:FC_Augsburg_logo.svg
+- 1. FC Union Berlin – https://en.wikipedia.org/wiki/File:1._FC_Union_Berlin_Logo.svg
+- Werder Bremen – https://en.wikipedia.org/wiki/File:SV-Werder-Bremen-Logo.svg
+- Borussia Dortmund – https://en.wikipedia.org/wiki/File:Borussia_Dortmund_logo.svg
+- SV Elversberg – https://en.wikipedia.org/wiki/File:SV_Elversberg_Logo_2021.svg
+- Eintracht Frankfurt – https://en.wikipedia.org/wiki/File:Eintracht_Frankfurt_crest.svg
+- SC Freiburg – https://en.wikipedia.org/wiki/File:SC_Freiburg_logo.svg
+- Hamburger SV – https://en.wikipedia.org/wiki/File:HSV-Logo.svg
+- TSG Hoffenheim – https://en.wikipedia.org/wiki/File:Logo_TSG_Hoffenheim.svg
+- 1. FC Köln – https://en.wikipedia.org/wiki/File:Wappen_1_FC_Koeln.svg
+- RB Leipzig – https://en.wikipedia.org/wiki/File:RB_Leipzig_2014_logo.svg
+- Bayer Leverkusen – https://en.wikipedia.org/wiki/File:Bayer_04_Leverkusen_logo.svg
+- 1. FSV Mainz 05 – https://en.wikipedia.org/wiki/File:1._FSV_Mainz_05_logo.svg
+- Bayern München – https://en.wikipedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg
+- Borussia Mönchengladbach – https://en.wikipedia.org/wiki/File:Borussia_M%C3%B6nchengladbach_logo.svg
+- SC Paderborn 07 – https://en.wikipedia.org/wiki/File:SC_Paderborn_07_Logo_new.svg
+- FC Schalke 04 – https://en.wikipedia.org/wiki/File:FC_Schalke_04_Logo.svg
+- VfB Stuttgart – https://en.wikipedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg
+- Hertha BSC – https://en.wikipedia.org/wiki/File:Hertha_BSC_Logo_2012.svg
+- Arminia Bielefeld – https://en.wikipedia.org/wiki/File:Arminia_Bielefeld_crest.svg
+- VfL Bochum – https://en.wikipedia.org/wiki/File:VfL_Bochum_logo.svg
+- Eintracht Braunschweig – https://en.wikipedia.org/wiki/File:Eintracht_Braunschweig_logo.svg
+- Energie Cottbus – https://en.wikipedia.org/wiki/File:Logo_Energie_Cottbus.svg
+- SV Darmstadt 98 – https://en.wikipedia.org/wiki/File:SV_Darmstadt_98_logo.svg
+- Dynamo Dresden – https://en.wikipedia.org/wiki/File:Dynamo_Dresden_crest.svg
+- SpVgg Greuther Fürth – https://en.wikipedia.org/wiki/File:SpVgg_Greuther_F%C3%BCrth_logo_(2017).svg
+- Hannover 96 – https://en.wikipedia.org/wiki/File:Hannover_96_Logo.svg
+- 1. FC Heidenheim – https://en.wikipedia.org/wiki/File:1._FC_Heidenheim_1846.svg
+- 1. FC Kaiserslautern – https://en.wikipedia.org/wiki/File:Logo_1_FC_Kaiserslautern.svg
+- Karlsruher – https://en.wikipedia.org/wiki/File:Karlsruher_SC_Logo_2.svg
+- Holstein Kiel – https://en.wikipedia.org/wiki/File:Holstein_Kiel_Logo.svg
+- 1. FC Magdeburg – https://en.wikipedia.org/wiki/File:1._FC_Magdeburg.svg
+- 1. FC Nürnberg – https://en.wikipedia.org/wiki/File:1._FC_N%C3%BCrnberg_logo.svg
+- VfL Osnabrück – https://en.wikipedia.org/wiki/File:VfL_Osnabrueck_Logo_2021%E2%80%93.svg
+- FC St. Pauli – https://en.wikipedia.org/wiki/File:FC_St._Pauli_logo_(2018).svg
+- VfL Wolfsburg – https://en.wikipedia.org/wiki/File:VfL_Wolfsburg_logo_2026.svg
+- Alemannia Aachen – https://en.wikipedia.org/wiki/File:Alemannia_Aachen_2010.svg
+- MSV Duisburg – https://en.wikipedia.org/wiki/File:Msv_duisburg(new).svg
+- Fortuna Düsseldorf – https://en.wikipedia.org/wiki/File:Fortuna_D%C3%BCsseldorf.svg
+- Rot-Weiss Essen – https://en.wikipedia.org/wiki/File:Logo_of_Rot-Weiss_Essen.svg
+- TSV Havelse – https://en.wikipedia.org/wiki/File:TSV_Havelse_logo.svg
+- Sonnenhof Großaspach – https://en.wikipedia.org/wiki/File:SG_Sonnenhof_Gro%C3%9Faspach_logo.svg
+- TSG Hoffenheim II – https://en.wikipedia.org/wiki/File:Logo_TSG_Hoffenheim.svg
+- FC Ingolstadt – https://en.wikipedia.org/wiki/File:FC_Ingolstadt_04_logo.svg
+- Fortuna Köln – https://en.wikipedia.org/wiki/File:SC_Fortuna_Koeln_Logo_since_2019.svg
+- Viktoria Köln – https://en.wikipedia.org/wiki/File:Logo_FC_Viktoria_K%C3%B6ln.svg
+- Waldhof Mannheim – https://en.wikipedia.org/wiki/File:Svwaldhof.svg
+- SV Meppen – https://en.wikipedia.org/wiki/File:SV_Meppen_Logo_2022.svg
+- Preußen Münster – https://en.wikipedia.org/wiki/File:SC_Preu%C3%9Fen_M%C3%BCnster_logo_(2018).svg
+- Jahn Regensburg – https://en.wikipedia.org/wiki/File:Jahn_Regensburg_logo2014.svg
+- Hansa Rostock – https://en.wikipedia.org/wiki/File:F.C._Hansa_Rostock_Logo.svg
+- 1. FC Saarbrücken – https://en.wikipedia.org/wiki/File:1_FC_Saarbrucken_crest.svg
+- VfB Stuttgart II – https://en.wikipedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg
+- SC Verl – https://en.wikipedia.org/wiki/File:SC_Verl_Logo.svg
+- Wehen Wiesbaden – https://en.wikipedia.org/wiki/File:SV_Wehen_Wiesbaden_logo.svg
+- Würzburger Kickers – https://en.wikipedia.org/wiki/File:W%C3%BCrzburger_Kickers_logo.svg
+- FC Arsenal – https://en.wikipedia.org/wiki/File:Arsenal_FC.svg
+- Aston Villa – https://en.wikipedia.org/wiki/File:Aston_Villa_FC_new_crest.svg
+- AFC Bournemouth – https://en.wikipedia.org/wiki/File:AFC_Bournemouth_(2013).svg
+- FC Brentford – https://en.wikipedia.org/wiki/File:Brentford_FC_crest.svg
+- Brighton & Hove Albion – https://en.wikipedia.org/wiki/File:Brighton_and_Hove_Albion_FC_crest.svg
+- FC Chelsea – https://en.wikipedia.org/wiki/File:Chelsea_FC.svg
+- Coventry City – https://en.wikipedia.org/wiki/File:Coventry_City_FC_crest.svg
+- Crystal Palace – https://en.wikipedia.org/wiki/File:Crystal_Palace_FC_logo_(2022).svg
+- FC Everton – https://en.wikipedia.org/wiki/File:Everton_FC_logo.svg
+- FC Fulham – https://en.wikipedia.org/wiki/File:Fulham_FC.svg
+- Hull City – https://en.wikipedia.org/wiki/File:Hull_City_A.F.C._logo.svg
+- Ipswich Town – https://en.wikipedia.org/wiki/File:Ipswich_Town.svg
+- Leeds United – https://en.wikipedia.org/wiki/File:Leeds_United_F.C._logo.svg
+- FC Liverpool – https://en.wikipedia.org/wiki/File:Liverpool_FC.svg
+- Manchester City – https://en.wikipedia.org/wiki/File:Manchester_City_FC_badge.svg
+- Manchester United – https://en.wikipedia.org/wiki/File:Manchester_United_FC_crest.svg
+- Newcastle United – https://en.wikipedia.org/wiki/File:Newcastle_United_FC_2026_crest.svg
+- Nottingham Forest – https://en.wikipedia.org/wiki/File:Nottingham_Forest_F.C._logo.svg
+- AFC Sunderland – https://en.wikipedia.org/wiki/File:Logo_Sunderland.svg
+- Tottenham Hotspur – https://en.wikipedia.org/wiki/File:Tottenham_Hotspur.svg
+- Birmingham City – https://en.wikipedia.org/wiki/File:Birmingham_City_FC_logo.svg
+- Blackburn Rovers – https://en.wikipedia.org/wiki/File:Blackburn_Rovers.svg
+- Bolton Wanderers – https://en.wikipedia.org/wiki/File:Bolton_Wanderers_FC_logo.svg
+- Bristol City – https://en.wikipedia.org/wiki/File:Bristol_City_crest.svg
+- FC Burnley – https://en.wikipedia.org/wiki/File:Burnley_FC_Logo.svg
+- Cardiff City – https://en.wikipedia.org/wiki/File:Cardiff_City_crest.svg
+- Charlton Athletic – https://en.wikipedia.org/wiki/File:Charlton_Athletic_FC_crest.svg
+- Derby County – https://en.wikipedia.org/wiki/File:Derby_County_crest.svg
+- Lincoln City – https://en.wikipedia.org/wiki/File:Lincoln_City_FC_2024_crest.svg
+- FC Middlesbrough – https://en.wikipedia.org/wiki/File:Middlesbrough_FC_crest.svg
+- FC Millwall – https://en.wikipedia.org/wiki/File:Millwall_FC_crest.svg
+- Norwich City – https://en.wikipedia.org/wiki/File:Norwich_City_FC_logo.svg
+- FC Portsmouth – https://en.wikipedia.org/wiki/File:Portsmouth_FC_logo.svg
+- Preston North End – https://en.wikipedia.org/wiki/File:Preston_North_End_FC.svg
+- Queens Park Rangers – https://en.wikipedia.org/wiki/File:Queens_Park_Rangers_crest.svg
+- Sheffield United – https://en.wikipedia.org/wiki/File:Sheffield_United_FC_logo.svg
+- FC Southampton – https://en.wikipedia.org/wiki/File:FC_Southampton.svg
+- Stoke City – https://en.wikipedia.org/wiki/File:Stoke_City_FC_crest_2026.svg
+- Swansea City – https://en.wikipedia.org/wiki/File:Swansea_City_AFC_logo.svg
+- FC Watford – https://en.wikipedia.org/wiki/File:Watford.svg
+- West Bromwich Albion – https://en.wikipedia.org/wiki/File:West_Bromwich_Albion.svg
+- West Ham United – https://en.wikipedia.org/wiki/File:West_Ham_United_FC_logo.svg
+- Wolverhampton Wanderers – https://en.wikipedia.org/wiki/File:Wolverhampton_Wanderers_FC_crest.svg
+- AFC Wrexham – https://en.wikipedia.org/wiki/File:Wrexham_A.F.C._Logo.svg
+- AFC Wimbledon – https://en.wikipedia.org/wiki/File:AFC_Wimbledon_(2020)_logo.svg
+- Barnsley – https://en.wikipedia.org/wiki/File:Barnsley_FC.svg
+- Blackpool – https://en.wikipedia.org/wiki/File:Blackpool_FC_logo.svg
+- Bradford City – https://en.wikipedia.org/wiki/File:Bradford_City_AFC_crest.svg
+- Bromley – https://en.wikipedia.org/wiki/File:Bromley_FC_crest.svg
+- Burton Albion – https://en.wikipedia.org/wiki/File:Burton_Albion_FC_crest.svg
+- Cambridge United – https://en.wikipedia.org/wiki/File:Cambridge_United_FC_crest.png
+- Doncaster Rovers – https://en.wikipedia.org/wiki/File:Doncaster_Rovers_F.C._logo.svg
+- Huddersfield Town – https://en.wikipedia.org/wiki/File:Huddersfield_Town_AFC_crest.svg
+- Leicester City – https://en.wikipedia.org/wiki/File:Leicester_City_crest.svg
+- Leyton Orient – https://en.wikipedia.org/wiki/File:Leyton_Orient_F.C._logo.svg
+- Luton Town – https://en.wikipedia.org/wiki/File:Luton_Town_logo.svg
+- Mansfield Town – https://en.wikipedia.org/wiki/File:Mansfield_Town_FC.svg
+- Milton Keynes Dons – https://en.wikipedia.org/wiki/File:Milton_Keynes_Dons_FC_2025_crest.svg
+- Notts County – https://en.wikipedia.org/wiki/File:Notts_County_Logo.svg
+- Oxford United – https://en.wikipedia.org/wiki/File:Oxford_United_FC_logo.svg
+- Peterborough United – https://en.wikipedia.org/wiki/File:Peterborough_United_FC_crest.svg
+- Plymouth Argyle – https://en.wikipedia.org/wiki/File:Plymouth_Argyle_F.C._logo.svg
+- Reading – https://en.wikipedia.org/wiki/File:Reading_FC.svg
+- Stevenage – https://en.wikipedia.org/wiki/File:Stevenage_FC_crest.svg
+- Stockport County – https://en.wikipedia.org/wiki/File:Stockport_County_FC_logo_2020.svg
+- Wigan Athletic – https://en.wikipedia.org/wiki/File:Wigan_Athletic.svg
+- Wycombe Wanderers – https://en.wikipedia.org/wiki/File:Wycombe_Wanderers_FC_logo.svg
+- Deportivo Alavés – https://en.wikipedia.org/wiki/File:Deportivo_Alaves_logo_(2020).svg
+- Athletic Bilbao – https://en.wikipedia.org/wiki/File:Club_Athletic_Bilbao_logo.svg
+- Atlético Madrid – https://en.wikipedia.org/wiki/File:Atletico_Madrid_Logo_2024.svg
+- FC Barcelona – https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg
+- Real Betis – https://en.wikipedia.org/wiki/File:Real_Betis_2022_logo.svg
+- Celta Vigo – https://en.wikipedia.org/wiki/File:RC_Celta_de_Vigo_logo.svg
+- Deportivo A Coruña – https://en.wikipedia.org/wiki/File:RC_Deportivo_A_Coru%C3%B1a_logo_2026.svg
+- FC Elche – https://en.wikipedia.org/wiki/File:Elche_CF_logo.svg
+- Espanyol Barcelona – https://en.wikipedia.org/wiki/File:RCD_Espanyol_crest.svg
+- FC Getafe – https://en.wikipedia.org/wiki/File:Getafe_logo.svg
+- UD Levante – https://en.wikipedia.org/wiki/File:Levante_Uni%C3%B3n_Deportiva%2C_S.A.D._logo.svg
+- FC Málaga – https://en.wikipedia.org/wiki/File:M%C3%A1laga_CF.svg
+- CA Osasuna – https://en.wikipedia.org/wiki/File:CA_Osasuna_2024_crest.svg
+- Racing Santander – https://en.wikipedia.org/wiki/File:Racing_de_Santander_logo.svg
+- Rayo Vallecano – https://en.wikipedia.org/wiki/File:Rayo_Vallecano_logo.svg
+- Real Madrid – https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg
+- Real Sociedad – https://en.wikipedia.org/wiki/File:Real_Sociedad_logo.svg
+- FC Sevilla – https://en.wikipedia.org/wiki/File:Sevilla_FC_logo.svg
+- FC Valencia – https://en.wikipedia.org/wiki/File:Valenciacf.svg
+- FC Villarreal – https://en.wikipedia.org/wiki/File:Villarreal_CF_logo-en.svg
+- Albacete – https://en.wikipedia.org/wiki/File:Albacete_balompie.svg
+- UD Almería – https://en.wikipedia.org/wiki/File:UD_Almeria_logo.svg
+- FC Andorra – https://en.wikipedia.org/wiki/File:FC_Andorra_logo.svg
+- FC Burgos – https://en.wikipedia.org/wiki/File:Burgos_CF_logo.svg
+- FC Cádiz – https://en.wikipedia.org/wiki/File:C%C3%A1diz_CF_logo.svg
+- CD Castellón – https://en.wikipedia.org/wiki/File:Logo_of_CD_Castell%C3%B3n.svg
+- Celta Fortuna – https://en.wikipedia.org/wiki/File:RC_Celta_de_Vigo_logo.svg
+- AD Ceuta – https://en.wikipedia.org/wiki/File:AD_Ceuta_FC_logo.svg
+- FC Córdoba – https://en.wikipedia.org/wiki/File:C%C3%B3rdoba_CF_logo.svg
+- SD Eibar – https://en.wikipedia.org/wiki/File:SD_Eibar_logo_2016.svg
+- Eldense – https://en.wikipedia.org/wiki/File:CD_Eldense_logo.svg
+- FC Girona – https://en.wikipedia.org/wiki/File:Girona_FC_Logo.svg
+- FC Granada – https://en.wikipedia.org/wiki/File:Logo_of_Granada_Club_de_F%C3%BAtbol.svg
+- UD Las Palmas – https://en.wikipedia.org/wiki/File:UD_Las_Palmas_logo.svg
+- CD Leganés – https://en.wikipedia.org/wiki/File:Club_Deportivo_Legan%C3%A9s_logo.svg
+- RCD Mallorca – https://en.wikipedia.org/wiki/File:Rcd_mallorca.svg
+- Real Oviedo – https://en.wikipedia.org/wiki/File:Real_Oviedo_logo.svg
+- Sabadell – https://en.wikipedia.org/wiki/File:CE_Sabadell_FC_logo.svg
+- Sporting Gijón – https://en.wikipedia.org/wiki/File:Real_Sporting_de_Gijon.svg
+- CD Teneriffa – https://en.wikipedia.org/wiki/File:CD_Tenerife_emblem.svg
+- Real Valladolid – https://en.wikipedia.org/wiki/File:Real_Valladolid_CF_crest.svg
+- Arenas – https://en.wikipedia.org/wiki/File:Arenas_Club_de_Getxo_logo.svg
+- Avilés Industrial – https://en.wikipedia.org/wiki/File:Real_Avil%C3%A9s_Industrial_CF_logo.svg
+- Barakaldo – https://en.wikipedia.org/wiki/File:Barakaldo_CF_logo.svg
+- Bilbao Athletic – https://en.wikipedia.org/wiki/File:Club_Athletic_Bilbao_logo.svg
+- Cacereño – https://en.wikipedia.org/wiki/File:CP_Cacere%C3%B1o_logo.svg
+- Coria – https://en.wikipedia.org/wiki/File:CD_Coria_logo.svg
+- Cultural Leonesa – https://en.wikipedia.org/wiki/File:Logo_of_Cultural_y_Deportiva_Leonesa.svg
+- Deportivo Fabril – https://en.wikipedia.org/wiki/File:RC_Deportivo_A_Coru%C3%B1a_logo_2026.svg
+- Extremadura – https://en.wikipedia.org/wiki/File:CD_Extremadura_logo.svg
+- UD Logroñés – https://en.wikipedia.org/wiki/File:UD_Logro%C3%B1%C3%A9s_logo.svg
+- Lugo – https://en.wikipedia.org/wiki/File:CD_Lugo_logo.svg
+- Mérida – https://en.wikipedia.org/wiki/File:M%C3%A9rida_AD_logo.svg
+- Mirandés – https://en.wikipedia.org/wiki/File:CD_Mirand%C3%A9s_logo.svg
+- UD Ourense – https://en.wikipedia.org/wiki/File:UD_Ourense_logo.svg
+- Ponferradina – https://en.wikipedia.org/wiki/File:SD_Ponferradina_emblem.svg
+- Pontevedra – https://en.wikipedia.org/wiki/File:Pontevedra_CF_logo.svg
+- Racing Ferrol – https://en.wikipedia.org/wiki/File:Racing_de_Ferrol_logo.svg
+- Real Unión – https://en.wikipedia.org/wiki/File:Real_Uni%C3%B3n_logo.svg
+- Unionistas – https://en.wikipedia.org/wiki/File:Unionistas_de_Salamanca_CF_logo.svg
+- Zamora – https://en.wikipedia.org/wiki/File:Zamora_CF_logo.svg
+- Águilas – https://en.wikipedia.org/wiki/File:%C3%81guilas_FC_logo.svg
+- Alcorcón – https://en.wikipedia.org/wiki/File:AD_Alcorc%C3%B3n_logo.svg
+- Algeciras – https://en.wikipedia.org/wiki/File:Algeciras_CF_logo.svg
+- Antequera – https://en.wikipedia.org/wiki/File:Antequera_CF_logo.svg
+- Cartagena – https://en.wikipedia.org/wiki/File:FC_Cartagena_logo.svg
+- Europa – https://en.wikipedia.org/wiki/File:Club_Esportiu_Europa.svg
+- Gimnàstic – https://en.wikipedia.org/wiki/File:Gimn%C3%A0stic_de_Tarragona_logo.svg
+- Hércules – https://en.wikipedia.org/wiki/File:Hercules_CF_crest.svg
+- Huesca – https://en.wikipedia.org/wiki/File:Logo_of_SD_Huesca.svg
+- Ibiza – https://en.wikipedia.org/wiki/File:UD_Ibiza_logo.svg
+- Jaén – https://en.wikipedia.org/wiki/File:Real_Ja%C3%A9n_logo.svg
+- Juventud Torremolinos – https://en.wikipedia.org/wiki/File:Juventud_de_Torremolinos_CF_logo.svg
+- Murcia – https://en.wikipedia.org/wiki/File:Real_Murcia_CF_logo.svg
+- Rayo Majadahonda – https://en.wikipedia.org/wiki/File:CF_Rayo_Majadahonda_logo.svg
+- Sant Andreu – https://en.wikipedia.org/wiki/File:UE_Sant_Andreu_logo.svg
+- Teruel – https://en.wikipedia.org/wiki/File:CD_Teruel_logo.svg
+- Villarreal B – https://en.wikipedia.org/wiki/File:Villarreal_CF_logo-en.svg
+- Zaragoza – https://en.wikipedia.org/wiki/File:Real_Zaragoza_logo.svg
+- Atalanta Bergamo – https://en.wikipedia.org/wiki/File:Atalanta_BC_new_logo.svg
+- FC Bologna – https://en.wikipedia.org/wiki/File:Bologna_F.C._1909_logo.svg
+- Cagliari Calcio – https://en.wikipedia.org/wiki/File:Cagliari_Calcio_1920.svg
+- Como 1907 – https://en.wikipedia.org/wiki/File:Calcio_Como_-_logo_(Italy%2C_2019-).svg
+- AC Florenz – https://en.wikipedia.org/wiki/File:Logo_ACF_Fiorentina.svg
+- Frosinone Calcio – https://en.wikipedia.org/wiki/File:Frosinone_Calcio_logo.svg
+- CFC Genua – https://en.wikipedia.org/wiki/File:Genoa_CFC_crest.svg
+- Inter Mailand – https://en.wikipedia.org/wiki/File:FC_Internazionale_Milano_2021.svg
+- Juventus Turin – https://en.wikipedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy%2C_2020).svg
+- Lazio Rom – https://en.wikipedia.org/wiki/File:S.S._Lazio_badge.svg
+- US Lecce – https://en.wikipedia.org/wiki/File:US_Lecce_crest.svg
+- AC Mailand – https://en.wikipedia.org/wiki/File:Logo_of_AC_Milan.svg
+- AC Monza – https://en.wikipedia.org/wiki/File:AC_Monza_logo_(2021).svg
+- SSC Neapel – https://en.wikipedia.org/wiki/File:SSC_Napoli_2025_(white_and_azure).svg
+- Parma Calcio – https://en.wikipedia.org/wiki/File:Logo_Parma_Calcio_1913_(adozione_2016).svg
+- AS Rom – https://en.wikipedia.org/wiki/File:AS_Roma_logo_(2017).svg
+- US Sassuolo – https://en.wikipedia.org/wiki/File:US_Sassuolo_Calcio_logo.svg
+- FC Turin – https://en.wikipedia.org/wiki/File:Torino_FC_Logo.svg
+- Udinese Calcio – https://en.wikipedia.org/wiki/File:Udinese_Calcio_logo.svg
+- FC Venedig – https://en.wikipedia.org/wiki/File:Venezia_FC_crest.svg
+- Arezzo – https://en.wikipedia.org/wiki/File:SS_Arezzo_crest.svg
+- Ascoli – https://en.wikipedia.org/wiki/File:Ascoli_Calcio_1898_logo.svg
+- Avellino – https://en.wikipedia.org/wiki/File:US_Avellino.svg
+- Benevento – https://en.wikipedia.org/wiki/File:Benevento_Calcio_logo.svg
+- Carrarese – https://en.wikipedia.org/wiki/File:Carrarese_Calcio_1908_crest.svg
+- Catanzaro – https://en.wikipedia.org/wiki/File:US_Catanzaro_1929_crest.svg
+- Cesena – https://en.wikipedia.org/wiki/File:Cesena_FC_crest.svg
+- Cremonese – https://en.wikipedia.org/wiki/File:US_Cremonese_logo.svg
+- FC Empoli – https://en.wikipedia.org/wiki/File:Empoli_FC_crest.svg
+- Hellas Verona – https://en.wikipedia.org/wiki/File:Hellas_Verona_FC_logo_(2020).svg
+- Juve Stabia – https://en.wikipedia.org/wiki/File:SS_Juve_Stabia_crest.svg
+- Mantova – https://en.wikipedia.org/wiki/File:Mantova_1911_crest.svg
+- Modena – https://en.wikipedia.org/wiki/File:Modena_FC_2018_crest.svg
+- Padova – https://en.wikipedia.org/wiki/File:Calcio_Padova_logo.svg
+- FC Palermo – https://en.wikipedia.org/wiki/File:Palermo_Calcio_logo_(2019).svg
+- Pisa SC – https://en.wikipedia.org/wiki/File:Pisa_SC_crest.svg
+- Sampdoria Genua – https://en.wikipedia.org/wiki/File:U.C._Sampdoria_logo.svg
+- FC Südtirol – https://en.wikipedia.org/wiki/File:FC_Sudtirol_crest.svg
+- Vicenza – https://en.wikipedia.org/wiki/File:LR_Vicenza_Virtus_(logo).svg
+- Virtus Entella – https://en.wikipedia.org/wiki/File:Virtus_Entella_logo.svg
+- AlbinoLeffe – https://en.wikipedia.org/wiki/File:UC_AlbinoLeffe_crest.svg
+- Alcione Milano – https://en.wikipedia.org/wiki/File:Alcione_Milano_crest.svg
+- Arzignano – https://en.wikipedia.org/wiki/File:FC_Arzignano_Valchiampo_crest.svg
+- Carpi – https://en.wikipedia.org/wiki/File:AC_Carpi_crest.svg
+- Cittadella – https://en.wikipedia.org/wiki/File:AS_Cittadella_logo.svg
+- Desenzano – https://en.wikipedia.org/wiki/File:Calcio_Desenzano_SSD_logo.svg
+- Dolomiti Bellunesi – https://en.wikipedia.org/wiki/File:Logo_Dolomiti_Bellunesi_Calcio_2024.svg
+- Folgore Caratese – https://en.wikipedia.org/wiki/File:US_Folgore_Caratese_ASD_logo.svg
+- Giana Erminio – https://en.wikipedia.org/wiki/File:AS_Giana_Erminio_crest.svg
+- Juventus Next Gen – https://en.wikipedia.org/wiki/File:Juventus_Next_Gen.png
+- Lecco – https://en.wikipedia.org/wiki/File:Calcio_Lecco_1912_crest.svg
+- Lumezzane – https://en.wikipedia.org/wiki/File:FC_Lumezzane_crest.svg
+- Novara – https://en.wikipedia.org/wiki/File:Novara_FC_crest.svg
+- Ospitaletto – https://en.wikipedia.org/wiki/File:AC_Ospitaletto_Franciacorta_logo.svg
+- Pergolettese – https://en.wikipedia.org/wiki/File:US_Pergolettese_1932_(logo).svg
+- Pro&nbsp;Vercelli – https://en.wikipedia.org/wiki/File:FC_Pro_Vercelli_1892_crest.svg
+- Renate – https://en.wikipedia.org/wiki/File:AC_Renate_crest.svg
+- Trento – https://en.wikipedia.org/wiki/File:AC_Trento_1921_crest.svg
+- Treviso – https://en.wikipedia.org/wiki/File:Treviso_FBC_1993_logo.svg
+- Union Brescia – https://en.wikipedia.org/wiki/File:Union_Brescia_crest.svg
+- Campobasso – https://en.wikipedia.org/wiki/File:Campobasso_FC_logo.svg
+- Forlì – https://en.wikipedia.org/wiki/File:Forl%C3%AC_FC_logo.svg
+- Grosseto – https://en.wikipedia.org/wiki/File:US_Grosseto_1912_logo.svg
+- Guidonia Montecelio – https://en.wikipedia.org/wiki/File:Guidonia_Montecelio_1937_FC_logo.svg
+- Latina – https://en.wikipedia.org/wiki/File:Latina_Calcio_1932_crest.svg
+- Livorno – https://en.wikipedia.org/wiki/File:Livorno-Stemma_semplificato.svg
+- Ostia Mare – https://en.wikipedia.org/wiki/File:AS_Ostia_Mare_Lido_Calcio_logo.svg
+- Perugia – https://en.wikipedia.org/wiki/File:Ac_Perugia_logo.svg
+- Pescara – https://en.wikipedia.org/wiki/File:Delfino_Pescara_logo.svg
+- Pianese – https://en.wikipedia.org/wiki/File:US_Pianese_crest.svg
+- Pineto – https://en.wikipedia.org/wiki/File:AS_Pineto_Calcio_crest.svg
+- Ravenna – https://en.wikipedia.org/wiki/File:Ravenna_FC_logo.svg
+- Reggiana – https://en.wikipedia.org/wiki/File:AC_Reggiana_1919_crest.svg
+- Sambenedettese – https://en.wikipedia.org/wiki/File:AS_Sambenedettese_logo.svg
+- Spezia – https://en.wikipedia.org/wiki/File:Spezia_Calcio_crest.svg
+- Torres – https://en.wikipedia.org/wiki/File:SEF_Torres_1903_crest.svg
+- Vado – https://en.wikipedia.org/wiki/File:FC_Vado_logo.svg
+- Vis Pesaro – https://en.wikipedia.org/wiki/File:Vis_Pesaro_dal_1898_crest.svg
+- Audace Cerignola – https://en.wikipedia.org/wiki/File:SS_Audace_Cerignola_crest.svg
+- Bari – https://en.wikipedia.org/wiki/File:SSC_Bari_crest.svg
+- Barletta – https://en.wikipedia.org/wiki/File:SS_Barletta_1922_logo.svg
+- Casarano – https://en.wikipedia.org/wiki/File:Casarano_Calcio_logo.svg
+- Casertana – https://en.wikipedia.org/wiki/File:Casertana_FC_logo.svg
+- Catania – https://en.wikipedia.org/wiki/File:Logo_CATANIA_FC.svg
+- Cavese – https://en.wikipedia.org/wiki/File:Cavese_1919_crest.svg
+- Cosenza – https://en.wikipedia.org/wiki/File:Cosenza_Calcio_crest.svg
+- Crotone – https://en.wikipedia.org/wiki/File:FC_Crotone_logo.svg
+- Foggia – https://en.wikipedia.org/wiki/File:Calcio_Foggia_1920_crest.svg
+- Giugliano – https://en.wikipedia.org/wiki/File:Giugliano_Calcio_1928_crest.svg
+- Inter Milan U23 – https://en.wikipedia.org/wiki/File:FC_Internazionale_Milano_2021.svg
+- Monopoli – https://en.wikipedia.org/wiki/File:SS_Monopoli_1966_crest.svg
+- Picerno – https://en.wikipedia.org/wiki/File:AZ_Picerno_crest.svg
+- Potenza – https://en.wikipedia.org/wiki/File:Potenza_Calcio_crest.svg
+- Salernitana – https://en.wikipedia.org/wiki/File:US_Salernitana_1919_logo.svg
+- Savoia – https://en.wikipedia.org/wiki/File:Coat_of_arms_of_the_Duchy_of_Savoy_(XV-XVI_century).svg
+- Scafatese – https://en.wikipedia.org/wiki/File:Scafatese_Calcio_1922_logo.svg
+- Sorrento – https://en.wikipedia.org/wiki/File:Sorrento_Calcio_1945_crest.svg
+- Team Altamura – https://en.wikipedia.org/wiki/File:Team_Altamura_logo.svg
+- SCO Angers – https://en.wikipedia.org/wiki/File:Angers_Sporting_Club_de_l'Ouest_logo.svg
+- AJ Auxerre – https://en.wikipedia.org/wiki/File:AJAuxerreLogo.svg
+- Stade Brest – https://en.wikipedia.org/wiki/File:Stade_Brestois_29_logo.svg
+- Le Havre AC – https://en.wikipedia.org/wiki/File:Le_Havre_AC_logo.svg
+- Le Mans FC – https://en.wikipedia.org/wiki/File:Le_Mans_FC_logo.svg
+- RC Lens – https://en.wikipedia.org/wiki/File:RC_Lens_logo.svg
+- OSC Lille – https://en.wikipedia.org/wiki/File:Lille_OSC_2018_logo.svg
+- FC Lorient – https://en.wikipedia.org/wiki/File:FC_Lorient_logo.svg
+- Olympique Lyon – https://en.wikipedia.org/wiki/File:Olympique_Lyonnais_logo.svg
+- Olympique Marseille – https://en.wikipedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg
+- AS Monaco – https://en.wikipedia.org/wiki/File:LogoASMonacoFC2021.svg
+- OGC Nizza – https://en.wikipedia.org/wiki/File:OGC_Nice_logo.svg
+- Paris – https://en.wikipedia.org/wiki/File:Paris_Football_Club_logo_(2024).svg
+- Paris Saint-Germain – https://en.wikipedia.org/wiki/File:Paris_Saint-Germain_F.C..svg
+- Stade Rennes – https://en.wikipedia.org/wiki/File:Stade_Rennais_FC.svg
+- RC Straßburg – https://en.wikipedia.org/wiki/File:Racing_Club_de_Strasbourg_logo.svg
+- FC Toulouse – https://en.wikipedia.org/wiki/File:Toulouse_FC_2018_logo.svg
+- ES Troyes – https://en.wikipedia.org/wiki/File:ESTAC_Troyes_Logo.svg
+- Annecy – https://en.wikipedia.org/wiki/File:FC_Annecy_logo.svg
+- Boulogne – https://en.wikipedia.org/wiki/File:US_Boulogne_crest.svg
+- Clermont – https://en.wikipedia.org/wiki/File:Clermont_Foot_logo.svg
+- Dijon – https://en.wikipedia.org/wiki/File:Dijon_FCO_logo.svg
+- Dunkerque – https://en.wikipedia.org/wiki/File:USL_Dunkerque_crest.svg
+- Grenoble – https://en.wikipedia.org/wiki/File:Grenoble_Foot_38_logo.svg
+- EA Guingamp – https://en.wikipedia.org/wiki/File:En_Avant_Guingamp_logo.svg
+- Laval – https://en.wikipedia.org/wiki/File:Stade_Lavallois_logo.svg
+- FC Metz – https://en.wikipedia.org/wiki/File:FC_Metz_2021_Logo.svg
+- HSC Montpellier – https://en.wikipedia.org/wiki/File:Montpellier_HSC_logo.svg
+- Nancy – https://en.wikipedia.org/wiki/File:AS_Nancy_logo.svg
+- FC Nantes – https://en.wikipedia.org/wiki/File:Logo_FC_Nantes_(avec_fond)_-_2019.svg
+- Pau – https://en.wikipedia.org/wiki/File:Pau_FC_logo.svg
+- Red Star – https://en.wikipedia.org/wiki/File:Red_Star_FC_logo.svg
+- Stade Reims – https://en.wikipedia.org/wiki/File:Stade_de_Reims_logo.svg
+- Rodez – https://en.wikipedia.org/wiki/File:Rodez_AF_logo.svg
+- AS Saint-Étienne – https://en.wikipedia.org/wiki/File:AS_Saint-%C3%89tienne_logo.svg
+- Sochaux – https://en.wikipedia.org/wiki/File:FC_Sochaux-Montbeliard_logo.svg
+- Amiens – https://en.wikipedia.org/wiki/File:Amiens_SC_logo.svg
+- Aubagne Air Bel – https://en.wikipedia.org/wiki/File:SC_Aubagne_Air_Bel_logo.svg
+- Bastia – https://en.wikipedia.org/wiki/File:SC_Bastia_logo_2024.svg
+- Bourg-Péronnas – https://en.wikipedia.org/wiki/File:Football_Bourg-en-Bresse_Peronnas_01_logo.svg
+- Caen – https://en.wikipedia.org/wiki/File:SM_Caen_2016_logo.svg
+- Cannes – https://en.wikipedia.org/wiki/File:AS_Cannes_logo.svg
+- Concarneau – https://en.wikipedia.org/wiki/File:US_Concarneau_logo.svg
+- Fleury – https://en.wikipedia.org/wiki/File:FC_Fleury_91_(men)_logo.svg
+- La Roche-sur-Yon – https://en.wikipedia.org/wiki/File:VFC_La_Roche-sur-Yon_crest.svg
+- Le Puy – https://en.wikipedia.org/wiki/File:Le_Puy-en-Velay_FC_crest.svg
+- Orléans – https://en.wikipedia.org/wiki/File:US_Orl%C3%A9ans_logo.svg
+- Paris 13 Atletico – https://en.wikipedia.org/wiki/File:Paris_13_Atletico_logo.svg
+- Quevilly-Rouen – https://en.wikipedia.org/wiki/File:US_Quevilly-Rouen_M%C3%A9tropole_logo.svg
+- Rouen – https://en.wikipedia.org/wiki/File:F.C._Rouen.svg
+- Thionville – https://en.wikipedia.org/wiki/File:US_Thionville_Lusitanos_logo.svg
+- Valenciennes – https://en.wikipedia.org/wiki/File:Valenciennes_FC.svg
+- Versailles – https://en.wikipedia.org/wiki/File:FC_Versailles_78_logo.svg
+- Villefranche – https://en.wikipedia.org/wiki/File:FC_Villefranche_Beaujolais_logo.svg
+- Académico de Viseu – https://en.wikipedia.org/wiki/File:A.C._Viseu.svg
+- Alverca – https://en.wikipedia.org/wiki/File:F.C._Alverca_logo.svg
+- Arouca – https://en.wikipedia.org/wiki/File:F.C._Arouca_logo.svg
+- Benfica Lissabon – https://en.wikipedia.org/wiki/File:SL_Benfica_logo.svg
+- SC Braga – https://en.wikipedia.org/wiki/File:S.C._Braga_logo.svg
+- Casa Pia – https://en.wikipedia.org/wiki/File:Casa_Pia_A.C._logo.svg
+- Estoril Praia – https://en.wikipedia.org/wiki/File:GD_Estoril_Praia_logo.svg
+- Estrela da Amadora – https://en.wikipedia.org/wiki/File:S%C3%ADmbolo_CFEA.svg
+- Famalicão – https://en.wikipedia.org/wiki/File:F.C._Famalic%C3%A3o_logo.svg
+- Gil Vicente – https://en.wikipedia.org/wiki/File:Gil_Vicente_F.C._logo.svg
+- Marítimo – https://en.wikipedia.org/wiki/File:C.S._Mar%C3%ADtimo_logo.svg
+- Moreirense – https://en.wikipedia.org/wiki/File:Moreirense_Futebol_Clube_logo.svg
+- Nacional – https://en.wikipedia.org/wiki/File:C.D._Nacional_logo.svg
+- FC Porto – https://en.wikipedia.org/wiki/File:FC_Porto.svg
+- Rio Ave – https://en.wikipedia.org/wiki/File:Rio_Ave_FC_logo.svg
+- Santa Clara – https://en.wikipedia.org/wiki/File:C.D._Santa_Clara_logo.svg
+- Sporting Lissabon – https://en.wikipedia.org/wiki/File:Sporting_Clube_de_Portugal_logo_(2026).svg
+- Vitória Guimarães – https://en.wikipedia.org/wiki/File:Vit%C3%B3ria_Guimar%C3%A3es.svg
+- ADO Den Haag – https://en.wikipedia.org/wiki/File:ADO_Den_Haag_logo.svg
+- Ajax Amsterdam – https://en.wikipedia.org/wiki/File:Logo_AFC_Ajax_(1928-1991%2C_2025-).png
+- AZ Alkmaar – https://en.wikipedia.org/wiki/File:AZ_Alkmaar.svg
+- Cambuur – https://en.wikipedia.org/wiki/File:SC_Cambuur_logo.svg
+- Excelsior – https://en.wikipedia.org/wiki/File:Excelsior_Rotterdam_logo_2021.svg
+- Feyenoord Rotterdam – https://en.wikipedia.org/wiki/File:Feyenoord_logo_since_2024.svg
+- Fortuna Sittard – https://en.wikipedia.org/wiki/File:Fortuna_Sittard_Logo.svg
+- Go Ahead Eagles – https://en.wikipedia.org/wiki/File:Go_Ahead_Eagles_logo.svg
+- FC Groningen – https://en.wikipedia.org/wiki/File:FC_Groningen_logo.svg
+- SC Heerenveen – https://en.wikipedia.org/wiki/File:SC_Heerenveen_logo.svg
+- NEC Nijmegen – https://en.wikipedia.org/wiki/File:NEC_Nijmegen_logo.svg
+- PEC Zwolle – https://en.wikipedia.org/wiki/File:PEC_Zwolle_logo.svg
+- PSV Eindhoven – https://en.wikipedia.org/wiki/File:PSV_Eindhoven.svg
+- Sparta Rotterdam – https://en.wikipedia.org/wiki/File:Sparta_Rotterdam_logo.svg
+- Telstar – https://en.wikipedia.org/wiki/File:SC_Telstar_logo.svg
+- FC Twente – https://en.wikipedia.org/wiki/File:FC_Twente.svg
+- FC Utrecht – https://en.wikipedia.org/wiki/File:Logo_FC_Utrecht.svg
+- Willem II – https://en.wikipedia.org/wiki/File:Willem_II_logo.svg
+- RSC Anderlecht – https://en.wikipedia.org/wiki/File:R.S.C._Anderlecht.svg
+- Royal Antwerpen – https://en.wikipedia.org/wiki/File:Royal_Antwerp_Football_Club_logo.svg
+- Beveren – https://en.wikipedia.org/wiki/File:SK_Beveren_logo.svg
+- Cercle Brugge – https://en.wikipedia.org/wiki/File:Cercle_Brugge_KSV_logo.svg
+- Charleroi – https://en.wikipedia.org/wiki/File:Royal_Charleroi_Sporting_Club_logo.svg
+- FC Brügge – https://en.wikipedia.org/wiki/File:Club_Brugge_KV_logo.svg
+- KRC Genk – https://en.wikipedia.org/wiki/File:KRC_Genk_logo.svg
+- KAA Gent – https://en.wikipedia.org/wiki/File:KAA_Gent_logo.svg
+- Kortrijk – https://en.wikipedia.org/wiki/File:KV_Kortrijk_logo_2016.svg
+- La Louvière – https://en.wikipedia.org/wiki/File:RAAL_La_Louvi%C3%A8re_logo.svg
+- Lommel – https://en.wikipedia.org/wiki/File:Lommel_SK_logo.svg
+- OH Leuven – https://en.wikipedia.org/wiki/File:OH_LEUVEN.png
+- Mechelen – https://en.wikipedia.org/wiki/File:KV_Mechelen_logo.svg
+- Sint-Truiden – https://en.wikipedia.org/wiki/File:Sint-Truidense_VV_logo.svg
+- Standard Lüttich – https://en.wikipedia.org/wiki/File:Standard_Li%C3%A8ge_logo.svg
+- Union Saint-Gilloise – https://en.wikipedia.org/wiki/File:Royale_Union_Saint-Gilloise_logo.svg
+- Westerlo – https://en.wikipedia.org/wiki/File:KVC_Westerlo_logo.svg
+- Zulte Waregem – https://en.wikipedia.org/wiki/File:Zulte-Waregem_logo.svg
+- Alanyaspor – https://en.wikipedia.org/wiki/File:Alanyaspor_logo.svg
+- Amedspor – https://en.wikipedia.org/wiki/File:Amed_S.F.K._logo.svg
+- Başakşehir – https://en.wikipedia.org/wiki/File:%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_logo.svg
+- Beşiktaş Istanbul – https://en.wikipedia.org/wiki/File:BesiktasJK-Logo.svg
+- Çorum – https://en.wikipedia.org/wiki/File:%C3%87orum_F.K._crest.svg
+- Erzurumspor – https://en.wikipedia.org/wiki/File:Erzurumspor_F.K._logo.svg
+- Eyüpspor – https://en.wikipedia.org/wiki/File:Ey%C3%BCpspor_Logosu.png
+- Fenerbahçe Istanbul – https://en.wikipedia.org/wiki/File:Fenerbah%C3%A7e.svg
+- Galatasaray Istanbul – https://en.wikipedia.org/wiki/File:Galatasaray_S.K._Logo_2026_5-stars.svg
+- Gaziantep – https://en.wikipedia.org/wiki/File:Gazi%C5%9Fehir_Gaziantep_logo.svg
+- Gençlerbirliği – https://en.wikipedia.org/wiki/File:Gen%C3%A7lerbirli%C4%9Fi_S.K._crest.svg
+- Göztepe – https://en.wikipedia.org/wiki/File:G%C3%B6ztepe_S.K._logo.svg
+- Kasımpaşa – https://en.wikipedia.org/wiki/File:Kasimpasa_logo.svg
+- Kocaelispor – https://en.wikipedia.org/wiki/File:Kocaelispor_logo.svg
+- Konyaspor – https://en.wikipedia.org/wiki/File:Konyaspor_logo.svg
+- Rizespor – https://en.wikipedia.org/wiki/File:%C3%87aykur_Rizespor_logo.svg
+- Samsunspor – https://en.wikipedia.org/wiki/File:Samsunspor_crest.svg
+- Trabzonspor – https://en.wikipedia.org/wiki/File:Trabzonspor_Amblem.svg
+- Aberdeen – https://en.wikipedia.org/wiki/File:Aberdeen_FC_stars_crest.svg
+- Celtic Glasgow – https://en.wikipedia.org/wiki/File:Celtic_FC_crest.svg
+- Dundee – https://en.wikipedia.org/wiki/File:Dundee_FC_2025_Crest.svg
+- Dundee United – https://en.wikipedia.org/wiki/File:Dundee_United_FC_crest.svg
+- Falkirk – https://en.wikipedia.org/wiki/File:Falkirk_FC_logo.svg
+- Heart of Midlothian – https://en.wikipedia.org/wiki/File:Heart_of_Midlothian_FC_logo.svg
+- Hibernian – https://en.wikipedia.org/wiki/File:Hibernian_FC_2026_crest.svg
+- Kilmarnock – https://en.wikipedia.org/wiki/File:Kilmarnock_FC_crest.svg
+- Motherwell – https://en.wikipedia.org/wiki/File:Motherwell_FC_crest.svg
+- Glasgow Rangers – https://en.wikipedia.org/wiki/File:Rangers_FC.svg
+- St Johnstone – https://en.wikipedia.org/wiki/File:St_Johnstone_FC_crest.svg
+- St Mirren – https://en.wikipedia.org/wiki/File:St_Mirren_FC_crest.svg
+- Austria Lustenau – https://en.wikipedia.org/wiki/File:SC_Austria_Lustenau.svg
+- Austria Wien – https://en.wikipedia.org/wiki/File:FK_Austria_Wien_Logo.png
+- Grazer AK – https://en.wikipedia.org/wiki/File:GAK_1902_Logo_Rund.svg
+- LASK – https://en.wikipedia.org/wiki/File:LASK-Logo_2023.svg
+- Rapid Wien – https://en.wikipedia.org/wiki/File:SK_Rapid_Wien_Logo.svg
+- RB Salzburg – https://en.wikipedia.org/wiki/File:FC_Red_Bull_Salzburg_logo.svg
+- Rheindorf Altach – https://en.wikipedia.org/wiki/File:SC_Rheindorf_Altach_logo.svg
+- SV Ried – https://en.wikipedia.org/wiki/File:SV_Ried_logo.svg
+- Sturm Graz – https://en.wikipedia.org/wiki/File:SK_Sturm_Graz_logo.svg
+- TSV Hartberg – https://en.wikipedia.org/wiki/File:TSV_Hartberg_logo.svg
+- Wolfsberger AC – https://en.wikipedia.org/wiki/File:Wolfsberger_AC_logo.svg
+- WSG Tirol – https://en.wikipedia.org/wiki/File:WSG_Tirol_logo.svg
+- FC Basel – https://en.wikipedia.org/wiki/File:FC_Basel_crest.svg
+- Grasshopper Zürich – https://en.wikipedia.org/wiki/File:GC_Z%C3%BCrich_Logo.svg
+- Lausanne-Sport – https://en.wikipedia.org/wiki/File:FC_Lausanne-Sport_logo.svg
+- FC Lugano – https://en.wikipedia.org/wiki/File:Logo_FC_Lugano_2025.svg
+- FC Luzern – https://en.wikipedia.org/wiki/File:FC_Luzern_crest.svg
+- Servette Genf – https://en.wikipedia.org/wiki/File:Servette_FC_crest.svg
+- FC Sion – https://en.wikipedia.org/wiki/File:FC_Sion.svg
+- FC St. Gallen – https://en.wikipedia.org/wiki/File:FC_St._Gallen_logo.svg
+- FC Thun – https://en.wikipedia.org/wiki/File:FC_Thun_Logo_2011.svg
+- FC Vaduz – https://en.wikipedia.org/wiki/File:FC_Vaduz_logo.svg
+- Young Boys Bern – https://en.wikipedia.org/wiki/File:BSC_Young_Boys.svg
+- FC Zürich – https://en.wikipedia.org/wiki/File:FC_Zurich_Logo_2022.svg
+- AEK Athen – https://en.wikipedia.org/wiki/File:AEK_Athens_FC_logo.svg
+- A.E. Kifisia – https://en.wikipedia.org/wiki/File:A.E._Kifisia_F.C._logo.svg
+- Aris Saloniki – https://en.wikipedia.org/wiki/File:Aris_Thessaloniki_F.C._logo.svg
+- Asteras Tripolis – https://en.wikipedia.org/wiki/File:Asteras_Tripolis_FC_logo.svg
+- Atromitos – https://en.wikipedia.org/wiki/File:Atromitos_F.C._logo.svg
+- Iraklis – https://en.wikipedia.org/wiki/File:Iraklis_F.C._(Thessaloniki)_logo.svg
+- Kalamata – https://en.wikipedia.org/wiki/File:Kalamata_F.C._logo.svg
+- Levadiakos – https://en.wikipedia.org/wiki/File:APO_Levadiakos_(logo).svg
+- OFI – https://en.wikipedia.org/wiki/File:OFI_Crete_F.C._logo.svg
+- Olympiakos Piräus – https://en.wikipedia.org/wiki/File:Olympiacos_FC_crest.svg
+- Panathinaikos Athen – https://en.wikipedia.org/wiki/File:Panathinaikos_F.C._logo.svg
+- Panetolikos – https://en.wikipedia.org/wiki/File:Panetolikos_F.C._logo.svg
+- PAOK Saloniki – https://en.wikipedia.org/wiki/File:PAOK_FC_logo.svg
+- Volos – https://en.wikipedia.org/wiki/File:Volos_F.C._logo.svg
+- Artis Brno – https://en.wikipedia.org/wiki/File:SK_Artis_Brno_logo.svg
+- Bohemians 1905 – https://en.wikipedia.org/wiki/File:Bohemians_Praha_1905.svg
+- Hradec Králové – https://en.wikipedia.org/wiki/File:Football_stadium_of_the_FC_Hradec_Kr%C3%A1lov%C3%A9_team.png
+- Jablonec – https://en.wikipedia.org/wiki/File:FK_Jablonec%2C_logo_2026.svg
+- Slovan Liberec – https://en.wikipedia.org/wiki/File:FC_Slovan_Liberec_logo.svg
+- Mladá Boleslav – https://en.wikipedia.org/wiki/File:Mlada_Boleslav_logo.svg
+- Sigma Olomouc – https://en.wikipedia.org/wiki/File:SK_Sigma_Olomouc_logo.svg
+- Baník Ostrava – https://en.wikipedia.org/wiki/File:FC_Banik_Ostrava_logo.svg
+- Pardubice – https://en.wikipedia.org/wiki/File:FK_Pardubice_logo.svg
+- Viktoria Pilsen – https://en.wikipedia.org/wiki/File:Viktoria_Plzen_logo.svg
+- Slavia Prag – https://en.wikipedia.org/wiki/File:SK_Slavia_Praha_full_logo.svg
+- Slovácko – https://en.wikipedia.org/wiki/File:1._FC_Slov%C3%A1cko_logo.svg
+- Sparta Prag – https://en.wikipedia.org/wiki/File:AC-Sparta-LOGO2021.svg
+- Teplice – https://en.wikipedia.org/wiki/File:FK_Teplice_logo.svg
+- Zbrojovka Brno – https://en.wikipedia.org/wiki/File:Logo_of_FC_Zbrojovka_Brno.svg
+- Zlín – https://en.wikipedia.org/wiki/File:FC_Zl%C3%ADn_logo.svg
+- AGF – https://en.wikipedia.org/wiki/File:AGF_Aarhus_logo.svg
+- Brøndby IF – https://en.wikipedia.org/wiki/File:Brondby_IF_logo.svg
+- FC Kopenhagen – https://en.wikipedia.org/wiki/File:FC_Copenhagen_logo.svg
+- Horsens – https://en.wikipedia.org/wiki/File:AC_Horsens_logo_2017.svg
+- Lyngby – https://en.wikipedia.org/wiki/File:Lyngby_Boldklub_logo_2024.svg
+- FC Midtjylland – https://en.wikipedia.org/wiki/File:FC_Midtjylland_logo.svg
+- FC Nordsjælland – https://en.wikipedia.org/wiki/File:FC_Nordsj%C3%A6lland_logo.svg
+- OB – https://en.wikipedia.org/wiki/File:Odense_Boldklub.svg
+- Randers – https://en.wikipedia.org/wiki/File:Randers_FC_logo.svg
+- Silkeborg – https://en.wikipedia.org/wiki/File:Silkeborg_IF_logo.svg
+- Sønderjyske – https://en.wikipedia.org/wiki/File:SonderjyskE_logo.svg
+- Viborg – https://en.wikipedia.org/wiki/File:Viborg_FF_logo.svg
+- Aalesund – https://en.wikipedia.org/wiki/File:Aalesunds_FK_logo.svg
+- Bodø/Glimt – https://en.wikipedia.org/wiki/File:FK_Bodo_Glimt_logo.svg
+- Brann – https://en.wikipedia.org/wiki/File:Brann_logo.svg
+- Fredrikstad – https://en.wikipedia.org/wiki/File:Fredrikstad_FK_logo.svg
+- HamKam – https://en.wikipedia.org/wiki/File:Hamarkameratene_logo.svg
+- KFUM – https://en.wikipedia.org/wiki/File:KFUM-Kameratene_logo.svg
+- Kristiansund BK – https://en.wikipedia.org/wiki/File:Kristiansund_BK_logo.svg
+- Lillestrøm – https://en.wikipedia.org/wiki/File:Lillestrom_SK_logo.svg
+- Molde – https://en.wikipedia.org/wiki/File:Molde_Fotball_Logo.svg
+- Rosenborg – https://en.wikipedia.org/wiki/File:Rosenborg_logo_RGB.svg
+- Sandefjord Fotball – https://en.wikipedia.org/wiki/File:Sandefjord_Fotball_logo.svg
+- Sarpsborg 08 – https://en.wikipedia.org/wiki/File:Sarpsborg_08_FF_logo.svg
+- Start – https://en.wikipedia.org/wiki/File:Start_Kristiansand_Logo.svg
+- Tromsø – https://en.wikipedia.org/wiki/File:Troms%C3%B8_IL_logo.svg
+- Vålerenga – https://en.wikipedia.org/wiki/File:V%C3%A5lerenga_Oslo_logo.svg
+- Viking – https://en.wikipedia.org/wiki/File:Viking_FK_logo_2020.svg
+- AIK – https://en.wikipedia.org/wiki/File:AIK_logo.svg
+- BK Häcken – https://en.wikipedia.org/wiki/File:BK_Hacken_logo.svg
+- Degerfors IF – https://en.wikipedia.org/wiki/File:Degerfors_IF_logo.svg
+- Djurgårdens IF – https://en.wikipedia.org/wiki/File:Djurgardens_IF_logo.svg
+- GAIS – https://en.wikipedia.org/wiki/File:GAIS_logo.svg
+- Halmstads BK – https://en.wikipedia.org/wiki/File:Halmstad_BK_logo.svg
+- Hammarby IF – https://en.wikipedia.org/wiki/File:Hammarby_IF_logo.svg
+- IF Brommapojkarna – https://en.wikipedia.org/wiki/File:IF_Brommapojkarna_logo.svg
+- IF Elfsborg – https://en.wikipedia.org/wiki/File:IF_Elfsborg_logo.svg
+- IFK Göteborg – https://en.wikipedia.org/wiki/File:IFK_Goteborg_logo.svg
+- IK Sirius – https://en.wikipedia.org/wiki/File:IK_Sirius_logo.svg
+- Kalmar FF – https://en.wikipedia.org/wiki/File:Kalmar_FF_logo.svg
+- Malmö FF – https://en.wikipedia.org/wiki/File:Malmo_FF_logo.svg
+- Mjällby AIF – https://en.wikipedia.org/wiki/File:Mjallby_AIF_logo.svg
+- Västerås SK – https://en.wikipedia.org/wiki/File:Vasteras_SK_logo.svg
+- Örgryte IS – https://en.wikipedia.org/wiki/File:Orgryte_IS_logo.svg
+- Cracovia – https://en.wikipedia.org/wiki/File:Cracovia_(football_club)_logo.svg
+- GKS Katowice – https://en.wikipedia.org/wiki/File:GKS_Katowice_crest.svg
+- Górnik Zabrze – https://en.wikipedia.org/wiki/File:G%C3%B3rnik_Zabrze_crest.svg
+- Jagiellonia Białystok – https://en.wikipedia.org/wiki/File:Jagiellonia_Bia%C5%82ystok_logo.svg
+- Korona Kielce – https://en.wikipedia.org/wiki/File:Korona_Kielce_crest.png
+- Lech Posen – https://en.wikipedia.org/wiki/File:KKS_Lech_Pozna%C5%84.svg
+- Legia Warschau – https://en.wikipedia.org/wiki/File:Legia_Warsaw_logo.svg
+- Motor Lublin – https://en.wikipedia.org/wiki/File:Motor_Lublin.svg
+- Piast Gliwice – https://en.wikipedia.org/wiki/File:GKS_Piast_Gliwice.svg
+- Pogoń Szczecin – https://en.wikipedia.org/wiki/File:Pogon_Szczecin_logo.svg
+- Radomiak Radom – https://en.wikipedia.org/wiki/File:Herb_radomiaka_300dpi.png
+- Raków Częstochowa – https://en.wikipedia.org/wiki/File:Rks_rakow_crest_ai.svg
+- Śląsk Wrocław – https://en.wikipedia.org/wiki/File:%C5%9Al%C4%85sk_Wroc%C5%82aw_logo.svg
+- Widzew Łódź – https://en.wikipedia.org/wiki/File:Widzew_Lodz.svg
+- Wieczysta Kraków – https://en.wikipedia.org/wiki/File:Wieczysta_Krak%C3%B3w_logo.svg
+- Wisła Kraków – https://en.wikipedia.org/wiki/File:Wis%C5%82a_Krak%C3%B3w_logo.svg
+- Wisła Płock – https://en.wikipedia.org/wiki/File:Wis%C5%82a_P%C5%82ock_logo.svg
+- Zagłębie Lubin – https://en.wikipedia.org/wiki/File:Zag%C5%82%C4%99bie_Lubin_crest.svg
+- Dinamo Zagreb – https://en.wikipedia.org/wiki/File:Logo_GNK_Dinamo_Zagreb_(2019).svg
+- Gorica – https://en.wikipedia.org/wiki/File:HNK_Gorica_logo.svg
+- Hajduk Split – https://en.wikipedia.org/wiki/File:HNK_Hajduk_Split_logo.svg
+- Istra 1961 – https://en.wikipedia.org/wiki/File:NKIstra1961_logo.svg
+- Lokomotiva – https://en.wikipedia.org/wiki/File:NK_Lokomotiva_Zagreb.svg
+- Osijek – https://en.wikipedia.org/wiki/File:NK_Osijek_logo.svg
+- Rijeka – https://en.wikipedia.org/wiki/File:HNK_Rijeka_logo.webp
+- Rudeš – https://en.wikipedia.org/wiki/File:NK_Rude%C5%A1.svg
+- Slaven Belupo – https://en.wikipedia.org/wiki/File:NK_Slaven_Belupo_logo.svg
+- Varaždin – https://en.wikipedia.org/wiki/File:NK_Varazdin_(2012).svg
+- Čukarički – https://en.wikipedia.org/wiki/File:FK_Cukaricki_logo.svg
+- IMT – https://en.wikipedia.org/wiki/File:FK_IMT_logo.svg
+- Mačva Šabac – https://en.wikipedia.org/wiki/File:FK_Ma%C4%8Dva.svg
+- Mladost Lučani – https://en.wikipedia.org/wiki/File:FK_Mladost_Lucani_logo.svg
+- Novi Pazar – https://en.wikipedia.org/wiki/File:Fk-novi-pazar-logo.svg
+- OFK Beograd – https://en.wikipedia.org/wiki/File:OFK_Beograd_logo.svg
+- Partizan Belgrad – https://en.wikipedia.org/wiki/File:FK_Partizan.svg
+- Radnički Kragujevac – https://en.wikipedia.org/wiki/File:FK_Radnicki_Kragujevac_logo.svg
+- Radnički Niš – https://en.wikipedia.org/wiki/File:Radni%C4%8Dki_Ni%C5%A1.svg
+- Radnik Surdulica – https://en.wikipedia.org/wiki/File:FK_Radnik_Surdulica_logo.svg
+- Roter Stern Belgrad – https://en.wikipedia.org/wiki/File:Red_Star_Belgrade_crest.svg
+- Vojvodina – https://en.wikipedia.org/wiki/File:Logo_FK_Vojvodina.svg
+- Železničar Pančevo – https://en.wikipedia.org/wiki/File:FK_%C5%BDelezni%C4%8Dar_Pan%C4%8Devo_logo.svg
+- Zemun – https://en.wikipedia.org/wiki/File:FK_Zemun.svg
+- Bukovyna Chernivtsi – https://en.wikipedia.org/wiki/File:Bukovyna_Chernivtsi.png
+- Chornomorets Odesa – https://en.wikipedia.org/wiki/File:Chornomorets_Odessa_Logo_2021.svg
+- Dynamo Kiew – https://en.wikipedia.org/wiki/File:Futbolny_Klub_Dynamo_Kyiv_logo.svg
+- Epitsentr Kamianets-Podilskyi – https://en.wikipedia.org/wiki/File:Epicentr_fc_logo.png
+- Karpaty Lviv – https://en.wikipedia.org/wiki/File:FC_Karpaty_Lviv.svg
+- Kharkiv – https://en.wikipedia.org/wiki/File:FC_Kharkiv_new_logo.png
+- Kolos Kovalivka – https://en.wikipedia.org/wiki/File:FCKolos2018.svg
+- Kryvbas Kryvyi Rih – https://en.wikipedia.org/wiki/File:FC_Kryvbas_Kryvyi_Rih_(2020).png
+- Kudrivka – https://en.wikipedia.org/wiki/File:FC_Kudrivka_logoo.svg
+- Livyi Bereh Kyiv – https://en.wikipedia.org/wiki/File:FC_Livyi_Bereh_Kyiv_logo.png
+- LNZ Cherkasy – https://en.wikipedia.org/wiki/File:LNZ_Cherkasy_logo.png
+- Obolon Kyiv – https://en.wikipedia.org/wiki/File:FC_Obolon_Kyiv.png
+- Polissia Zhytomyr – https://en.wikipedia.org/wiki/File:FC_Polissya_Zhytomyr.png
+- Schachtar Donezk – https://en.wikipedia.org/wiki/File:FC_Shakhtar_Donetsk.svg
+- Veres Rivne – https://en.wikipedia.org/wiki/File:%D0%95%D0%BC%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D0%A0%D0%9D%D0%9A_%D0%92%D0%B5%D1%80%D0%B5%D1%81_2020.png
+- Zorya Luhansk – https://en.wikipedia.org/wiki/File:FC_Zorya_Luhansk_logo.svg
+- Athletico Paranaense – https://en.wikipedia.org/wiki/File:Athletico_Paranaense_(Logo_2019).svg
+- Atlético Mineiro – https://en.wikipedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg
+- Bahia – https://en.wikipedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg
+- Corinthians – https://en.wikipedia.org/wiki/File:Sport_Club_Corinthians_Paulista_crest.svg
+- Coritiba – https://en.wikipedia.org/wiki/File:Coritiba_Foot_Ball_Club_logo.svg
+- Cruzeiro – https://en.wikipedia.org/wiki/File:Cruzeiro_Esporte_Clube_(logo).svg
+- Flamengo – https://en.wikipedia.org/wiki/File:Clube_de_Regatas_do_Flamengo_logo.svg
+- Fluminense – https://en.wikipedia.org/wiki/File:Fluminense_Football_Club.svg
+- Fortaleza – https://en.wikipedia.org/wiki/File:Fortaleza_Esporte_Clube_logo.svg
+- Grêmio – https://en.wikipedia.org/wiki/File:Gremio_logo.svg
+- Juventude – https://en.wikipedia.org/wiki/File:Esporte_Clube_Juventude_logo.svg
+- Mirassol – https://en.wikipedia.org/wiki/File:Mirassol_Futebol_Clube.svg
+- Novorizontino – https://en.wikipedia.org/wiki/File:Gr%C3%AAmio_Novorizontino.svg
+- Palmeiras – https://en.wikipedia.org/wiki/File:Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg
+- Red Bull Bragantino – https://en.wikipedia.org/wiki/File:Red_Bull_Bragantino_logo.svg
+- Santos – https://en.wikipedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_two_stars_and_a_golden_crown).svg
+- São Paulo – https://en.wikipedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg
+- Vasco da Gama – https://en.wikipedia.org/wiki/File:Club_de_Regatas_Vasco_da_Gama_logo_(2021).svg
+- Vila Nova – https://en.wikipedia.org/wiki/File:Vila_Nova_Logo_Oficial.svg
+- Vitória – https://en.wikipedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_(2024).svg
+- Aldosivi – https://en.wikipedia.org/wiki/File:Aldosivi_logo.svg
+- Argentinos Juniors – https://en.wikipedia.org/wiki/File:Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors_logo.svg
+- Atlético Tucumán – https://en.wikipedia.org/wiki/File:Atletico_tucuman_nuevo2.svg
+- Banfield – https://en.wikipedia.org/wiki/File:CA_Banfield_(2014).svg
+- Barracas Central – https://en.wikipedia.org/wiki/File:Barracas_central_logo.svg
+- Belgrano – https://en.wikipedia.org/wiki/File:Club_Atl%C3%A9tico_Belgrano_2026.svg
+- Boca Juniors – https://en.wikipedia.org/wiki/File:Boca_Juniors_logo18.svg
+- Central Córdoba – https://en.wikipedia.org/wiki/File:Central_Cordoba_SdE_crest_(2025).svg
+- Defensa y Justicia – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Social_y_Deportivo_Defensa_y_Justicia.svg
+- Deportivo Riestra – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Deportivo_Riestra.svg
+- Estudiantes – https://en.wikipedia.org/wiki/File:Estudiantes_de_la_Plata_crest_(2025)_cropped.svg
+- Estudiantes – https://en.wikipedia.org/wiki/File:Escudo_Asociacion_Atl%C3%A9tica_Estudiantes_de_R%C3%ADo_Cuarto.svg
+- Gimnasia y Esgrima – https://en.wikipedia.org/wiki/File:Gimnasia_Esgrima_LP_logo.svg
+- Gimnasia y Esgrima – https://en.wikipedia.org/wiki/File:Escudo_Club_Atl%C3%A9tico_Gimnasia_y_Esgrima_Mendoza.png
+- Huracán – https://en.wikipedia.org/wiki/File:Emblema_oficial_del_Club_Atl%C3%A9tico_Hurac%C3%A1n.svg
+- Independiente Rivadavia – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Independiente_Rivadavia.svg
+- Instituto – https://en.wikipedia.org/wiki/File:Instituto_acc_cordoba_logo.svg
+- Lanús – https://en.wikipedia.org/wiki/File:Escudo_de_Lan%C3%BAs_(sin_estrellas).svg
+- Newell's Old Boys – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Newell's_Old_Boys_de_Rosario.svg
+- Platense – https://en.wikipedia.org/wiki/File:Club_Alt%C3%A9tico_Platense_crest_(2025).svg
+- Racing Club – https://en.wikipedia.org/wiki/File:Escudo_de_Racing_Club_(2014).svg
+- River Plate – https://en.wikipedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg
+- Rosario Central – https://en.wikipedia.org/wiki/File:Rosario_Central_logo.svg
+- San Lorenzo – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro.svg
+- Sarmiento – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Sarmiento_de_Jun%C3%ADn.svg
+- Talleres – https://en.wikipedia.org/wiki/File:Escudo_Talleres_2015.svg
+- Tigre – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Tigre_-_2019.svg
+- Unión Santa Fe – https://en.wikipedia.org/wiki/File:Escudo_club_Atl%C3%A9tico_Uni%C3%B3n_de_santa_fe.svg
+- Vélez Sarsfield – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield.svg
+- Atlante – https://en.wikipedia.org/wiki/File:Atlante_FC_2022_Logo.svg
+- Atlas – https://en.wikipedia.org/wiki/File:F%C3%BAtbol_Club_Atlas.svg
+- Atlético San Luis – https://en.wikipedia.org/wiki/File:Atl%C3%A9tico_San_Luis_Logo_Proper.svg
+- Cruz Azul – https://en.wikipedia.org/wiki/File:Club_de_Futbol_Cruz_Azul_logo.svg
+- Guadalajara – https://en.wikipedia.org/wiki/File:Guadalajara_CD.svg
+- Juárez – https://en.wikipedia.org/wiki/File:FC_Ju%C3%A1rez_logo.svg
+- León – https://en.wikipedia.org/wiki/File:Club_Leon_Logo.svg
+- Monterrey – https://en.wikipedia.org/wiki/File:Club_de_F%C3%BAtbol_Monterrey_logo.svg
+- Necaxa – https://en.wikipedia.org/wiki/File:Club_Necaxa_Logo.svg
+- Pachuca – https://en.wikipedia.org/wiki/File:Pachuca_Tuzos_logo.svg
+- Puebla – https://en.wikipedia.org/wiki/File:Club_Puebla_logo.svg
+- Pumas UNAM – https://en.wikipedia.org/wiki/File:Club_Universidad_Nacional_logo.svg
+- Querétaro – https://en.wikipedia.org/wiki/File:Quer%C3%A9taro_F.C._logo.svg
+- Santos Laguna – https://en.wikipedia.org/wiki/File:Santos_Laguna_logo.svg
+- Tijuana – https://en.wikipedia.org/wiki/File:Club_Tijuana_logo.svg
+- Toluca – https://en.wikipedia.org/wiki/File:Club_Toluca_Logo.svg
+- Atlanta United – https://en.wikipedia.org/wiki/File:Atlanta_MLS.svg
+- Charlotte – https://en.wikipedia.org/wiki/File:Charlotte_FC_logo.svg
+- Chicago Fire – https://en.wikipedia.org/wiki/File:CHI_Logo-2021.svg
+- FC Cincinnati – https://en.wikipedia.org/wiki/File:FC_Cincinnati_primary_logo_2018.svg
+- Columbus Crew – https://en.wikipedia.org/wiki/File:Columbus_Crew_logo_2021.svg
+- D.C. United – https://en.wikipedia.org/wiki/File:D.C._United_logo_(2016).svg
+- Inter Miami CF – https://en.wikipedia.org/wiki/File:Inter_Miami_CF_logo.svg
+- CF Montréal – https://en.wikipedia.org/wiki/File:Logo_of_CF_Montreal_2023.svg
+- Nashville – https://en.wikipedia.org/wiki/File:Nashville_SC_MLS_2020.svg
+- New England Revolution – https://en.wikipedia.org/wiki/File:Logo_of_New_England_Revolution_(2021).svg
+- New York City – https://en.wikipedia.org/wiki/File:Logo_New_York_City_FC_2025.svg
+- New York Red Bulls – https://en.wikipedia.org/wiki/File:New_York_Red_Bulls_logo.svg
+- Orlando City – https://en.wikipedia.org/wiki/File:Orlando_City_2014.svg
+- Philadelphia Union – https://en.wikipedia.org/wiki/File:Philadelphia_Union_2018_logo.svg
+- Toronto – https://en.wikipedia.org/wiki/File:Toronto_FC_Logo.svg
+- Austin – https://en.wikipedia.org/wiki/File:Austin_FC_logo.svg
+- Colorado Rapids – https://en.wikipedia.org/wiki/File:Colorado_Rapids_logo.svg
+- FC Dallas – https://en.wikipedia.org/wiki/File:FC_Dallas_logo.svg
+- Houston Dynamo – https://en.wikipedia.org/wiki/File:Houston_Dynamo_FC_logo.svg
+- Sporting Kansas City – https://en.wikipedia.org/wiki/File:Sporting_Kansas_City_logo.svg
+- LA Galaxy – https://en.wikipedia.org/wiki/File:Los_Angeles_Galaxy_logo.svg
+- Los Angeles – https://en.wikipedia.org/wiki/File:Los_Angeles_Football_Club.svg
+- Minnesota United – https://en.wikipedia.org/wiki/File:Minnesota_United_FC_(MLS)_Primary_logo.svg
+- Portland Timbers – https://en.wikipedia.org/wiki/File:Portland_Timbers_logo.svg
+- Real Salt Lake – https://en.wikipedia.org/wiki/File:Real_Salt_Lake_2010.svg
+- San Diego – https://en.wikipedia.org/wiki/File:San_Diego_FC_logo.svg
+- San Jose Earthquakes – https://en.wikipedia.org/wiki/File:San_Jose_Earthquakes_2014.svg
+- Seattle Sounders – https://en.wikipedia.org/wiki/File:Seattle_Sounders_logo.svg
+- St. Louis City – https://en.wikipedia.org/wiki/File:Logo_of_St._Louis_City_SC.svg
+- Vancouver Whitecaps – https://en.wikipedia.org/wiki/File:Vancouver_Whitecaps_logo.svg
+- Abha – https://en.wikipedia.org/wiki/File:Abha_Club_Logo.svg
+- Al-Ahli – https://en.wikipedia.org/wiki/File:Al_Ahli_Saudi_FC_logo.svg
+- Al-Diriyah – https://en.wikipedia.org/wiki/File:Diriyah_Club_Logo.svg
+- Al-Ettifaq – https://en.wikipedia.org/wiki/File:Al-Ettifaq_FC_logo.svg
+- Al-Faisaly – https://en.wikipedia.org/wiki/File:Al_Faisaly_FC_logo.svg
+- Al-Fateh – https://en.wikipedia.org/wiki/File:Al_Fateh_SC_Logo.svg
+- Al-Fayha – https://en.wikipedia.org/wiki/File:Al-Fayha_FC.svg
+- Al-Hazem – https://en.wikipedia.org/wiki/File:Al-Hazem_FC_Logo.svg
+- Al-Hilal – https://en.wikipedia.org/wiki/File:Al_Hilal_SFC_Logo.svg
+- Al-Ittihad – https://en.wikipedia.org/wiki/File:Al-Ittihad_Club_(Jeddah)_logo.svg
+- Al-Khaleej – https://en.wikipedia.org/wiki/File:Al-Khaleej_FC_Logo.svg
+- Al-Kholood – https://en.wikipedia.org/wiki/File:Al_Kholood_Club_Logo.svg
+- Al-Nassr – https://en.wikipedia.org/wiki/File:Nassr_FC_Logo.svg
+- Al-Qadsiah – https://en.wikipedia.org/wiki/File:QAD_LOGO.png
+- Al-Riyadh – https://en.wikipedia.org/wiki/File:Al-Riyadh_SC.svg
+- Al-Shabab – https://en.wikipedia.org/wiki/File:Al_Shabab_FC_(Riyadh).svg
+- Al-Taawoun – https://en.wikipedia.org/wiki/File:Al_Taawoun_FC_Logo.svg
+- Neom – https://en.wikipedia.org/wiki/File:Neom_SC_logo.svg
+- Kashima Antlers – https://en.wikipedia.org/wiki/File:Kashima_Antlers.svg
+- Mito HollyHock – https://en.wikipedia.org/wiki/File:Mito_HollyHock_logo.svg
+- Urawa Red Diamonds – https://en.wikipedia.org/wiki/File:Urawa_Red_Diamonds_logo.svg
+- JEF United Chiba – https://en.wikipedia.org/wiki/File:JEF_United_Chiba_logo.svg
+- Kashiwa Reysol – https://en.wikipedia.org/wiki/File:Kashiwa_Reysol_logo.svg
+- FC Tokyo – https://en.wikipedia.org/wiki/File:FC_Tokyo_(logo).svg
+- Tokyo Verdy – https://en.wikipedia.org/wiki/File:Tokyo_Verdy_logo.svg
+- Machida Zelvia – https://en.wikipedia.org/wiki/File:FC_Machida_Zelvia_(logo).svg
+- Kawasaki Frontale – https://en.wikipedia.org/wiki/File:Kawasaki_Frontale_logo.svg
+- Yokohama F. Marinos – https://en.wikipedia.org/wiki/File:Yokohama_F_Marinos_logo.svg
+- Shimizu S-Pulse – https://en.wikipedia.org/wiki/File:Shimizu_S-Pulse_logo.svg
+- Nagoya Grampus – https://en.wikipedia.org/wiki/File:Nagoya_Grampus_Logo.svg
+- Kyoto Sanga – https://en.wikipedia.org/wiki/File:Kyoto_Sanga_FC_logo.svg
+- Gamba Osaka – https://en.wikipedia.org/wiki/File:Gamba_Osaka_logo.svg
+- Cerezo Osaka – https://en.wikipedia.org/wiki/File:Cerezo_Osaka_logo.svg
+- Vissel Kobe – https://en.wikipedia.org/wiki/File:Vissel_Kobe_logo.svg
+- Fagiano Okayama – https://en.wikipedia.org/wiki/File:Fagiano_Okayama_logo.svg
+- Sanfrecce Hiroshima – https://en.wikipedia.org/wiki/File:Sanfrecce_Hiroshima_logo.svg
+- Avispa Fukuoka – https://en.wikipedia.org/wiki/File:Avispa_Fukuoka_logo.svg
+- V-Varen Nagasaki – https://en.wikipedia.org/wiki/File:V-Varen_Nagasaki_logo.svg
+- Al Ahly Kairo – https://en.wikipedia.org/wiki/File:Al_Ahly_SC_logo.svg
+- Zamalek Kairo – https://en.wikipedia.org/wiki/File:Zamalek_SC_logo.svg
+- Pyramids – https://en.wikipedia.org/wiki/File:Pyramids_FC_(2020).png
+- Wydad Casablanca – https://en.wikipedia.org/wiki/File:Wydad_AC_crest_(2022).svg
+- Raja Casablanca – https://en.wikipedia.org/wiki/File:Raja_CA_logo.png
+- RS Berkane – https://en.wikipedia.org/wiki/File:RS_Berkane_(logo).png
+- AS FAR Rabat – https://en.wikipedia.org/wiki/File:AS_FAR_logo.png
+- Espérance Tunis – https://en.wikipedia.org/wiki/File:Esp%C3%A9rance_Sportive_de_Tunis_logo.png
+- Étoile du Sahel – https://en.wikipedia.org/wiki/File:Logo_Etoile_du_Sahel.svg
+- Mamelodi Sundowns – https://en.wikipedia.org/wiki/File:Mamelodi_Sundowns_F.C.svg
+- Orlando Pirates – https://en.wikipedia.org/wiki/File:Orlando_Pirates_FC_logo.svg
+- Kaizer Chiefs – https://en.wikipedia.org/wiki/File:Kaizer_Chiefs_logo.svg
+- TP Mazembe – https://en.wikipedia.org/wiki/File:TP_Mazembe_Logo.svg
+- USM Alger – https://en.wikipedia.org/wiki/File:USMAlger4Stars.png
+- MC Alger – https://en.wikipedia.org/wiki/File:Mouloudia_logo_2024.png
+- CR Belouizdad – https://en.wikipedia.org/wiki/File:CRB1.png
+- Simba – https://en.wikipedia.org/wiki/File:Simba_Sports_Club.png
+- Young Africans – https://en.wikipedia.org/wiki/File:Young_Africans_SC_(logo).png
+- ASEC Mimosas – https://en.wikipedia.org/wiki/File:ASEC_Mimosas.png
+- Al-Hilal Omdurman – https://en.wikipedia.org/wiki/File:Al-Hilal_Club_(Omdurman)_logo.png
+- Ulsan HD – https://en.wikipedia.org/wiki/File:Ulsan_Hyundai_FC.svg
+- Jeonbuk Hyundai Motors – https://en.wikipedia.org/wiki/File:Jeonbuk_Hyundai_Motors.svg
+- Pohang Steelers – https://en.wikipedia.org/wiki/File:Pohang_Steelers_emblem_(5_stars).svg
+- FC Seoul – https://en.wikipedia.org/wiki/File:FC_Seoul_logo.svg
+- Al Sadd – https://en.wikipedia.org/wiki/File:Al_Sadd_SC_logo.svg
+- Al-Duhail – https://en.wikipedia.org/wiki/File:Al-Duhail_SC_(logo).svg
+- Al-Rayyan – https://en.wikipedia.org/wiki/File:Al-Rayyan_SC_logo.svg
+- Al Ain – https://en.wikipedia.org/wiki/File:Al_Ain_FC_logo.svg
+- Shabab Al Ahli Club – https://en.wikipedia.org/wiki/File:Shabab_Al_Ahli_logo.svg
+- Al Wasl – https://en.wikipedia.org/wiki/File:Al_Wasl_FC_Logo.svg
+- Shanghai Port – https://en.wikipedia.org/wiki/File:Shanghai_Port_F.C.svg
+- Shanghai Shenhua – https://en.wikipedia.org/wiki/File:Shanghai_Shenhua_F.C.svg
+- Persepolis – https://en.wikipedia.org/wiki/File:FC_Persepolis_Official_Logo.svg
+- Esteghlal – https://en.wikipedia.org/wiki/File:Esteghlal_F.C._Logo.svg
+- Sepahan – https://en.wikipedia.org/wiki/File:Sepahan_New_Logo.svg
+- Buriram United – https://en.wikipedia.org/wiki/File:Buriram_United_logo.svg
+- Johor Darul Ta'zim – https://en.wikipedia.org/wiki/File:Johor_Darul_Ta'zim_F.C..svg
+- Melbourne City – https://en.wikipedia.org/wiki/File:Melbourne_City_FC.svg
+- Sydney – https://en.wikipedia.org/wiki/File:Sydney_FC_Logo.svg
+- Pakhtakor – https://en.wikipedia.org/wiki/File:Pakhtakor_FC_logo.svg
+- Peñarol – https://en.wikipedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg
+- Nacional Montevideo – https://en.wikipedia.org/wiki/File:Club_Nacional_de_Football_logo.svg
+- LDU Quito – https://en.wikipedia.org/wiki/File:Liga_Deportiva_Universitaria_(Ecuador)_logo_(5_stars).svg
+- Independiente del Valle – https://en.wikipedia.org/wiki/File:Club_de_Alto_Rendimiento_Especializado_Independiente_del_Valle_logo.svg
+- Barcelona Guayaquil – https://en.wikipedia.org/wiki/File:Barcelona_Sporting_Club_(Guayaquil%2C_Ecuador)_logo.svg
+- Atlético Nacional – https://en.wikipedia.org/wiki/File:Atletico_Nacional_Logo.svg
+- Millonarios – https://en.wikipedia.org/wiki/File:Millonarios_F%C3%BAtbol_Club_logo.svg
+- Junior – https://en.wikipedia.org/wiki/File:Junior_Barranquilla_logo.svg
+- Club Olimpia – https://en.wikipedia.org/wiki/File:Club_Olimpia_logo.svg
+- Cerro Porteño – https://en.wikipedia.org/wiki/File:Escudo_Club_Cerro_Porte%C3%B1o_2023-Actual.svg
+- Club Libertad – https://en.wikipedia.org/wiki/File:Club_Libertad.png
+- Colo-Colo – https://en.wikipedia.org/wiki/File:Colo-Colo.svg
+- Universidad de Chile – https://en.wikipedia.org/wiki/File:Emblema_del_Club_Universidad_de_Chile.png
+- Universidad Católica – https://en.wikipedia.org/wiki/File:Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg
+- Universitario Lima – https://en.wikipedia.org/wiki/File:Logo_oficial_de_Universitario.svg
+- Alianza Lima – https://en.wikipedia.org/wiki/File:Escudo_Alianza_Lima.svg
+- Sporting Cristal – https://en.wikipedia.org/wiki/File:Escudo_de_Sporting_Cristal_2025.svg
+- Club Bolívar – https://en.wikipedia.org/wiki/File:Club_Bol%C3%ADvar_logo.svg
+- The Strongest – https://en.wikipedia.org/wiki/File:Club_the_strongest_escudo_transparent_background_png_700px.png
+- Caracas – https://en.wikipedia.org/wiki/File:Caracas_F.C.svg
+- Auckland City – https://en.wikipedia.org/wiki/File:Auckland_City_Football_Club_logo.svg
+- Auckland – https://en.wikipedia.org/wiki/File:Auckland_FC_logo.svg
+- Wellington Phoenix – https://en.wikipedia.org/wiki/File:Wellington_Phoenix_FC_logo.svg
+- Deportivo Saprissa – https://en.wikipedia.org/wiki/File:Escudo_Saprissa_2012.svg
+- L.D. Alajuelense – https://en.wikipedia.org/wiki/File:Logo_LDA.png
+- C.S. Herediano – https://en.wikipedia.org/wiki/File:C.S._Herediano.svg
+- C.D. Olimpia – https://en.wikipedia.org/wiki/File:Club_Olimpia_Deportivo_logo.svg
+- F.C. Motagua – https://en.wikipedia.org/wiki/File:F.C._Motagua.png
+- C.S.D. Comunicaciones – https://en.wikipedia.org/wiki/File:Comunicaciones_fc_logo.png

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fußball-Welt-Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1796483462225">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="brand" data-go=""><span class="logo">⚽</span><div><div class="brand-t">FUSSBALL-WELT</div><div class="brand-s" id="hdrDate"></div></div></div>
+  <div class="search"><input id="gq" placeholder="Verein, Spieler oder Land suchen …" autocomplete="off" aria-label="Suche"><div class="sres" id="gqR" hidden></div></div>
+  <div class="ctrl" id="ctrl">
+    <button class="btn primary" id="btnCareer" style="display:none" title="Spult vor bis zu deinem nächsten Spiel">▶ Mein nächstes Spiel</button>
+    <button class="btn primary" id="btnNext" style="display:none" title="Spielt den nächsten Tag mit Spielen (Taste N)">▶ Nächster Spieltag</button>
+    <button class="btn" id="btnWeek" title="Spult eine Woche vor (Taste W)">⏩ Woche</button>
+    <button class="btn" id="btnMonth" style="display:none" title="Spult einen Monat vor (Taste M)">⏩ Monat</button>
+    <button class="btn" id="btnSeason" title="Spult bis zum Beginn der nächsten Saison vor">⏭ Saisonende</button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="nav" aria-label="Hauptnavigation"></nav>
+  <div>
+    <main id="view"></main>
+    <footer class="foot">Inoffizielles Fan-Projekt. Kader, Vereine und Spielerfotos: Wikipedia / Wikimedia Commons (freie Lizenzen, Quellen in img/QUELLEN.md). Vereinswappen und Wettbewerbs-Logos: Wikipedia – geschützte Marken, nur für den privaten Gebrauch. Gesichter erfundener Spieler sind gemalt (KI), Stand Dezember 2026. Alle Ergebnisse, Transfers und Entwicklungen sind simuliert.</footer>
+  </div>
+</div>
+<div class="modal" id="modal" hidden><div class="modal-box"><button class="modal-x" id="modalX" aria-label="Schließen">×</button><div id="modalBody"></div></div></div>
+<div class="busy" id="busy" hidden><div class="box"><h2 id="busyT">Simulation läuft …</h2><div class="bar"><i id="busyBar"></i></div><div class="mut" id="busyS"></div><button class="btn sm mt" id="busyStop">Anhalten</button></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="shc"><path d="M3 2h26v16c0 9-7 13-13 16C10 31 3 27 3 18z"/></clipPath></defs></svg>
+<script src="js/core.js?v=1796483462225"></script>
+<script src="js/world.js?v=1796483462225"></script>
+<script src="js/db.js?v=1796483462225"></script>
+<script src="js/match.js?v=1796483462225"></script>
+<script src="js/comp.js?v=1796483462225"></script>
+<script src="js/gen.js?v=1796483462225"></script>
+<script src="js/nat.js?v=1796483462225"></script>
+<script src="js/transfer.js?v=1796483462225"></script>
+<script src="js/season.js?v=1796483462225"></script>
+<script src="js/storage.js?v=1796483462225"></script>
+<script src="js/logos.js?v=1796483462225"></script>
+<script src="js/complogos.js?v=1796483462225"></script>
+<script src="js/photos.js?v=1796483462225"></script>
+<script src="js/faces.js?v=1796483462225"></script>
+<script src="js/ui.js?v=1796483462225"></script>
+<script src="js/pages.js?v=1796483462225"></script>
+<script src="js/natcoach.js?v=1796483462225"></script>
+<script src="js/sound.js?v=1796483462225"></script>
+<script src="js/live.js?v=1796483462225"></script>
+<script src="js/career.js?v=1796483462225"></script>
+<script src="js/career2.js?v=1796483462225"></script>
+<script src="js/career3.js?v=1796483462225"></script>
+<script src="js/pages2.js?v=1796483462225"></script>
+</body>
+</html>

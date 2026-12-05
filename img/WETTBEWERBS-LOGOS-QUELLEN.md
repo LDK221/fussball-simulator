@@ -1,0 +1,60 @@
+# Quellen der Wettbewerbs-Logos
+
+Die Logos stammen aus Wikipedia. Sie sind geschützte Marken der Verbände und Ligen und hier nur für den privaten Gebrauch auf dem eigenen Rechner gedacht. Bitte die Seite mit diesen Logos nicht veröffentlichen oder weitergeben.
+
+- GER1 (Bundesliga) – https://en.wikipedia.org/wiki/File:Bundesliga_logo_(2017).svg
+- GER2 (2. Bundesliga) – https://en.wikipedia.org/wiki/File:2._Bundesliga_logo.svg
+- GER3 (3. Liga) – https://en.wikipedia.org/wiki/File:3._Liga_logo_(2019).svg
+- ENG1 (Premier League) – https://en.wikipedia.org/wiki/File:Premier_League_Logo.svg
+- ENG2 (EFL Championship) – https://en.wikipedia.org/wiki/File:EFL_Championship_Logo.svg
+- ENG3 (EFL League One) – https://en.wikipedia.org/wiki/File:EFL_League_One_Logo.svg
+- ESP1 (La Liga) – https://en.wikipedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg
+- ESP2 (Segunda División) – https://en.wikipedia.org/wiki/File:LaLiga_Hypermotion_2023_Vertical_Logo.svg
+- ESP3A (Primera Federación) – https://en.wikipedia.org/wiki/File:Primera_Federaci%C3%B3n.svg
+- ESP3B (Primera Federación) – https://en.wikipedia.org/wiki/File:Primera_Federaci%C3%B3n.svg
+- ITA1 (Serie A) – https://en.wikipedia.org/wiki/File:Serie_A_ENILIVE_logo.svg
+- ITA2 (Serie B) – https://en.wikipedia.org/wiki/File:Serie_BKT_logo.svg
+- ITA3A (Serie C) – https://en.wikipedia.org/wiki/File:Serie_C_sky_wifi_2025-2026.png
+- ITA3B (Serie C) – https://en.wikipedia.org/wiki/File:Serie_C_sky_wifi_2025-2026.png
+- ITA3C (Serie C) – https://en.wikipedia.org/wiki/File:Serie_C_sky_wifi_2025-2026.png
+- FRA1 (Ligue 1) – https://en.wikipedia.org/wiki/File:Logo_Ligue_1_McDonald's_2024.svg
+- FRA2 (Ligue 2) – https://en.wikipedia.org/wiki/File:Logo_Ligue_2_BKT_2024.svg
+- POR1 (Primeira Liga) – https://en.wikipedia.org/wiki/File:Liga_Portugal_Betclic_logo.svg
+- BEL1 (Belgian Pro League) – https://en.wikipedia.org/wiki/File:Jupilier_Pro_League_(black).png
+- TUR1 (Süper Lig) – https://en.wikipedia.org/wiki/File:Turkish_S%C3%BCper_Lig_logo_(2024).svg
+- SCO1 (Scottish Premiership) – https://en.wikipedia.org/wiki/File:Scottish_Premiership_logo.svg
+- AUT1 (Austrian Football Bundesliga) – https://en.wikipedia.org/wiki/File:Admiral_Bundesliga.svg
+- SUI1 (Swiss Super League) – https://en.wikipedia.org/wiki/File:Swiss_Super_League_logo_(2025).svg
+- GRE1 (Super League Greece) – https://en.wikipedia.org/wiki/File:Super_League_Greece_logo.svg
+- DEN1 (Danish Superliga) – https://en.wikipedia.org/wiki/File:3F_Superliga_Logo_2024.png
+- NOR1 (Eliteserien) – https://en.wikipedia.org/wiki/File:Eliteserien_logo.svg
+- POL1 (Ekstraklasa) – https://en.wikipedia.org/wiki/File:PKO_ESA_t%C4%85o_tonalne_rgb.svg
+- CRO1 (Croatian Football League) – https://en.wikipedia.org/wiki/File:SuperSport_HNL.png
+- SRB1 (Serbian SuperLiga) – https://en.wikipedia.org/wiki/File:Serbian_SuperLiga_logo.svg
+- UKR1 (Ukrainian Premier League) – https://en.wikipedia.org/wiki/File:Upl_logo_2026-2027.png
+- BRA1 (Campeonato Brasileiro Série A) – https://en.wikipedia.org/wiki/File:Campeonato_Brasileiro_S%C3%A9rie_A_logo_(2026).svg
+- ARG1 (Argentine Primera División) – https://en.wikipedia.org/wiki/File:Liga_Profesional_de_F%C3%BAtbol_(Argentina)_logo.svg
+- MEX1 (Liga MX) – https://en.wikipedia.org/wiki/File:Liga_MX_logo.svg
+- USA1 (Major League Soccer) – https://en.wikipedia.org/wiki/File:Major_League_Soccer_logo.svg
+- KSA1 (Saudi Pro League) – https://en.wikipedia.org/wiki/File:Roshn_Saudi_League_Logo.svg
+- JPN1 (J1 League) – https://en.wikipedia.org/wiki/File:J1_league_logo_2026.svg
+- GERC (DFB-Pokal) – https://en.wikipedia.org/wiki/File:DFB-Pokal_Logo_2026.svg
+- ENGC (FA Cup) – https://en.wikipedia.org/wiki/File:FA_Cup_logo_(2020).svg
+- ESPC (Copa del Rey) – https://en.wikipedia.org/wiki/File:Copa_del_Rey_logo_(2021).svg
+- ITAC (Coppa Italia) – https://en.wikipedia.org/wiki/File:Logo_of_Coppa_Italia_Frecciarossa_(2024-2025).svg
+- FRAC (Coupe de France) – https://en.wikipedia.org/wiki/File:Coupe_de_France_logo_(2022).svg
+- WM (FIFA World Cup) – https://en.wikipedia.org/wiki/File:FIFA_World_Cup_wordmark_(2023).svg
+- EM (UEFA European Championship) – https://en.wikipedia.org/wiki/File:Coupe_Henri_Delaunay_2017.jpg
+- AFCON (Africa Cup of Nations) – https://en.wikipedia.org/wiki/File:Africa_Cup_of_Nation_official_logo.png
+- ASIA (AFC Asian Cup) – https://en.wikipedia.org/wiki/File:AFC_Asian_Cup.png
+- GOLD (CONCACAF Gold Cup) – https://en.wikipedia.org/wiki/File:Concacaf_Gold_Cup_2021.svg
+- NL (UEFA Nations League) – https://en.wikipedia.org/wiki/File:UEFA_Nations_League.svg
+- CWC (FIFA Club World Cup) – https://en.wikipedia.org/wiki/File:FIFA_Club_World_Cup_logo.svg
+- UCL (UEFA Champions League) – https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg
+- UEL (UEFA Europa League) – https://en.wikipedia.org/wiki/File:UEFA_Europa_League_logo_(2024_version).svg
+- UECL (UEFA Conference League) – https://en.wikipedia.org/wiki/File:UEFA_Conference_League_full_logo_(2024_version).svg
+- USC (UEFA Super Cup) – https://en.wikipedia.org/wiki/File:UEFA_Super_Cup_logo.svg
+- LIB (Copa Libertadores) – https://en.wikipedia.org/wiki/File:Copa_Libertadores_logo.svg
+- AFCCL (AFC Champions League Elite) – https://en.wikipedia.org/wiki/File:AFC_Champions_League_Elite_logo.svg
+- CAFCL (CAF Champions League) – https://en.wikipedia.org/wiki/File:CAF_Champions_League.png
+- CONCL (CONCACAF Champions Cup) – https://en.wikipedia.org/wiki/File:CONCACAF_Champions_Cup_logo.svg
