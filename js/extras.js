@@ -67,7 +67,7 @@
   if (!U || typeof document === 'undefined') return;
   const esc = U.esc, $ = id => document.getElementById(id);
   const line = (k, v) => '<div class="row sp" style="padding:6px 0;border-bottom:1px solid var(--line)"><span class="mut">' + k + '</span><span class="b" style="text-align:right">' + v + '</span></div>';
-  const shBtn = (kind, id) => '<button class="btn sm" data-act="shimg" data-k="' + kind + '" data-id="' + esc(id) + '" title="Speichert diese Ansicht als Bild zum Teilen">📷 Bild speichern</button>';
+  const shBtn = (kind, id) => '<button class="btn sm" data-act="shimg" data-k="' + kind + '" data-id="' + esc(id) + '" title="Speichert diese Ansicht als Bild zum Teilen">Bild speichern</button>';
 
   // Spieltag-Karte und Bild-Knopf auf der Liga-Seite
   U.roundCard = function (comp) { const x = FS.roundFacts(comp); if (!x) return ''; const sc = f => esc(FS.tn(f.h)) + ' – ' + esc(FS.tn(f.a)) + ' ' + f.hg + ':' + f.ag;
@@ -88,10 +88,10 @@
 
   // Nationaltrainer: Karte „Verband“ auf der Karriere-Seite, Kader-Wunsch auf der Spielerseite
   { const o = Car.x1; Car.x1 = function (car) { let h = o ? o.apply(this, arguments) : ''; if (!natCar()) return h; const cf = Math.round(car.conf == null ? 60 : car.conf), ng = car.ng, wl = (car.nw || []).map(id => S.pl[id]).filter(Boolean);
-    return h + U.card('Verband', (ng ? line('Ziel für ' + esc(ng.n), esc(NG_TXT[ng.k]) + (ng.done ? (ng.ok ? ' · ✅ ' : ' · ❌ ') + esc(ng.res || '') : '')) : '<div class="mut mb">Das nächste Ziel gibt der Verband aus, sobald ein großes Turnier ansteht.</div>') + line('Vertrauen des Verbands', cf + ' von 100') + line('Dein Ruf als Trainer', Math.round(ruf(car)) + ' von 100') +
+    return h + U.card('Verband', (ng ? line('Ziel für ' + esc(ng.n), esc(NG_TXT[ng.k]) + (ng.done ? (ng.ok ? ' · ✓ ' : ' · ✗ ') + esc(ng.res || '') : '')) : '<div class="mut mb">Das nächste Ziel gibt der Verband aus, sobald ein großes Turnier ansteht.</div>') + line('Vertrauen des Verbands', cf + ' von 100') + line('Dein Ruf als Trainer', Math.round(ruf(car)) + ' von 100') +
       line('Deine Kader-Wünsche', wl.length ? wl.map(p => U.pl(p)).join(', ') : '<span class="mut">keine</span>') + '<div class="mut small" style="margin-top:8px">Den Kader beruft der Verband. Bis zu drei Spieler kannst du dir wünschen: Öffne die Seite eines Spielers deines Landes und klicke „In den Kader berufen“. Sinkt das Vertrauen unter 20, trennt sich der Verband von dir.</div>'); }; }
   { const o = U.pages.player; if (o) U.pages.player = function (id) { let h = o.apply(this, arguments); try { const car = natCar(), p = S.pl[+id]; if (p) { let bar = '<div class="row wrap" style="margin:0 0 10px">' + shBtn('player', p.id);
-      if (car && !p.ret && p.nat === car.nat) { const on = (car.nw || []).indexOf(p.id) >= 0, inSq = ((S.nats[car.nat] || {}).sq || []).indexOf(p.id) >= 0; bar += '<button class="btn sm' + (on ? ' on' : '') + '" data-act="natwish" data-id="' + p.id + '">' + (on ? '✓ Kader-Wunsch – zurücknehmen' : '🌍 In den Kader berufen') + '</button><span class="mut small">' + (inSq ? 'Er steht im Kader.' : on ? 'Er wird bei der nächsten Berufung dabei sein, wenn er fit ist.' : 'Er steht im Moment nicht im Kader.') + '</span>'; }
+      if (car && !p.ret && p.nat === car.nat) { const on = (car.nw || []).indexOf(p.id) >= 0, inSq = ((S.nats[car.nat] || {}).sq || []).indexOf(p.id) >= 0; bar += '<button class="btn sm' + (on ? ' on' : '') + '" data-act="natwish" data-id="' + p.id + '">' + (on ? '✓ Kader-Wunsch – zurücknehmen' : 'In den Kader berufen') + '</button><span class="mut small">' + (inSq ? 'Er steht im Kader.' : on ? 'Er wird bei der nächsten Berufung dabei sein, wenn er fit ist.' : 'Er steht im Moment nicht im Kader.') + '</span>'; }
       h = bar + '</div>' + h; } } catch (e) { console.error(e); } return h; }; }
   U.acts.natwish = el => { const ok = Car.natWish(+el.dataset.id); FS.Store.save(); U.render(true); U.toast(ok ? 'Kader-Wunsch geändert.' : 'Mehr als drei Wünsche gehen nicht.'); };
   if (Car.revHtml) { const o = Car.revHtml; Car.revHtml = function (i) { const h = o.apply(this, arguments); return h ? h.replace('<button class="btn primary" data-act="carrevok">', shBtn('rev', i) + ' <button class="btn primary" data-act="carrevok">') : h; }; }

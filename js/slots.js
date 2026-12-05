@@ -3,7 +3,7 @@
   'use strict';
   const FS = g.FS, U = FS.UI, X = FS.Store, Car = FS.Career; if (!U || typeof document === 'undefined') return; let S = null; FS._subs.push(s => S = s);
   const esc = U.esc, $ = id => document.getElementById(id);
-  const SL = [['main', '🌍', 'Welt 1'], ['main2', '🌍', 'Welt 2'], ['main3', '🌍', 'Welt 3'], ['career', '🎮', 'Karriere 1'], ['career2', '🎮', 'Karriere 2'], ['career3', '🎮', 'Karriere 3']];
+  const SL = [['main', '', 'Welt 1'], ['main2', '', 'Welt 2'], ['main3', '', 'Welt 3'], ['career', '', 'Karriere 1'], ['career2', '', 'Karriere 2'], ['career3', '', 'Karriere 3']];
   const isCar = s => /^career/.test(s), def = s => SL.filter(x => x[0] === s)[0] || SL[0];
   const meta = () => { try { return JSON.parse(localStorage.getItem('fs-meta') || '{}') || {}; } catch (e) { return {}; } }, setMeta = m => { try { localStorage.setItem('fs-meta', JSON.stringify(m)); } catch (e) {} };
   const desc = () => { const car = S.car; if (car) return car.mode === 'coach' ? 'Trainer · ' + (car.club && S.clubs[car.club] ? S.clubs[car.club].n : car.nat ? FS.tn(car.nat) : 'ohne Verein') : 'Spieler · ' + ((S.pl[car.pid] || {}).n || ''); return S.fav && S.clubs[S.fav] ? 'Lieblingsverein: ' + S.clubs[S.fav].n : 'ohne Lieblingsverein'; };

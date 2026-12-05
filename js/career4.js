@@ -58,7 +58,7 @@
   if (!U || typeof document === 'undefined') return;
   // ---------- Anzeige: Derby in der Gegner-Vorschau ----------
   if (Car.preview) { const o = Car.preview; Car.preview = function (f, pm) { let h = o.apply(this, arguments); const car = S.car, dn = h && car && car.club ? Car.derby(f.h, f.a) : ''; if (!dn) return h;
-    const box = '<div class="tipbox" style="margin-bottom:8px">🔥 <b>' + U.esc(dn) + '</b> – ein Sieg bringt Stimmung und Vertrauen, eine Niederlage kostet beides.' + (car.derby ? ' <span class="mut">Deine Derby-Bilanz: ' + car.derby[0] + ' Siege, ' + car.derby[1] + ' Remis, ' + car.derby[2] + ' Niederlagen.</span>' : '') + '</div>';
+    const box = '<div class="tipbox" style="margin-bottom:8px"><b>' + U.esc(dn) + '</b> – ein Sieg bringt Stimmung und Vertrauen, eine Niederlage kostet beides.' + (car.derby ? ' <span class="mut">Deine Derby-Bilanz: ' + car.derby[0] + ' Siege, ' + car.derby[1] + ' Remis, ' + car.derby[2] + ' Niederlagen.</span>' : '') + '</div>';
     const m = h.match(/^<div class="prev[^>]*>/); return m ? m[0] + box + h.slice(m[0].length) : box + h; }; }
 
   // ---------- Erinnerung ans Sichern (nur auf der Seite im Internet – zu Hause sichert der Server von allein) ----------
@@ -66,7 +66,7 @@
     const KEY = 'fs-bk', WEEK = 7 * 864e5, mark = () => { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} const el = document.getElementById('bkHint'); if (el) el.remove(); };
     { const o = FS.Store.export; if (o) FS.Store.export = function () { mark(); return o.apply(this, arguments); }; }
     const remind = () => { if (!S || document.getElementById('bkHint')) return; if (S.day - D.mk(FS.DB.year, 7, 20) < 150) return; let last = 0; try { last = +localStorage.getItem(KEY) || 0; } catch (e) { return; } if (Date.now() - last < WEEK) return;
-      const el = document.createElement('div'); el.id = 'bkHint'; el.className = 'bkhint'; el.innerHTML = '<span>💾 <b>Tipp:</b> Deine Welt liegt nur in diesem Browser. Sichere sie ab und zu als Datei – dann geht sie nicht verloren.</span><span class="row"><button class="btn sm primary" id="bkGo">Jetzt sichern</button><button class="btn sm" id="bkNo">Später</button></span>';
+      const el = document.createElement('div'); el.id = 'bkHint'; el.className = 'bkhint'; el.innerHTML = '<span><b>Tipp:</b> Deine Welt liegt nur in diesem Browser. Sichere sie ab und zu als Datei – dann geht sie nicht verloren.</span><span class="row"><button class="btn sm primary" id="bkGo">Jetzt sichern</button><button class="btn sm" id="bkNo">Später</button></span>';
       document.body.appendChild(el); document.getElementById('bkGo').onclick = () => FS.Store.export(); document.getElementById('bkNo').onclick = mark; };
     const o = U.render; U.render = function () { const r = o.apply(this, arguments); try { remind(); } catch (e) {} return r; };
   }

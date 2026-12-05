@@ -71,10 +71,11 @@
         fee = FS.val(p) * (1.1 + (key ? 0.45 : 0) + R.rnd() * 0.3) * (sel.crisis ? 0.7 : 1) * (p.con <= S.year + 1 ? 0.75 : 1) * (p.want ? 0.85 : 1);
         if (fee > c.bud) continue;
       } else if (p.r > lvl + 5) continue;
-      const sc = p.r + (a <= 23 ? (p.pot - p.r) * 0.35 : 0) - (a >= 30 ? (a - 29) * 1.2 : 0) - fee / (c.bud + 1) * 2.5 + R.gauss() * 1.5 + (p.nat === c.c ? 0.5 : 0);
+      const sc = p.r + (a <= 23 ? (p.pot - p.r) * 0.35 : 0) - (a >= 30 ? (a - 29) * 1.2 : 0) - fee / (c.bud + 1) * 2.5 + R.gauss() * 1.5 + (p.nat === c.c ? 0.5 : 0) + (T.pref ? T.pref(c, p, a) : 0);
       if (sc > bs) { bs = sc; best = p; bfee = fee; }
     }
     if (!best) return false;
+    if (T.rumor && T.rumor(best, c, bfee)) return true;
     T.move(best, c, bfee);
     if (c.sq.length > 31) T.tidy(c);
     return true;

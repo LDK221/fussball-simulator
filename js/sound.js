@@ -35,8 +35,8 @@
     try { if (k === 'kick') whistle(c, 1); else if (k === 'half') whistle(c, 2); else if (k === 'end') whistle(c, 3); else if (k === 'goal') cheer(c, 0.28, 3.2); else if (k === 'goalsm') cheer(c, 0.12, 1.4); else if (k === 'card') groan(c); else if (k === 'cup') { fanfare(c); cheer(c, 0.3, 5); } } catch (e) {}
   };
   U.acts.sndset = () => { const on = !U.sndOn(); try { localStorage.setItem(KEY, on ? '1' : '0'); } catch (e) {} if (!on) U.crowd(false); U.render(true); U.toast(on ? 'Ton ist an.' : 'Ton ist aus.'); };
-  U.sndBtn = () => '<button class="btn sm" id="lvSnd" title="Ton an oder aus">' + (U.sndOn() ? '🔊' : '🔇') + '</button>';
-  U.sndWire = function (withCrowd) { const b = document.getElementById('lvSnd'); if (!b) return; b.onclick = () => { const on = !U.sndOn(); try { localStorage.setItem(KEY, on ? '1' : '0'); } catch (e) {} b.textContent = on ? '🔊' : '🔇'; if (!on) U.crowd(false); else if (withCrowd && U._lv) U.crowd(true); }; };
+  U.sndBtn = () => '<button class="btn sm" id="lvSnd" title="Ton an oder aus">' + (U.sndOn() ? 'Ton an' : 'Ton aus') + '</button>';
+  U.sndWire = function (withCrowd) { const b = document.getElementById('lvSnd'); if (!b) return; b.onclick = () => { const on = !U.sndOn(); try { localStorage.setItem(KEY, on ? '1' : '0'); } catch (e) {} b.textContent = on ? 'Ton an' : 'Ton aus'; if (!on) U.crowd(false); else if (withCrowd && U._lv) U.crowd(true); }; };
   /* Sicherheit: kein Stadionton, wenn kein Live-Spiel laeuft oder die Seite im Hintergrund ist */
   setInterval(() => { const m = document.getElementById('modal'); if (crowd && (!U._lv || !m || m.hidden || !document.getElementById('liveRoot'))) U.crowd(false); }, 1000);
   document.addEventListener('visibilitychange', () => { if (!ctx) return; try { if (document.hidden) { U.crowd(false); ctx.suspend(); } else { ctx.resume(); if (U._lv && !crowd) U.crowd(true); } } catch (e) {} });

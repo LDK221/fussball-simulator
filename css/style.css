@@ -16,7 +16,7 @@ a { color: inherit; text-decoration: none; } button, input, select { font: inher
 /* Kopfzeile */
 .top { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 16px; padding: 9px 20px; background: rgba(9, 13, 11, .93); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
-.logo { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, #fff 0 22%, #dfe7e2 60%, #aab8b0 100%); color: #0b100e; font-size: 22px; box-shadow: 0 0 0 2px var(--acc), 0 6px 20px rgba(61, 220, 132, .3); }
+.brand .logo { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, #fff 0 22%, #dfe7e2 60%, #aab8b0 100%); color: #0b100e; font-size: 22px; box-shadow: 0 0 0 2px var(--acc), 0 6px 20px rgba(61, 220, 132, .3); }
 .brand-t { font: 700 18px var(--hd); letter-spacing: .14em; line-height: 1.1; } .brand-s { color: var(--mut); font-size: 12px; }
 .search { position: relative; flex: 1; min-width: 180px; max-width: 360px; }
 .search input { width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 8px 14px 8px 34px; outline: none; }

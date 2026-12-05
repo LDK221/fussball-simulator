@@ -22,14 +22,14 @@
     let pos = null; if (comp.lg) { try { const tb = C.table(comp); pos = [f.h, f.a].map(t => { const r = tb.filter(x => x.t === t)[0]; return r && r.p ? r.pos + '. Platz' : '–'; }); } catch (e) { pos = null; } }
     const cmp = (l, m, r) => '<div class="pm-row"><div class="l">' + l + '</div><div class="m">' + m + '</div><div class="r">' + r + '</div></div>';
     const stars = id => squad(id).map(p => '<div class="pm-pl">' + U.face(p, 34) + '<div><div class="b">' + esc(p.n) + '</div><div class="mut small">' + FS.POSN[p.pos] + ' · Stärke ' + Math.round(p.r) + '</div></div></div>').join('') || '<div class="mut small">–</div>';
-    let h = '<div class="live pre' + (f.fin && !comp.friendly ? ' final' : '') + '">' + head(f, comp) + (f.fin && !comp.friendly ? '<div class="lv-fin">🏆 FINALE – heute geht es um den Titel</div>' : '') + '<div class="lv-board">' + side(f.h, 'h') + '<div class="lv-mid"><div class="vs">VS</div><div class="mut small">' + D.fmt(f.d) + '</div>' + (f.agg ? '<div class="mut small">Hinspiel ' + f.agg[0] + ':' + f.agg[1] + '</div>' : '') + '</div>' + side(f.a, 'a') + '</div>';
+    let h = '<div class="live pre' + (f.fin && !comp.friendly ? ' final' : '') + '">' + head(f, comp) + (f.fin && !comp.friendly ? '<div class="lv-fin">FINALE – heute geht es um den Titel</div>' : '') + '<div class="lv-board">' + side(f.h, 'h') + '<div class="lv-mid"><div class="vs">VS</div><div class="mut small">' + D.fmt(f.d) + '</div>' + (f.agg ? '<div class="mut small">Hinspiel ' + f.agg[0] + ':' + f.agg[1] + '</div>' : '') + '</div>' + side(f.a, 'a') + '</div>';
     h += '<div class="pm-bar"><i style="width:' + (a.r / tot * 100).toFixed(1) + '%"></i></div>';
     h += cmp('<b>' + Math.round(a.r) + '</b>', 'Stärke', '<b>' + Math.round(b.r) + '</b>');
     if (pos) h += cmp(pos[0], 'Tabelle', pos[1]);
     if (a.club || b.club) h += cmp(a.club && a.club.fl ? U.form(a.club.fl) : '–', 'Form', b.club && b.club.fl ? U.form(b.club.fl) : '–');
     if (a.club && b.club && a.club.coach && b.club.coach) h += cmp(esc(a.club.coach.n), 'Trainer', esc(b.club.coach.n));
     h += '<div class="pm-stars"><div>' + stars(f.h) + '</div><div class="mut small center">Beste<br>Spieler</div><div>' + stars(f.a) + '</div></div>';
-    h += '<div class="pm-go"><button class="btn primary big" data-act="simfx" data-id="' + f.id + '">▶ Anpfiff – Spiel live ansehen</button><button class="btn" data-act="siminst" data-id="' + f.id + '">⏩ Nur das Ergebnis</button></div>';
+    h += '<div class="pm-go"><button class="btn primary big" data-act="simfx" data-id="' + f.id + '">Anpfiff – Spiel live ansehen</button><button class="btn" data-act="siminst" data-id="' + f.id + '">Nur das Ergebnis</button></div>';
     h += '<details class="setres"><summary>Ergebnis selbst bestimmen</summary><div class="row wrap" style="justify-content:center"><input id="frH" type="number" min="0" max="20" value="1" aria-label="Tore ' + esc(a.n) + '"><b>:</b><input id="frA" type="number" min="0" max="20" value="0" aria-label="Tore ' + esc(b.n) + '">' + (f.ko ? '<label class="mut small">bei Gleichstand gewinnt im Elfmeterschießen <select id="frW" class="sel"><option value="h">' + esc(a.n) + '</option><option value="a">' + esc(b.n) + '</option></select></label>' : '') + '<button class="btn" data-act="setres" data-id="' + f.id + '">Ergebnis festlegen</button></div></details></div>';
     return h;
   };
@@ -49,11 +49,11 @@
     const last = f.ev.reduce((m, e) => Math.max(m, e[0]), 0), end = f.et ? 120 : Math.max(90, last);
     const mm = m => f.et || m <= 90 ? m + '\'' : '90+' + (m - 90) + '\'';
     const fin = !!f.fin && !comp.friendly;
-    let h = '<div class="live' + (fin ? ' final' : '') + '" id="liveRoot">' + head(f, comp) + (fin ? '<div class="lv-fin">🏆 FINALE</div>' : '') + '<div class="lv-board">' + side(f.h, 'h') + '<div class="lv-mid"><div class="lv-clock"><i class="dot"></i><span id="lvMin">0\'</span></div><div class="big" id="lvScore">0 : 0</div><div class="mut small" id="lvPhase">Anpfiff</div></div>' + side(f.a, 'a') + '<div class="lv-goal" id="lvGoal" hidden></div></div>';
+    let h = '<div class="live' + (fin ? ' final' : '') + '" id="liveRoot">' + head(f, comp) + (fin ? '<div class="lv-fin">FINALE</div>' : '') + '<div class="lv-board">' + side(f.h, 'h') + '<div class="lv-mid"><div class="lv-clock"><i class="dot"></i><span id="lvMin">0\'</span></div><div class="big" id="lvScore">0 : 0</div><div class="mut small" id="lvPhase">Anpfiff</div></div>' + side(f.a, 'a') + '<div class="lv-goal" id="lvGoal" hidden></div></div>';
     h += '<div class="lv-bar" id="lvBar"><i id="lvFill"></i><span class="ht" style="left:' + (45 / end * 100) + '%"></span>' + (f.et ? '<span class="ht" style="left:' + (90 / end * 100) + '%"></span>' : '') + '</div>';
-    h += '<div class="lv-ctrl" id="lvCtrl"><button class="btn sm" id="lvPause">⏸ Pause</button><span class="seg"><button class="btn sm on" data-v="1">1×</button><button class="btn sm" data-v="3">3×</button><button class="btn sm" data-v="8">8×</button></span><button class="btn sm primary" id="lvSkip">⏭ Zum Abpfiff</button>' + (U.sndBtn ? U.sndBtn() : '') + (canCoach ? '<button class="btn sm gold" id="lvCoachBtn">🧑‍💼 Eingreifen</button>' : '') + '</div><div class="lv-coach" id="lvCoach" hidden></div>';
+    h += '<div class="lv-ctrl" id="lvCtrl"><button class="btn sm" id="lvPause">Pause</button><span class="seg"><button class="btn sm on" data-v="1">1×</button><button class="btn sm" data-v="3">3×</button><button class="btn sm" data-v="8">8×</button></span><button class="btn sm primary" id="lvSkip">Zum Abpfiff</button>' + (U.sndBtn ? U.sndBtn() : '') + (canCoach ? '<button class="btn sm gold" id="lvCoachBtn">Eingreifen</button>' : '') + '</div><div class="lv-coach" id="lvCoach" hidden></div>';
     h += '<div class="lv-tabs" id="lvTabs"><button class="on" data-t="feed">Ticker</button><button data-t="xi">Aufstellung</button><button data-t="st">Statistik</button></div><div class="lv-panel" id="lvPanel" hidden></div>';
-    h += '<div class="lv-feed" id="lvFeed"><div class="lv-ev info"><span class="m">1\'</span><span>Anpfiff! Der Ball rollt.</span><span></span></div>' + (fin ? '<div class="lv-ev goal"><span class="m">🏆</span><span><b>Finale – ' + esc(comp.n || '') + '.</b> ' + esc(FS.tn(f.h)) + ' gegen ' + esc(FS.tn(f.a)) + '. Heute geht es um den Titel' + (f.n ? ', gespielt wird auf neutralem Platz' : '') + '. Die Mannschaften kommen aufs Feld.</span><span></span></div>' : '') + '</div></div>';
+    h += '<div class="lv-feed" id="lvFeed"><div class="lv-ev info"><span class="m">1\'</span><span>Anpfiff! Der Ball rollt.</span><span></span></div>' + (fin ? '<div class="lv-ev goal"><span class="m">★</span><span><b>Finale – ' + esc(comp.n || '') + '.</b> ' + esc(FS.tn(f.h)) + ' gegen ' + esc(FS.tn(f.a)) + '. Heute geht es um den Titel' + (f.n ? ', gespielt wird auf neutralem Platz' : '') + '. Die Mannschaften kommen aufs Feld.</span><span></span></div>' : '') + '</div></div>';
     U.modal(h);
     let t = 0, i = 0, sp = 1, paused = false, hg = 0, ag = 0, half = 0, pens = null, done = false, tab = 'feed', hold = 0, quiet = false; const subs = {}, ins = [[], []], inAll = {}; f.ev.forEach(e => { if (e[1] === 's') inAll[e[3]] = 1; });
     const xi = () => { if (!f.l) return '<div class="empty">Zu diesem Spiel gibt es keine Aufstellung.</div>'; const col = (l, sd) => { let o = ''; const nt = {}; for (let k = 0; k < l.length; k += 2) nt[l[k]] = l[k + 1]; for (let k = 0; k < l.length; k += 2) { const p = S.pl[l[k]]; if (!p || inAll[p.id]) continue; o += '<div class="xi-pl' + (subs[p.id] ? ' out' : '') + '"><span class="mut">' + FS.POS[p.pos] + '</span>' + U.face(p, 24) + '<span class="nm">' + esc(p.n) + '</span>' + (subs[p.id] ? '<span class="mut small">↓ ' + subs[p.id] + '\'</span>' : '') + (done ? '<b>' + U.note(l[k + 1]) + '</b>' : '') + '</div>'; } ins[sd].forEach(x => { const p = S.pl[x[0]]; if (p) o += '<div class="xi-pl in"><span class="mut">' + FS.POS[p.pos] + '</span>' + U.face(p, 24) + '<span class="nm">' + esc(p.n) + '</span><span class="small" style="color:var(--acc)">↑ ' + x[1] + '\'</span>' + (done && nt[p.id] ? '<b>' + U.note(nt[p.id]) + '</b>' : '') + '</div>'; }); return o; }; return '<div class="xi"><div><div class="fxh">' + esc(FS.tn(f.h)) + '</div>' + col(f.l[0], 0) + '</div><div><div class="fxh">' + esc(FS.tn(f.a)) + '</div>' + col(f.l[1], 1) + '</div></div>'; };
@@ -65,16 +65,16 @@
       const p = S.pl[e[3]], tm = esc(FS.tn(e[2] ? f.a : f.h)), nm = p ? '<b>' + esc(p.n) + '</b>' : '', sd = e[2] ? ' a' : ' h';
       if (isGoal(e)) {
         if (e[2]) ag++; else hg++; const as = S.pl[e[4]]; if (!quiet && sp < 99) snd('goal');
-        feed('goal' + sd, mm(e[0]), '⚽ <b class="tor">TOR für ' + tm + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : (nm || 'Treffer') + (e[1] === 'p' ? ' verwandelt den Elfmeter' : '') + (as ? ' <span class="mut">· Vorlage ' + esc(as.n) + '</span>' : '')), hg + ':' + ag);
+        feed('goal' + sd, mm(e[0]), '<i class="cd g"></i> <b class="tor">TOR für ' + tm + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : (nm || 'Treffer') + (e[1] === 'p' ? ' verwandelt den Elfmeter' : '') + (as ? ' <span class="mut">· Vorlage ' + esc(as.n) + '</span>' : '')), hg + ':' + ag);
         const sc = $('lvScore'); if (sc) { sc.textContent = hg + ' : ' + ag; sc.classList.remove('flash'); void sc.offsetWidth; sc.classList.add('flash'); } mark(e, 'g'); cheer(e, e[1] === 'o' ? null : p);
-      } else if (e[1] === 'y') feed('card' + sd, mm(e[0]), '🟨 Gelb für ' + (nm || tm) + ' <span class="mut">(' + tm + ')</span>');
-      else if (e[1] === 'yr') { if (!quiet && sp < 99) snd('card'); feed('red' + sd, mm(e[0]), '🟨🟥 <b>Gelb-Rot!</b> ' + (nm || tm) + ' muss vom Platz <span class="mut">(' + tm + ')</span>'); mark(e, 'r'); }
-      else if (e[1] === 'r') { if (!quiet && sp < 99) snd('card'); feed('red' + sd, mm(e[0]), '🟥 <b>Rote Karte!</b> ' + (nm || tm) + ' fliegt vom Platz <span class="mut">(' + tm + ')</span>'); mark(e, 'r'); }
-      else if (e[1] === 's') { const o = S.pl[e[4]]; subs[e[4]] = e[0]; ins[e[2]].push([e[3], e[0]]); feed('info' + sd, mm(e[0]), '🔁 Wechsel bei ' + tm + ': ' + (nm || '') + ' kommt' + (o ? ' für ' + esc(o.n) : '') + '.'); }
+      } else if (e[1] === 'y') feed('card' + sd, mm(e[0]), '<i class="cd y"></i> Gelb für ' + (nm || tm) + ' <span class="mut">(' + tm + ')</span>');
+      else if (e[1] === 'yr') { if (!quiet && sp < 99) snd('card'); feed('red' + sd, mm(e[0]), '<i class="cd y"></i><i class="cd r"></i> <b>Gelb-Rot!</b> ' + (nm || tm) + ' muss vom Platz <span class="mut">(' + tm + ')</span>'); mark(e, 'r'); }
+      else if (e[1] === 'r') { if (!quiet && sp < 99) snd('card'); feed('red' + sd, mm(e[0]), '<i class="cd r"></i> <b>Rote Karte!</b> ' + (nm || tm) + ' fliegt vom Platz <span class="mut">(' + tm + ')</span>'); mark(e, 'r'); }
+      else if (e[1] === 's') { const o = S.pl[e[4]]; subs[e[4]] = e[0]; ins[e[2]].push([e[3], e[0]]); feed('info' + sd, mm(e[0]), 'Wechsel bei ' + tm + ': ' + (nm || '') + ' kommt' + (o ? ' für ' + esc(o.n) : '') + '.'); }
       else if (e[1] === 'c') feed('info' + sd, mm(e[0]), SC[e[4]].replace('{t}', tm));
       else if (e[1] === 'i') feed('info' + sd, mm(e[0]), '✚ ' + (nm || tm) + ' verletzt sich und muss raus <span class="mut">(' + tm + ')</span>');
     };
-    const setPause = () => { const b = $('lvPause'); if (b) b.textContent = paused ? '▶ Weiter' : '⏸ Pause'; const r = $('liveRoot'); if (r) r.classList.toggle('paused', paused); };
+    const setPause = () => { const b = $('lvPause'); if (b) b.textContent = paused ? 'Weiter' : 'Pause'; const r = $('liveRoot'); if (r) r.classList.toggle('paused', paused); };
     const coach = () => { if (!canCoach || done || pens || t > 90) return; const c = $('lvCoach'); if (!c) return; paused = true; setPause(); if (FS.Career.intervene(fid, Math.max(1, Math.floor(t)), hg + ':' + ag, () => { c.hidden = true; paused = false; setPause(); })) c.hidden = false; else { paused = false; setPause(); } };
     const phase = () => { if (!half && t >= 45) { half = 1; feed('info', '45\'', 'Halbzeit.', hg + ':' + ag); if (!quiet && sp < 99) snd('half'); if (canCoach && !quiet && sp < 99) coach(); } if (half === 1 && f.et && t >= 90) { half = 2; feed('info', '90\'', 'Es steht unentschieden – es gibt Verlängerung!', hg + ':' + ag); } const el = $('lvPhase'); if (el) el.textContent = t < 45 ? '1. Halbzeit' : t < 90 ? '2. Halbzeit' : f.et ? 'Verlängerung' : 'Nachspielzeit'; };
     const finish = () => {
@@ -85,12 +85,12 @@
       feed('info end', 'Ende', '<b>Abpfiff!</b> ' + (w != null ? esc(FS.tn(w)) + ' gewinnt' + (f.pk ? ' im Elfmeterschießen (' + f.pk[0] + ':' + f.pk[1] + ')' : f.et ? ' nach Verlängerung' : '') + '.' : 'Die Teams trennen sich unentschieden.'), f.hg + ':' + f.ag);
       // Spieler des Spiels
       let mvp = null, mn = 0; if (f.l) for (let s2 = 0; s2 < 2; s2++) for (let k = 0; k < f.l[s2].length; k += 2) if (f.l[s2][k + 1] > mn && S.pl[f.l[s2][k]]) { mn = f.l[s2][k + 1]; mvp = S.pl[f.l[s2][k]]; }
-      if (mvp) feed('info', '⭐', '<b>Spieler des Spiels:</b> ' + esc(mvp.n) + ' <span class="mut">· Note ' + U.note(mn) + '</span>', '');
+      if (mvp) feed('info', '★', '<b>Spieler des Spiels:</b> ' + esc(mvp.n) + ' <span class="mut">· Note ' + U.note(mn) + '</span>', '');
       snd(fin && w != null ? 'cup' : 'end');
-      if (fin && w != null) { feed('goal', '🏆', '<b>Siegerehrung:</b> ' + esc(FS.tn(w)) + ' gewinnt ' + esc(comp.n || 'den Titel') + '! Die Mannschaft stemmt den Pokal in die Höhe, die Fans feiern.', ''); const ge = $('lvGoal'); if (ge) { ge.innerHTML = '<div class="confetti">' + Array.from({ length: 26 }, (x, k) => '<i style="left:' + (k * 4 + (k % 3)) + '%;animation-delay:' + (k % 7) * 0.22 + 's;background:' + ['#ffd24a', '#3ddc84', '#ffffff', '#ff6b6b', '#5ab0ff'][k % 5] + '"></i>').join('') + '</div>' + U.crest(w, 96) + '<div><div class="tor">🏆 SIEGER</div><div class="who">' + esc(FS.tn(w)) + '</div><div class="mut">' + esc(comp.n || '') + (mvp ? ' · Spieler des Spiels: ' + esc(mvp.n) : '') + '</div></div>'; ge.className = 'lv-goal show cup'; ge.hidden = false; ge.onclick = () => { ge.hidden = true; }; } }
+      if (fin && w != null) { feed('goal', '★', '<b>Siegerehrung:</b> ' + esc(FS.tn(w)) + ' gewinnt ' + esc(comp.n || 'den Titel') + '! Die Mannschaft stemmt den Pokal in die Höhe, die Fans feiern.', ''); const ge = $('lvGoal'); if (ge) { ge.innerHTML = '<div class="confetti">' + Array.from({ length: 26 }, (x, k) => '<i style="left:' + (k * 4 + (k % 3)) + '%;animation-delay:' + (k % 7) * 0.22 + 's;background:' + ['#ffd24a', '#3ddc84', '#ffffff', '#ff6b6b', '#5ab0ff'][k % 5] + '"></i>').join('') + '</div>' + U.crest(w, 96) + '<div><div class="tor">SIEGER</div><div class="who">' + esc(FS.tn(w)) + '</div><div class="mut">' + esc(comp.n || '') + (mvp ? ' · Spieler des Spiels: ' + esc(mvp.n) : '') + '</div></div>'; ge.className = 'lv-goal show cup'; ge.hidden = false; ge.onclick = () => { ge.hidden = true; }; } }
       if (FS.Career && FS.Career.afterLive) FS.Career.afterLive(f, feed);
       const more = comp.id && !comp.st && FS.Sim.open(comp).length;
-      $('lvCtrl').innerHTML = '<button class="btn sm" data-fx="' + f.id + '">📋 Spielbericht mit Noten</button>' + (more ? '<button class="btn sm primary" data-act="simone" data-id="' + esc(comp.id) + '">▶ Nächstes Spiel live</button>' : '') + '<button class="btn sm" id="lvClose">Schließen</button>';
+      $('lvCtrl').innerHTML = '<button class="btn sm" data-fx="' + f.id + '">Spielbericht mit Noten</button>' + (more ? '<button class="btn sm primary" data-act="simone" data-id="' + esc(comp.id) + '">Nächstes Spiel live</button>' : '') + '<button class="btn sm" id="lvClose">Schließen</button>';
       $('lvClose').onclick = U.closeModal; { const ge = $('lvGoal'); if (ge && !(fin && w != null)) ge.hidden = true; } panel();
     };
     const tick = () => {
@@ -98,7 +98,7 @@
       if (hold > 0) { if (--hold === 0) { const el = $('lvGoal'); if (el) el.hidden = true; } return; }
       if (pens) { // Elfmeterschießen Schuss für Schuss
         if (++pens.w % Math.max(1, Math.round(6 / sp)) !== 0) return; const k = pens.h === f.pk[0] && pens.a === f.pk[1] ? null : pens.q.shift(); if (!k) { finish(); return; }
-        if (k[1]) pens[k[0]]++; $('lvPhase').textContent = 'Elfmeterschießen ' + pens.h + ':' + pens.a; feed(k[1] ? 'goal ' + k[0] : 'info ' + k[0], 'Elfm.', (k[1] ? '⚽ Drin! ' : '❌ Verschossen! ') + esc(FS.tn(k[0] === 'h' ? f.h : f.a)), pens.h + ':' + pens.a); return;
+        if (k[1]) pens[k[0]]++; $('lvPhase').textContent = 'Elfmeterschießen ' + pens.h + ':' + pens.a; feed(k[1] ? 'goal ' + k[0] : 'info ' + k[0], 'Elfm.', (k[1] ? '<i class="cd g"></i> Drin! ' : '✗ Verschossen! ') + esc(FS.tn(k[0] === 'h' ? f.h : f.a)), pens.h + ':' + pens.a); return;
       }
       t = Math.min(end, t + 0.2 * sp);
       while (i < evs.length && evs[i][0] <= t) show(evs[i++]);
@@ -113,7 +113,7 @@
     };
     $('lvPause').onclick = () => { paused = !paused; setPause(); if (!paused) { const c = $('lvCoach'); if (c) c.hidden = true; } };
     { const cb = $('lvCoachBtn'); if (cb) cb.onclick = coach; }
-    if (o.from) { quiet = true; t = Math.min(end, o.from); while (i < evs.length && evs[i][0] <= t) show(evs[i++]); phase(); quiet = false; $('lvMin').textContent = mm(Math.max(1, Math.floor(t))); $('lvFill').style.width = (t / end * 100) + '%'; feed('info', mm(Math.floor(t)), '🧑‍💼 <b>Deine Änderungen sind umgesetzt</b> – weiter geht\'s.', hg + ':' + ag); }
+    if (o.from) { quiet = true; t = Math.min(end, o.from); while (i < evs.length && evs[i][0] <= t) show(evs[i++]); phase(); quiet = false; $('lvMin').textContent = mm(Math.max(1, Math.floor(t))); $('lvFill').style.width = (t / end * 100) + '%'; feed('info', mm(Math.floor(t)), '<b>Deine Änderungen sind umgesetzt</b> – weiter geht\'s.', hg + ':' + ag); }
     $('lvCtrl').querySelectorAll('[data-v]').forEach(b => { b.onclick = () => { sp = +b.dataset.v; $('lvCtrl').querySelectorAll('[data-v]').forEach(x => x.classList.toggle('on', x === b)); }; });
     $('lvTabs').querySelectorAll('button').forEach(b => { b.onclick = () => { tab = b.dataset.t; $('lvTabs').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); panel(); }; });
     $('lvSkip').onclick = () => { sp = 99; hold = 0; while (i < evs.length) show(evs[i++]); finish(); };
@@ -130,7 +130,7 @@
     const row = f => '<div class="cf-row' + (f.h === S.fav || f.a === S.fav ? ' fav' : '') + '" id="cf' + f.id + '" data-fx="' + f.id + '"><span class="tm h">' + esc(FS.tn(f.h)) + ' ' + U.crest(f.h, 20) + '</span><b class="sc" id="cfs' + f.id + '">0 : 0</b><span class="tm">' + U.crest(f.a, 20) + ' ' + esc(FS.tn(f.a)) + '</span></div>';
     let h = '<div class="live conf" id="liveRoot"><div class="center mut small">' + esc(comp.n || '') + ' · ' + esc(title) + ' · Konferenz</div><div class="lv-board slim"><div class="lv-mid"><div class="lv-clock"><i class="dot"></i><span id="lvMin">0\'</span></div><div class="mut small" id="lvPhase">Anpfiff auf allen Plätzen</div></div></div>';
     h += '<div class="lv-bar" id="lvBar"><i id="lvFill"></i><span class="ht" style="left:' + (45 / end * 100) + '%"></span></div>';
-    h += '<div class="lv-ctrl" id="lvCtrl"><button class="btn sm" id="lvPause">⏸ Pause</button><span class="seg"><button class="btn sm on" data-v="1">1×</button><button class="btn sm" data-v="3">3×</button><button class="btn sm" data-v="8">8×</button></span><button class="btn sm primary" id="lvSkip">⏭ Zum Abpfiff</button>' + (U.sndBtn ? U.sndBtn() : '') + '</div>';
+    h += '<div class="lv-ctrl" id="lvCtrl"><button class="btn sm" id="lvPause">Pause</button><span class="seg"><button class="btn sm on" data-v="1">1×</button><button class="btn sm" data-v="3">3×</button><button class="btn sm" data-v="8">8×</button></span><button class="btn sm primary" id="lvSkip">Zum Abpfiff</button>' + (U.sndBtn ? U.sndBtn() : '') + '</div>';
     h += '<div class="cf-grid' + (pre ? '' : ' one') + '"><div><div class="cf-list">' + fx.map(row).join('') + '</div><div class="lv-feed sm" id="lvFeed"></div></div>' + (pre ? '<div class="cf-tab" id="cfTab"></div>' : '') + '</div></div>';
     U.modal(h); document.getElementById('modal').classList.add('wide');
     const table = fin => {
@@ -144,15 +144,15 @@
     const show = x => {
       const e = x[0], f = x[1], s = st[f.id], p = S.pl[e[3]], game = esc(FS.tn(f.h)) + ' – ' + esc(FS.tn(f.a)), m = e[0] > 90 && !f.et ? '90+' + (e[0] - 90) + '\'' : e[0] + '\'';
       if (isGoal(e)) { if (!done) snd('goalsm'); if (e[2]) s.a++; else s.h++; const el = $('cfs' + f.id), r = $('cf' + f.id); if (el) el.textContent = s.h + ' : ' + s.a; if (r) { r.classList.remove('flash'); void r.offsetWidth; r.classList.add('flash'); }
-        feed('goal', m, '⚽ <b class="tor">TOR für ' + esc(FS.tn(e[2] ? f.a : f.h)) + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : p ? esc(p.n) : '') + ' <span class="mut">· ' + game + ' ' + s.h + ':' + s.a + '</span>'); table();
-      } else feed('red', m, (e[1] === 'r' ? '🟥 Rot' : '🟨🟥 Gelb-Rot') + ' für ' + (p ? esc(p.n) : '') + ' <span class="mut">· ' + game + '</span>');
+        feed('goal', m, '<i class="cd g"></i> <b class="tor">TOR für ' + esc(FS.tn(e[2] ? f.a : f.h)) + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : p ? esc(p.n) : '') + ' <span class="mut">· ' + game + ' ' + s.h + ':' + s.a + '</span>'); table();
+      } else feed('red', m, (e[1] === 'r' ? '<i class="cd r"></i> Rot' : '<i class="cd y"></i><i class="cd r"></i> Gelb-Rot') + ' für ' + (p ? esc(p.n) : '') + ' <span class="mut">· ' + game + '</span>');
     };
     const finish = () => {
       if (done) return; done = true; stop(); if (!$('liveRoot')) return; snd('end');
       fx.forEach(f => { const el = $('cfs' + f.id); if (el) el.textContent = f.hg + ' : ' + f.ag + (f.pk ? ' i. E.' : f.et ? ' n. V.' : ''); });
       $('lvMin').textContent = 'Ende'; $('lvFill').style.width = '100%'; $('lvPhase').textContent = 'Abpfiff auf allen Plätzen – klick ein Spiel für den Bericht'; $('liveRoot').classList.add('over'); table(true); feed('info end', 'Ende', '<b>Abpfiff</b> auf allen Plätzen.');
       const more = comp.id && !comp.st && FS.Sim.open(comp).length;
-      $('lvCtrl').innerHTML = (more ? '<button class="btn sm primary" data-act="simroundlive" data-id="' + esc(comp.id) + '">▶ Nächster Spieltag live</button>' : '') + '<button class="btn sm" id="lvClose">Schließen</button>'; $('lvClose').onclick = U.closeModal;
+      $('lvCtrl').innerHTML = (more ? '<button class="btn sm primary" data-act="simroundlive" data-id="' + esc(comp.id) + '">Nächster Spieltag live</button>' : '') + '<button class="btn sm" id="lvClose">Schließen</button>'; $('lvClose').onclick = U.closeModal;
     };
     const tick = () => {
       if (!$('liveRoot') || $('modal').hidden) { stop(); return; } if (paused || done) return;
@@ -162,7 +162,7 @@
       if (t >= end) finish();
     };
     table();
-    $('lvPause').onclick = () => { paused = !paused; $('lvPause').textContent = paused ? '▶ Weiter' : '⏸ Pause'; $('liveRoot').classList.toggle('paused', paused); };
+    $('lvPause').onclick = () => { paused = !paused; $('lvPause').textContent = paused ? 'Weiter' : 'Pause'; $('liveRoot').classList.toggle('paused', paused); };
     $('lvCtrl').querySelectorAll('[data-v]').forEach(b => { b.onclick = () => { sp = +b.dataset.v; $('lvCtrl').querySelectorAll('[data-v]').forEach(x => x.classList.toggle('on', x === b)); }; });
     $('lvSkip').onclick = () => { const d0 = done; done = true; while (i < all.length) show(all[i++]); done = d0; finish(); };
     if (U.sndWire) U.sndWire(true); snd('kick'); if (U.crowd) U.crowd(true);

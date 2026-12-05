@@ -231,7 +231,7 @@
         const tier = W.L[c.lg].tier; if (p === 1 && tier === 1) rep += 1.2;
         // Trainer: bei klarer Enttäuschung muss er gehen
         const miss = (p - expRank[c.id]) / n;
-        if (c.coach && !(S.car && S.car.mode === 'coach' && S.car.club === c.id) && (miss > 0.3 && R.rnd() < 0.7 || miss > 0.15 && R.rnd() < 0.25 || R.rnd() < 0.04)) { const old = c.coach; if (old.r > 55) S.coaches.push({ n: old.n, r: Math.max(45, old.r - 1), y: 0 }); c.coach = G.coach(c.lvl, c.c); if (c.rep >= 80 || c.id === S.fav) FS.news('coach', c.n + ' trennt sich von Trainer ' + old.n + '. Neuer Trainer: ' + c.coach.n + '.', 'club/' + c.id); }
+        if (Se.coachEnd) Se.coachEnd(c, miss, p); else if (c.coach && !(S.car && S.car.mode === 'coach' && S.car.club === c.id) && (miss > 0.3 && R.rnd() < 0.7 || miss > 0.15 && R.rnd() < 0.25 || R.rnd() < 0.04)) { const old = c.coach; if (old.r > 55) S.coaches.push({ n: old.n, r: Math.max(45, old.r - 1), y: 0 }); c.coach = G.coach(c.lvl, c.c); if (c.rep >= 80 || c.id === S.fav) FS.news('coach', c.n + ' trennt sich von Trainer ' + old.n + '. Neuer Trainer: ' + c.coach.n + '.', 'club/' + c.id); }
         else if (c.coach) c.coach.r = FS.clamp(c.coach.r + (miss < -0.15 ? 1 : miss > 0.2 ? -1 : 0), 40, 95);
       }
       const eu = euR[c.id]; if (eu) { const st = eu[1], bonus = { 'Sieger': 2.2, 'Finale': 1.5, 'Halbfinale': 1.1, 'Viertelfinale': 0.7, 'Achtelfinale': 0.4 }[st] || 0; rep += bonus * (eu[0] === 'UCL' ? 1 : eu[0] === 'UEL' ? 0.5 : 0.3); c.prize = (c.prize || 0) + (eu[0] === 'UCL' ? 22 : eu[0] === 'UEL' ? 8 : 4) + bonus * (eu[0] === 'UCL' ? 22 : 7); }
@@ -274,7 +274,7 @@
         const keep = p.r >= c.lvl - 9 || (age <= 23 && p.pot >= c.lvl - 3);
         const own = S.car && S.car.pid === p.id;
         if (own && keep && !p.want) { p.con = Ey + 2; S.car.note = 'Dein Vertrag bei ' + c.n + ' wurde um zwei Jahre verlängert.'; FS.news('tr', p.n + ' bleibt bei ' + c.n + ': Der Vertrag wurde bis ' + (Ey + 2) + ' verlängert. Wenn du weg willst, äußere einen Wechselwunsch.', 'career', 1); } /* Karriere: ohne Wechselwunsch verlängert der Verein von allein – sonst stünde dein Spieler plötzlich ohne Verein da */
-        else if (keep && !own && R.rnd() < 0.92) p.con = Ey + R.int(1, 4);
+        else if (keep && !own && p.nr !== Ey && R.rnd() < 0.92) p.con = Ey + R.int(1, 4);
         else { const x = c.sq.indexOf(p.id); if (x >= 0) c.sq.splice(x, 1); p.cl = 0; p.free = Ey; if (p.r >= 84) FS.news('tr', p.n + ' verlässt ' + c.n + ' ablösefrei – sein Vertrag läuft aus.', 'player/' + p.id); }
       } else if (!c) {
         const nl = natLvl[p.nat] || 60;
