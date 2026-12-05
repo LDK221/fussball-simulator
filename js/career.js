@@ -365,7 +365,7 @@
   { const o = U.prematch; U.prematch = function (f) {
     let h = o(f); if (!S.car || !Car.mine(f)) return h;
     if (S.car.mode === 'coach') { if (Car.pre) Car.pre(f); else if (Car.valid()) Car.auto(); h = h.replace('<div class="pm-go">', '<div class="pm-mine">' + (Car.preview ? Car.preview(f, 1) : '') + '<div class="b" style="margin-bottom:6px">Deine Aufstellung</div>' + Car.xiHtml() + '</div><div class="pm-go">'); }
-    else { const p = S.pl[S.car.pid]; h = h.replace('<div class="pm-go">', '<div class="pm-mine center">' + U.face(p, 40) + ' <b>Dein Spiel</b> – ' + esc(p.n) + ' steht im Kader. Der Trainer entscheidet, ob du spielst.</div><div class="pm-go">'); }
+    else { const p = S.pl[S.car.pid]; h = h.replace('<div class="pm-go">', '<div class="pm-mine center">' + U.face(p, 40) + ' <b>Dein Spiel</b> – ' + esc(p.n) + '<div class="mut small" style="margin-top:6px">' + (Car.predict ? Car.predict(p, f) : 'Der Trainer entscheidet, ob du spielst.') + '</div></div><div class="pm-go">'); }
     return h;
   }; }
   Car.afterLive = function (f, feed) {
@@ -414,7 +414,7 @@
   const nextCard = function () {
     const f = Car.next(); if (!f) return U.card('Nächstes Spiel', '<div class="mut">Im Moment steht kein Spiel im Kalender – die Saison ist für dich vorbei oder es ist Pause. Mit dem Knopf spulst du bis zu deinem nächsten Spiel vor. Kommt unterwegs ein Angebot, hält die Zeit kurz an.</div><button class="btn primary mt" data-act="cargo">Bis zum nächsten Spiel vorspulen</button>');
     const comp = S.comps[f.c] || {}, soon = f.d <= S.day + 1;
-    return U.card('Nächstes Spiel', '<div class="row wrap sp"><div><div class="mut small">' + esc(comp.n || '') + ' · ' + D.fmt(f.d) + '</div><div class="row" style="margin-top:6px;font-size:17px">' + U.team(f.h, 26) + '<span class="mut">–</span>' + U.team(f.a, 26) + '</div></div><div class="row wrap">' + (soon ? '<button class="btn primary" data-fx="' + f.id + '">Zum Spiel</button>' : '<button class="btn primary" data-act="cargo">Bis zu diesem Spiel vorspulen</button><button class="btn" data-fx="' + f.id + '">Vorschau</button>') + '</div></div>');
+    return U.card('Nächstes Spiel', '<div class="row wrap sp"><div>' + (U.fxHead ? U.fxHead(f) : '<div class="mut small">' + esc(comp.n || '') + ' · ' + D.fmt(f.d) + '</div>') + '<div class="row" style="margin-top:6px;font-size:17px">' + U.team(f.h, 26) + '<span class="mut">–</span>' + U.team(f.a, 26) + '</div></div><div class="row wrap">' + (soon ? '<button class="btn primary" data-fx="' + f.id + '">Zum Spiel</button>' : '<button class="btn primary" data-act="cargo">Bis zu diesem Spiel vorspulen</button><button class="btn" data-fx="' + f.id + '">Vorschau</button>') + '</div></div>');
   };
   // Rückblick auf die ganze Laufbahn des eigenen Spielers
   const plLauf = function (car, p) {

@@ -65,7 +65,7 @@
       const p = S.pl[e[3]], tm = esc(FS.tn(e[2] ? f.a : f.h)), nm = p ? '<b>' + esc(p.n) + '</b>' : '', sd = e[2] ? ' a' : ' h';
       if (isGoal(e)) {
         if (e[2]) ag++; else hg++; const as = S.pl[e[4]]; if (!quiet && sp < 99) snd('goal');
-        feed('goal' + sd, mm(e[0]), '<i class="cd g"></i> <b class="tor">TOR für ' + tm + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : (nm || 'Treffer') + (e[1] === 'p' ? ' verwandelt den Elfmeter' : '') + (as ? ' <span class="mut">· Vorlage ' + esc(as.n) + '</span>' : '')), hg + ':' + ag);
+        feed('goal' + sd, mm(e[0]), '<b class="tor">TOR für ' + tm + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : (nm || 'Treffer') + (e[1] === 'p' ? ' verwandelt den Elfmeter' : '') + (as ? ' <span class="mut">· Vorlage ' + esc(as.n) + '</span>' : '')), hg + ':' + ag);
         const sc = $('lvScore'); if (sc) { sc.textContent = hg + ' : ' + ag; sc.classList.remove('flash'); void sc.offsetWidth; sc.classList.add('flash'); } mark(e, 'g'); cheer(e, e[1] === 'o' ? null : p);
       } else if (e[1] === 'y') feed('card' + sd, mm(e[0]), '<i class="cd y"></i> Gelb für ' + (nm || tm) + ' <span class="mut">(' + tm + ')</span>');
       else if (e[1] === 'yr') { if (!quiet && sp < 99) snd('card'); feed('red' + sd, mm(e[0]), '<i class="cd y"></i><i class="cd r"></i> <b>Gelb-Rot!</b> ' + (nm || tm) + ' muss vom Platz <span class="mut">(' + tm + ')</span>'); mark(e, 'r'); }
@@ -98,7 +98,7 @@
       if (hold > 0) { if (--hold === 0) { const el = $('lvGoal'); if (el) el.hidden = true; } return; }
       if (pens) { // Elfmeterschießen Schuss für Schuss
         if (++pens.w % Math.max(1, Math.round(6 / sp)) !== 0) return; const k = pens.h === f.pk[0] && pens.a === f.pk[1] ? null : pens.q.shift(); if (!k) { finish(); return; }
-        if (k[1]) pens[k[0]]++; $('lvPhase').textContent = 'Elfmeterschießen ' + pens.h + ':' + pens.a; feed(k[1] ? 'goal ' + k[0] : 'info ' + k[0], 'Elfm.', (k[1] ? '<i class="cd g"></i> Drin! ' : '✗ Verschossen! ') + esc(FS.tn(k[0] === 'h' ? f.h : f.a)), pens.h + ':' + pens.a); return;
+        if (k[1]) pens[k[0]]++; $('lvPhase').textContent = 'Elfmeterschießen ' + pens.h + ':' + pens.a; feed(k[1] ? 'goal ' + k[0] : 'info ' + k[0], 'Elfm.', (k[1] ? '<span class="evt g">Tor</span> Drin! ' : '✗ Verschossen! ') + esc(FS.tn(k[0] === 'h' ? f.h : f.a)), pens.h + ':' + pens.a); return;
       }
       t = Math.min(end, t + 0.2 * sp);
       while (i < evs.length && evs[i][0] <= t) show(evs[i++]);
@@ -144,7 +144,7 @@
     const show = x => {
       const e = x[0], f = x[1], s = st[f.id], p = S.pl[e[3]], game = esc(FS.tn(f.h)) + ' – ' + esc(FS.tn(f.a)), m = e[0] > 90 && !f.et ? '90+' + (e[0] - 90) + '\'' : e[0] + '\'';
       if (isGoal(e)) { if (!done) snd('goalsm'); if (e[2]) s.a++; else s.h++; const el = $('cfs' + f.id), r = $('cf' + f.id); if (el) el.textContent = s.h + ' : ' + s.a; if (r) { r.classList.remove('flash'); void r.offsetWidth; r.classList.add('flash'); }
-        feed('goal', m, '<i class="cd g"></i> <b class="tor">TOR für ' + esc(FS.tn(e[2] ? f.a : f.h)) + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : p ? esc(p.n) : '') + ' <span class="mut">· ' + game + ' ' + s.h + ':' + s.a + '</span>'); table();
+        feed('goal', m, '<b class="tor">TOR für ' + esc(FS.tn(e[2] ? f.a : f.h)) + '!</b> ' + (e[1] === 'o' ? 'Eigentor' : p ? esc(p.n) : '') + ' <span class="mut">· ' + game + ' ' + s.h + ':' + s.a + '</span>'); table();
       } else feed('red', m, (e[1] === 'r' ? '<i class="cd r"></i> Rot' : '<i class="cd y"></i><i class="cd r"></i> Gelb-Rot') + ' für ' + (p ? esc(p.n) : '') + ' <span class="mut">· ' + game + '</span>');
     };
     const finish = () => {

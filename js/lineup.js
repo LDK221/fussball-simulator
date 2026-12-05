@@ -92,6 +92,16 @@
     return R.weighted(cands, q => (q.pos === inP.pos ? 4 : 1) * (age(q) >= 31 ? 1.5 : 1) * (yc[q.id] ? 1.8 : 1) * (Math.abs(lead) >= 3 && q.r >= X.avg + 2 ? 2.2 : 1) * (lead < 0 && q.pos === 1 ? 1.6 : 1) * (lead > 0 && lead < 3 && q.pos === 3 ? 1.6 : 1));
   };
   M.subMin = function (X, t0, et) { const lead = X._lead || 0, lo = Math.max(46, t0), hi = Math.max(t0, et ? 105 : 88); return Math.abs(lead) >= 3 ? R.int(Math.min(hi, Math.max(lo, 58)), Math.min(hi, 75)) : R.int(Math.min(hi, Math.max(lo, 55)), hi); };
+  // Einwechselspieler können treffen und vorbereiten („Joker“) und bekommen eine Note
+  M.subDone = function (p, m, side, ev, comp, nat, f, keep, RS) {
+    let gl = 0, as = 0;
+    if (!RS) { const pr = p.pos === 3 ? 0.13 : p.pos === 2 ? 0.06 : 0.015;
+      ev.forEach(e => { if (e[2] !== side || e[0] <= m || e[1] !== 'g') return;
+        if (e[3] !== p.id && e[4] !== p.id && R.rnd() < pr) { const o = S.pl[e[3]]; if (!o) return; if (nat) { if (o.i[1] > 0) o.i[1]--; if (o.t[1] > 0) o.t[1]--; p.i[1]++; p.t[1]++; } else { if (o.s[1] > 0) o.s[1]--; p.s[1]++; } if (comp.sc) { if (comp.sc[o.id] > 1) comp.sc[o.id]--; else delete comp.sc[o.id]; comp.sc[p.id] = (comp.sc[p.id] || 0) + 1; } e[3] = p.id; }
+        else if (e[4] && e[3] !== p.id && e[4] !== p.id && R.rnd() < pr * 0.9) { const o = S.pl[e[4]]; if (!o) return; if (!nat) { if (o.s[2] > 0) o.s[2]--; p.s[2]++; } if (comp.as) { if (comp.as[o.id] > 1) comp.as[o.id]--; else delete comp.as[o.id]; comp.as[p.id] = (comp.as[p.id] || 0) + 1; } e[4] = p.id; } }); }
+    ev.forEach(e => { if (e[2] === side && e[1] === 'g') { if (e[3] === p.id) gl++; else if (e[4] === p.id) as++; } });
+    if (keep) { const n = Math.round(FS.clamp(6.2 + R.gauss() * 0.4 + gl * 0.9 + as * 0.5, 4, 10) * 10); (f.sb || (f.sb = [[], []]))[side].push(p.id, n); }
+  };
   // Debüt eines Talents
   M.debut = function (p, tid) {
     if (typeof tid !== 'number' || p.s[0] !== 1 || (p.car && p.car.length) || age(p) > 19) return; const c = S.clubs[tid]; if (!c || (FS.pre && FS.pre(p)[0] > 0)) return;
