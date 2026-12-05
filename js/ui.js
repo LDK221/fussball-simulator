@@ -28,7 +28,7 @@
   U.face = function (p, size) {
     size = size || 28; const src = U.faceSrc(p), c = p.cl && S.clubs[p.cl], col = c ? c.col[0] : '2a332e', ini = p.n.split(' ').filter(Boolean).map(x => x[0]).slice(0, 2).join('').toUpperCase();
     const fb = '<span class="face ini" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size * 0.4) + 'px;background:#' + col + ';color:#' + (lum(col) > 0.6 ? '111' : 'fff') + '">' + esc(ini) + '</span>';
-    return src ? '<img class="face" src="' + src + '" width="' + size + '" height="' + size + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : fb;
+    return src ? '<img loading="lazy" decoding="async" class="face" src="' + src + '" width="' + size + '" height="' + size + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : fb;
   };
   U.crest = function (id, size) {
     size = size || 20;
@@ -37,12 +37,12 @@
     if (typeof id === 'number' && S.clubs[id]) {
       const c = S.clubs[id]; a = c.col[0]; b = c.col[1]; t = c.sn;
       // echtes Wappen – aber nur, solange der Verein noch so heißt wie in Wirklichkeit (umgebaute Vereine bekommen das gemalte Schild)
-      if (FS.LOGOS && FS.LOGOS[id]) { if (!U._cn) { U._cn = {}; (FS.DB.clubs || []).forEach(x => { U._cn[x[0]] = x[1]; }); } if (U._cn[id] === c.n) return '<img class="crest logo" src="img/logos/' + id + '.png" width="' + size + '" height="' + Math.round(size * 1.12) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'; }
+      if (FS.LOGOS && FS.LOGOS[id]) { if (!U._cn) { U._cn = {}; (FS.DB.clubs || []).forEach(x => { U._cn[x[0]] = x[1]; }); } if (U._cn[id] === c.n) return '<img loading="lazy" decoding="async" class="crest logo" src="img/logos/' + id + '.png" width="' + size + '" height="' + Math.round(size * 1.12) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'; }
     }
     const tc = lum(a) > 0.6 ? '111' : 'fff';
     return '<svg class="crest" width="' + size + '" height="' + Math.round(size * 1.12) + '" viewBox="0 0 32 36" aria-hidden="true"><path d="M3 2h26v16c0 9-7 13-13 16C10 31 3 27 3 18z" fill="#' + a + '"/><g clip-path="url(#shc)" fill="#' + b + '" opacity=".94">' + CREST[typeof id === 'number' ? (id * 7 + 3) % CREST.length : 0] + '</g><path d="M3 2h26v16c0 9-7 13-13 16C10 31 3 27 3 18z" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>' + (size >= 40 ? '<rect x="5" y="10" width="22" height="11" rx="2" fill="#' + a + '"/><text x="16" y="18.6" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="9.5" fill="#' + tc + '">' + esc(t) + '</text>' : '') + '</svg>';
   };
-  U.flag = (code, cls) => { const k = W.C[code]; return k ? '<img class="flag ' + (cls || '') + '" src="img/flags/' + k.iso + '.png" alt="' + esc(k.n) + '" title="' + esc(k.n) + '" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="flag ' + (cls || '') + '" style="display:inline-block;background:#2a332e"></span>'; };
+  U.flag = (code, cls) => { const k = W.C[code]; return k ? '<img loading="lazy" decoding="async" class="flag ' + (cls || '') + '" src="img/flags/' + k.iso + '.png" alt="' + esc(k.n) + '" title="' + esc(k.n) + '" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="flag ' + (cls || '') + '" style="display:inline-block;background:#2a332e"></span>'; };
   U.link = id => typeof id === 'number' ? 'club/' + id : FS.isNat(id) ? 'nat/' + id : '';
   U.team = (id, size, short) => { const T = FS.T(id), l = U.link(id); return '<span class="tm"' + (l ? ' data-go="' + l + '"' : '') + '>' + U.crest(id, size || 20) + '<span class="nm">' + esc(short ? T.n : T.n) + '</span></span>'; };
   U.rt = (r, cls) => '<span class="rt ' + (r >= 85 ? 'a' : r >= 78 ? 'b' : r >= 70 ? 'c' : r >= 62 ? 'd' : r >= 54 ? 'e' : '') + (cls ? ' ' + cls : '') + '">' + Math.round(r) + '</span>';
@@ -54,7 +54,7 @@
   U.tabs = (base, list, cur) => '<div class="tabs">' + list.map(t => '<button class="' + (t[0] === cur ? 'on' : '') + '" data-go="' + base + (t[0] ? '/' + t[0] : '') + '">' + t[1] + '</button>').join('') + '</div>';
   U.age = p => D.p(S.day).y - p.by;
   // Logo eines Wettbewerbs (Liga, Pokal, Turnier) – leer, wenn es keins gibt
-  U.clogo = (c, size) => { const L = FS.CLOGOS || {}, k = !c ? '' : L[c.key] ? c.key : L[c.qkey] ? c.qkey : L[c.id] ? c.id : ''; return k ? '<img class="clogo" src="img/comps/' + k + '.png" width="' + size + '" height="' + size + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' : ''; };
+  U.clogo = (c, size) => { const L = FS.CLOGOS || {}, k = !c ? '' : L[c.key] ? c.key : L[c.qkey] ? c.qkey : L[c.id] ? c.id : ''; return k ? '<img loading="lazy" decoding="async" class="clogo" src="img/comps/' + k + '.png" width="' + size + '" height="' + size + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' : ''; };
   U.cname = id => { const c = S.comps[id]; return c ? c.n : (W.L[id] ? W.L[id].n : W.TITLES[id] || id); };
   U.delta = d => !d ? '' : d > 0 ? ' <span class="up small">▲' + d + '</span>' : ' <span class="down small">▼' + (-d) + '</span>';
 

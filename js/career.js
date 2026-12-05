@@ -152,7 +152,7 @@
     car.conf = FS.clamp((car.conf == null ? 60 : car.conf) + dv, 0, 100);
   });
   Car.jobOffers = function (n, up) {
-    const car = S.car; car.jobs = car.jobs || []; const base = car.club ? S.clubs[car.club].rep : car.last ? car.last.rep : 70, lo = up ? base + 1.5 : base - 14, hi = up ? base + 9 : base - 2;
+    const car = S.car; car.jobs = car.jobs || []; const base = car.club ? S.clubs[car.club].rep : car.last ? car.last.rep : 70, ruf = car.ru == null ? 0 : (car.ru - 50) / 7, lo = up ? base + 1.5 : base - 14 + ruf, hi = up ? base + 9 + Math.max(0, ruf) : base - 2 + ruf; /* guter Ruf: bessere Vereine fragen an */
     const okc = c => c.id !== car.club && W.L[c.lg] && !(car.last && car.last.c === c.id) && !car.jobs.some(o => o.c === c.id); let cand = Object.values(S.clubs).filter(c => okc(c) && c.rep >= lo && c.rep <= hi);
     if (!cand.length && !up) cand = Object.values(S.clubs).filter(c => okc(c) && c.rep <= base).sort((a, b) => b.rep - a.rep).slice(0, 12);
     R.shuffle(cand).slice(0, n).forEach(c => car.jobs.push({ id: ++car.oid, c: c.id, exp: S.day + (up ? 40 : 90) })); if (cand.length) { car.newOffer = 1; car.note = car.note || 'Du hast ein Jobangebot.'; }

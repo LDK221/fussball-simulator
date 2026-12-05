@@ -2,7 +2,7 @@
 (function (g) {
   'use strict';
   const FS = g.FS, D = FS.D, W = FS.W, C = FS.Comp, M = FS.Match, U = FS.UI, esc = U.esc; let S = null; FS._subs.push(s => S = s);
-  const ICON = { title: '🏆', tr: '⇄', coach: '👔', inj: '✚', aw: '🥇', info: '📣' };
+  const ICON = { title: '🏆', tr: '⇄', coach: '👔', inj: '✚', aw: '🥇', info: '📣', ms: '🎉' };
   const fxOf = (comp, pred) => comp.fx.map(id => S.fx[id]).filter(f => f && (!pred || pred(f)));
   const scorers = (comp, n, key) => Object.keys(comp[key || 'sc']).map(id => [S.pl[id], comp[key || 'sc'][id]]).filter(x => x[0]).sort((a, b) => b[1] - a[1]).slice(0, n);
   U.newsList = (list) => list.length ? list.map(n => '<div class="news ' + (n[4] ? 'big' : '') + '"' + (n[3] ? ' data-go="' + esc(n[3]) + '"' : '') + '><span class="ic">' + (ICON[n[1]] || '•') + '</span><span class="tx">' + esc(n[2]) + '</span><span class="dt">' + D.short(n[0]) + '</span></div>').join('') : '<div class="empty">Noch keine Meldungen.</div>';

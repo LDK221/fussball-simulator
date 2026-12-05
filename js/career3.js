@@ -42,9 +42,9 @@
       h += (rv.lg ? line('Liga', esc(rv.lg)) : '') + (rv.cup ? line('Pokal', esc(rv.cup)) : '') + (rv.eu ? line('Europa', esc(rv.eu.replace(/^UCL/, 'Champions League').replace(/^UEL/, 'Europa League').replace(/^UECL/, 'Conference League'))) : '') +
         (rv.top ? line('Bester Torjäger', who(rv.top) + ' · ' + rv.top[2] + ' Tore') : '') + (rv.ast ? line('Die meisten Vorlagen', who(rv.ast) + ' · ' + rv.ast[2]) : '') + (rv.best ? line('Bester Spieler', who(rv.best) + ' · Note ' + U.note(rv.best[2])) : '') +
         (rv.neu ? line('Bester Neuzugang', who(rv.neu) + ' · Note ' + U.note(rv.neu[2])) : '') + (rv.yg ? line('Talent der Saison', who(rv.yg) + ' · ' + rv.yg[2] + ' Spiele') : '') +
-        line('Vertrauen des Vorstands', rv.conf[0] + ' → ' + rv.conf[1] + ' von 100') + (rv.bud != null ? line('Geld für Transfers', (rv.bud >= 0 ? '+' : '−') + String(Math.abs(rv.bud)).replace('.', ',') + ' Mio. €') : '');
+        line('Vertrauen des Vorstands', rv.conf[0] + ' → ' + rv.conf[1] + ' von 100') + (rv.ru ? line('Dein Ruf als Trainer', rv.ru[0] + ' → ' + rv.ru[1] + ' von 100') : '') + (rv.bud != null ? line('Geld für Transfers', (rv.bud >= 0 ? '+' : '−') + String(Math.abs(rv.bud)).replace('.', ',') + ' Mio. €') : '');
       if (rv.fired) h += '<div class="carnote" style="margin-top:10px">Der Verein hat sich von dir getrennt. Auf der Karriere-Seite siehst du neue Jobangebote.</div>';
-    } else if (rv.m === 'n') h += tit || '<div class="mut mb">In dieser Saison gab es keinen Titel.</div>';
+    } else if (rv.m === 'n') h += (tit || '<div class="mut mb">In dieser Saison gab es keinen Titel.</div>') + (rv.ru ? line('Dein Ruf als Trainer', rv.ru[0] + ' → ' + rv.ru[1] + ' von 100') : '');
     else {
       h += '<div class="kpis mb">' + kpi(rv.sp, 'Spiele') + kpi(rv.g, 'Tore') + kpi(rv.a, 'Vorlagen') + kpi(U.note(rv.nt), 'Note') + '</div>' + tit;
       if (rv.ok != null && rv.gt) h += '<div class="carnote" style="margin-bottom:10px">' + (rv.ok ? '✅ <b>Saisonziel erreicht:</b> ' : '❌ <b>Saisonziel verfehlt:</b> ') + esc(rv.gt) + '.</div>';
@@ -63,6 +63,6 @@
     return r; }; }
   // Karte auf der Karriere-Seite
   const card = car => { const all = car.rev || []; if (!all.length) return ''; const rv = all[all.length - 1];
-    return U.card('Saison-Rückblick', '<div class="row wrap sp"><span>Letzte Saison: <b>' + FS.seasonName(rv.y) + '</b>' + (rv.m === 'c' && rv.pos ? ' · Platz ' + rv.pos : rv.m === 'p' ? ' · ' + rv.sp + ' Spiele, ' + rv.g + ' Tore' : '') + (rv.tit && rv.tit.length ? ' · 🏆 ' + rv.tit.length : '') + '</span><button class="btn sm" data-act="carrev" data-i="-1">📋 Ansehen</button></div>'); };
+    return U.card('Saison-Rückblick', '<div class="row wrap sp"><span>Letzte Saison: <b>' + FS.seasonName(rv.y) + '</b>' + (rv.m === 'c' && rv.pos ? ' · Platz ' + rv.pos : rv.m === 'p' ? ' · ' + rv.sp + ' Spiele, ' + rv.g + ' Tore' : '') + (rv.tit && rv.tit.length ? ' · 🏆 ' + rv.tit.length : '') + (car.mode === 'coach' && car.ru != null ? ' · Ruf als Trainer: <b>' + car.ru + '</b> von 100' : '') + (car.derby ? ' · Derbys: ' + car.derby[0] + ' S, ' + car.derby[1] + ' U, ' + car.derby[2] + ' N' : '') + '</span><button class="btn sm" data-act="carrev" data-i="-1">📋 Ansehen</button></div>'); };
   ['x1', 'x3', 'x4'].forEach(k => { const o = Car[k]; Car[k] = function (car) { return (o ? o.apply(this, arguments) : '') + card(car); }; });
 })(typeof window !== 'undefined' ? window : globalThis);
