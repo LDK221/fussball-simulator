@@ -71,7 +71,7 @@
       if (n) FS.news('info', 'Vorbereitung: ' + c.n + ' bestreitet ' + n + (n === 1 ? ' Testspiel' : ' Testspiele') + ' vor dem Saisonstart.', 'career', 1); };
 
     // ---------- Elf des Spieltags ----------
-    const eds = function () { const car = S.car, me = myP(), lgs = ['GER1']; const ml = me && me.cl && S.clubs[me.cl] ? S.clubs[me.cl].lg : car && car.club && S.clubs[car.club] ? S.clubs[car.club].lg : S.fav && S.clubs[S.fav] ? S.clubs[S.fav].lg : null; if (ml && lgs.indexOf(ml) < 0) lgs.push(ml);
+    const eds = function () { const car = S.car, me = myP(), lgs = Object.keys(W.L).filter(k => W.L[k].tier === 1 && S.comps[k] && (S.comps[k].det || 0) >= 2); if (lgs.indexOf('GER1') < 0) lgs.push('GER1'); const ml = me && me.cl && S.clubs[me.cl] ? S.clubs[me.cl].lg : car && car.club && S.clubs[car.club] ? S.clubs[car.club].lg : S.fav && S.clubs[S.fav] ? S.clubs[S.fav].lg : null; if (ml && lgs.indexOf(ml) < 0) lgs.push(ml);
       lgs.forEach(lg => { const comp = S.comps[lg]; if (!comp || !comp.fx) return; const R0 = (S.edsR || (S.edsR = {}))[lg] || 0, byR = {}; comp.fx.forEach(id => { const f = S.fx[id]; if (f && f.r > R0) (byR[f.r] || (byR[f.r] = [])).push(f); });
         const r = R0 + 1, fx = byR[r]; if (!fx || !fx.every(f => f.done)) return; S.edsR[lg] = r; const l = []; fx.forEach(f => { if (f.l) for (let s = 0; s < 2; s++) for (let i = 0; i < f.l[s].length; i += 2) { const p = S.pl[f.l[s][i]]; if (p) l.push([f.l[s][i + 1], p]); } }); if (l.length < 60) return;
         l.sort((a, b) => b[0] - a[0]); const xi = []; [[0, 1], [1, 4], [2, 3], [3, 3]].forEach(q => l.filter(x => x[1].pos === q[0]).slice(0, q[1]).forEach(x => xi.push([x[1].id, x[0]])));
@@ -92,7 +92,7 @@
     const r = o.apply(this, arguments);
     try { for (const t in tk) { const c = S.clubs[t]; if (c) { const inc = r1(tk[t] * 4 / 1e6); c.bud += inc; if (c.fin) c.fin.tk = inc; } }
       if (aw) { const L = S.lgaw || (S.lgaw = {}); Object.keys(aw).forEach(lg => { (L[lg] || (L[lg] = [])).push(aw[lg]); if (L[lg].length > 25) L[lg].shift(); const x = aw[lg], ml = me && me.cl && S.clubs[me.cl] ? S.clubs[me.cl].lg : null; if (x.g && (lg === 'GER1' || lg === ml || (me && x.g[0] === me.id))) FS.news('aw', (me && x.g[0] === me.id ? 'Du bist' : x.g[1] + ' ist') + ' Torschützenkönig der ' + x.n + ' ' + FS.seasonName(Y) + ' (' + x.g[3] + ' Tore).', 'comp/' + lg, me && x.g[0] === me.id ? 1 : 0); }); }
-      if (me && me.ret && !wasRet) { const l = FS.fame ? FS.fame(200) : [], i = l.findIndex(x => x[1].id === me.id); FS.news('aw', 'Abschied: ' + me.n + ' beendet seine Karriere nach ' + G.apps(me) + ' Spielen und ' + G.goals(me) + ' Toren. Beim letzten Heimspiel wurde er von den Fans mit stehendem Applaus verabschiedet.' + (i >= 0 ? ' In der Ruhmeshalle steht er auf Platz ' + (i + 1) + '.' : ''), 'history/ruhm', 1); }
+      if (me && me.ret && !wasRet) { const l = FS.fame ? FS.fame(200) : [], i = l.findIndex(x => x[1].id === me.id); FS.news('aw', 'Abschied: ' + me.n + ' beendet seine Karriere nach ' + G.apps(me) + ' Spielen und ' + G.goals(me) + ' Toren..' + (i >= 0 ? ' In der Ruhmeshalle steht er auf Platz ' + (i + 1) + '.' : ''), 'history/ruhm', 1); }
       FS.shrink(); } catch (e) { if (typeof console !== 'undefined') console.error(e); }
     return r; }; }
 
@@ -107,6 +107,7 @@
     let rout = null, rv = 3; pool.forEach(f => { const d = Math.abs(f.hg - f.ag); if (d > rv) { rv = d; rout = f; } }); const sc = {}; let man = null; pool.forEach(f => (f.ev || []).forEach(e => { if (e[1] === 'g' || e[1] === 'p') { const k = e[3] + ':' + f.id; sc[k] = (sc[k] || 0) + 1; if (!man || sc[k] > man[1]) man = [e[3], sc[k], f]; } })); if (man && man[1] < 2) man = null;
     return { d: ld, n: fx.length, top: top, sur: sur, rout: rout, man: man }; };
 
+  const headline = FS.headline = P => { const f = P.sur || P.top, w = f.w != null ? f.w : f.hg > f.ag ? f.h : f.ag > f.hg ? f.a : null, l = w === f.h ? f.a : f.h; if (P.sur) return FS.tn(w) + ' überrascht ' + FS.tn(l); if (w == null) return FS.tn(f.h) + ' und ' + FS.tn(f.a) + ' trennen sich ' + f.hg + ':' + f.ag; const d = Math.abs(f.hg - f.ag); return FS.tn(w) + (d >= 3 ? ' fegt ' + FS.tn(l) + ' vom Platz' : d === 1 ? ' ringt ' + FS.tn(l) + ' nieder' : ' schlägt ' + FS.tn(l)); };
   // =====================================================================================================
   const U = FS.UI; if (!U || typeof document === 'undefined') return;
   const esc = U.esc, $ = id => document.getElementById(id), done = msg => { FS.Store.save(); U.render(true); if (msg) U.toast(msg); }, kpi = (v, t) => '<div class="kpi"><b>' + v + '</b><span>' + t + '</span></div>';
@@ -132,7 +133,6 @@
   // Zeitung zum Spieltag
   const QW = ['„Die Mannschaft hat heute alles reingeworfen. Auf diese Leistung können wir aufbauen.“', '„Wir waren von der ersten Minute an da. So muss man in solchen Spielen auftreten.“', '„Ich bin stolz auf die Jungs. Aber wir bleiben auf dem Boden.“'], QD = ['„Mit dem Punkt müssen wir leben. Beide hatten ihre Chancen.“', '„Ein Unentschieden, das am Ende in Ordnung geht.“'];
   const fxLine = f => '<div class="pfx" data-fx="' + f.id + '">' + U.team(f.h, 22) + '<b>' + f.hg + ' : ' + f.ag + '</b>' + U.team(f.a, 22) + '<span class="mut small">' + esc((S.comps[f.c] || {}).n || '') + (f.pk ? ' · i. E. ' + f.pk[0] + ':' + f.pk[1] : f.et ? ' · n. V.' : '') + '</span></div>';
-  const headline = P => { const f = P.sur || P.top, w = f.w != null ? f.w : f.hg > f.ag ? f.h : f.ag > f.hg ? f.a : null, l = w === f.h ? f.a : f.h; if (P.sur) return FS.tn(w) + ' überrascht ' + FS.tn(l); if (w == null) return FS.tn(f.h) + ' und ' + FS.tn(f.a) + ' trennen sich ' + f.hg + ':' + f.ag; const d = Math.abs(f.hg - f.ag); return FS.tn(w) + (d >= 3 ? ' fegt ' + FS.tn(l) + ' vom Platz' : d === 1 ? ' ringt ' + FS.tn(l) + ' nieder' : ' schlägt ' + FS.tn(l)); };
   U.pages.zeitung = function () { const P = FS.paper(); if (!P) return '<h1>Zeitung</h1><div class="card empty">Es wurde noch nicht gespielt. Die erste Ausgabe erscheint nach dem ersten Spieltag.</div>';
     const f = P.top, w = f.w != null ? f.w : f.hg > f.ag ? f.h : f.ag > f.hg ? f.a : null, wc = typeof (w != null ? w : f.h) === 'number' ? S.clubs[w != null ? w : f.h] : null, co = wc && wc.coach ? wc.coach.n : 'Der Trainer', q = (w != null ? QW : QD)[Math.floor(hash(f.id) * (w != null ? QW.length : QD.length))];
     let h = '<div class="paper"><div class="pp-top"><span>Fußball-Welt · Die Zeitung</span><span>' + D.fmt(P.d) + '</span></div><h1>' + esc(headline(P)) + '</h1><div class="mut">' + P.n + ' Spiele in den letzten Tagen – das Wichtigste auf einen Blick.</div>';
