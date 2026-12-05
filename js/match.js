@@ -4,6 +4,7 @@
   const FS = g.FS, R = FS.R; let S = null; FS._subs.push(s => S = s);
   const M = FS.Match = {}; M.after = [];
   const BASE = 1.2, K = 0.072;
+  const SQ = x => { const a = Math.abs(x); return a <= 0.55 ? x : (x < 0 ? -1 : 1) * (0.55 + (a - 0.55) * 0.7); }; /* sehr große Unterschiede wirken etwas schwächer: weniger Kantersiege */
   const FORM = [[4, 3, 3], [4, 4, 2], [3, 5, 2], [4, 5, 1], [3, 4, 3], [5, 3, 2]];
 
   // Kader eines Teams (Verein oder Nationalelf)
@@ -22,6 +23,7 @@
       let e = p.r + (peek ? 0 : R.gauss() * 1.3) + (!peek && M.mod ? M.mod(p) * 2 : 0); /* Karriere: auch andere Trainer schonen müde Spieler */ if (rot && !peek && R.rnd() < rot) e -= 25;
       by[p.pos].push([e, p]);
     }
+    if (!peek && M.adjust) M.adjust(by, tid, T);
     for (let k = 0; k < 4; k++) by[k].sort((a, b) => b[0] - a[0]);
     // Karriere: der Trainer hat die Elf selbst aufgestellt – diese Spieler kommen in jeder Reihe zuerst
     const cu = !peek && M.lineups && M.lineups[tid] ? M.lineups[tid] : null;
@@ -83,13 +85,16 @@
     let rotH = comp.friendly ? 0.3 : nat ? 0.03 : 0.13, rotA = rotH;
     if (comp.cup) { const dh = FS.T(f.h).r - FS.T(f.a).r; if (dh > 7) rotH = 0.3; else if (dh < -7) rotA = 0.3; }
     if (M.fitOf && S.car) { rotH *= 0.25; rotA *= 0.25; } /* Karriere: dort zwingt die Fitness alle Trainer zum Rotieren – die zufällige Rotation fällt fast weg */
-    const A = M.xi(f.h, rotH), B = M.xi(f.a, rotA);
+    if (M.rot) { rotH = M.rot(rotH, f, comp, f.h, f.a); rotA = M.rot(rotA, f, comp, f.a, f.h); }
+    M.ctx = { f: f, comp: comp };
+    const A = M.xi(f.h, rotH), B = M.xi(f.a, rotA); M.ctx = null;
+    if (!nat) { const dd = M.now || S.day; A.p.forEach(p => { p.ls = dd; }); B.p.forEach(p => { p.ls = dd; }); }
     // Fortsetzung nach einem Eingriff des Trainers: alles bis Minute RS.t steht fest, nur der Rest wird neu gespielt
     const RS = M.resume && M.resume.id === f.id ? M.resume : null, frac = RS ? Math.max(0, 93 - RS.t) / 93 : 1, t0 = RS ? Math.min(92, RS.t + 1) : 1;
     const hadv = f.n ? 0 : 1.7, dh = RS && RS.fm ? RS.fm[0] : R.gauss() * 2.1, da = RS && RS.fm ? RS.fm[1] : R.gauss() * 2.1; M.lastForm = [dh, da];
     let cupA = 0, cupB = 0; if (comp.cup && !f.n) { const d = A.att + A.def - B.att - B.def; if (d < -10) cupA = 1.6; } // Pokal: der Kleine wächst zu Hause über sich hinaus
-    let lh = BASE * Math.exp(FS.clamp(K * ((A.att + dh + hadv + cupA) - (B.def + da)), -1.7, 1.5));
-    let la = BASE * Math.exp(FS.clamp(K * ((B.att + da + cupB) - (A.def + dh + hadv * 0.6 + cupA)), -1.7, 1.5));
+    let lh = BASE * Math.exp(SQ(FS.clamp(K * ((A.att + dh + hadv + cupA) - (B.def + da)), -1.7, 1.5)));
+    let la = BASE * Math.exp(SQ(FS.clamp(K * ((B.att + da + cupB) - (A.def + dh + hadv * 0.6 + cupA)), -1.7, 1.5)));
     // Taktik des selbst geführten Teams: m = Ausrichtung (0 defensiv, 1 normal, 2 offensiv), s = Spielweise (0 ausgewogen, 1 Pressing, 2 Konter, 3 Ballbesitz)
     let cardX = [1, 1];
     [[A, B, 0], [B, A, 1]].forEach(x => { const tc = (x[0].cu && x[0].cu.tac) || (M.kiTac && x[1].cu && x[1].cu.tac && !x[0].virt ? M.kiTac(x[0], x[1], x[2], f) : null); if (!tc) return; /* Karriere: auch der Gegner wählt eine passende Taktik */ let own = 1, opp = 1; const stronger = x[0].att + x[0].def > x[1].att + x[1].def + 1.5, weaker = x[0].att + x[0].def < x[1].att + x[1].def - 1.5;
@@ -107,13 +112,14 @@
       for (let i = 0; i < ny; i++) {
         let p = R.weighted(X.p, q => off[q.id] ? 0 : CW[q.pos] * (yc[q.id] ? 0.25 : 1)); if (!p) break;
         if (yc[p.id]) { const m2 = Math.min(94, Math.max(RS ? t0 : 0, yc[p.id] + R.int(4, 40))); ev.push([m2, 'yr', side, p.id, 0]); off[p.id] = 1; if (!nat) { p.s[5]++; p.s[6]++; p.sus = 1; } }
-        else { const m1 = RS ? R.int(Math.min(89, t0), 90) : R.int(8, 88); yc[p.id] = m1; ev.push([m1, 'y', side, p.id, 0]); if (!nat) p.s[5]++; }
+        else { const m1 = RS ? R.int(Math.min(89, t0), 90) : R.int(8, 88); yc[p.id] = m1; ev.push([m1, 'y', side, p.id, 0]); if (!nat) { p.s[5]++; if (comp.lg && p.s[5] % 5 === 0) p.sus = 1; /* fünfte Gelbe: ein Spiel Sperre */ } }
       }
       if (R.rnd() < 0.035 * frac) { const p = R.weighted(X.p, q => off[q.id] || yc[q.id] ? 0 : CW[q.pos]); if (p) { off[p.id] = 1; ev.push([RS ? R.int(Math.min(89, t0), 90) : R.int(20, 90), 'r', side, p.id, 0]); if (!nat) { p.s[6]++; p.sus = 1; } } }
     });
     const redMin = [0, 0]; ev.forEach(e => { if ((e[1] === 'r' || e[1] === 'yr') && (!redMin[e[2]] || e[0] < redMin[e[2]])) redMin[e[2]] = e[0]; }); if (RS) RS.ev.forEach(e => { if ((e[1] === 'r' || e[1] === 'yr') && (!redMin[e[2]] || e[0] < redMin[e[2]])) redMin[e[2]] = e[0]; });
     redMin.forEach((m, side) => { if (!m) return; const sh = FS.clamp((93 - Math.max(m, t0 - 1)) / Math.max(1, 94 - t0), 0, 1), own = 1 - 0.32 * sh, opp = 1 + 0.38 * sh; if (side === 0) { lh *= own; la *= opp; } else { la *= own; lh *= opp; } });
     let hg = F ? F.h : R.poisson(lh * frac), ag = F ? F.a : R.poisson(la * frac);
+    if (!F && !RS && M.shape) { const x = M.shape(hg, ag); hg = x[0]; ag = x[1]; }
     addGoals(f, 0, A, hg, t0, 93, ev, tally); addGoals(f, 1, B, ag, t0, 93, ev, tally);
     if (RS) RS.ev.forEach(e => { ev.push(e.slice()); if (e[1] === 'g' || e[1] === 'p' || e[1] === 'o') { if (e[2]) ag++; else hg++; if (e[3]) tally.g[e[3]] = (tally.g[e[3]] || 0) + 1; if (e[4] && e[1] === 'g') tally.a[e[4]] = (tally.a[e[4]] || 0) + 1; }
       else { const q = S.pl[e[3]]; if (!q) return; if (e[1] === 'y') { if (!nat) q.s[5]++; } else if (e[1] === 'yr') { if (!nat) { q.s[5]++; q.s[6]++; q.sus = 1; } } else if (e[1] === 'r') { if (!nat) { q.s[6]++; q.sus = 1; } } else if (e[1] === 'i') { if (!M.now || M.now <= S.day + 1) q.inj = S.day + e[4]; } } });
@@ -160,9 +166,9 @@
         if (gl && comp.sc) comp.sc[p.id] = (comp.sc[p.id] || 0) + gl;
         if (as && comp.as) comp.as[p.id] = (comp.as[p.id] || 0) + as;
       }
-      const nb = X.cu && X.cu.own ? 0 : Math.max(0, Math.min(X.bench.length, 3 + (f.et ? 1 : 0)) - (RS ? RS.used[side] : 0)); // Einwechselspieler (beim selbst geführten Team wechselt nur der Trainer)
-      if (nb) { const subs = R.shuffle(X.bench.filter(p => p.pos > 0 && !(RS && RS.gone[p.id]))).slice(0, nb); subs.forEach(p => { if (nat) p.i[0]++; else p.s[0]++; });
-        if (M.keep && f.ev) { const gone = {}; subs.forEach(p => { let m = R.int(Math.max(46, t0), Math.max(t0, f.et ? 105 : 86)); const lastEv = {}; ev.forEach(e => { if (e[2] === side) { lastEv[e[3]] = Math.max(lastEv[e[3]] || 0, e[0]); if (e[4] && e[1] === 'g') lastEv[e[4]] = Math.max(lastEv[e[4]] || 0, e[0]); } }); let out = R.pick(X.p.filter(q => q.pos > 0 && !gone[q.id] && (lastEv[q.id] || 0) < m && !ev.some(e => e[3] === q.id && (e[1] === 'r' || e[1] === 'yr' || e[1] === 's'))));
+      const nb = X.cu && X.cu.own ? 0 : Math.max(0, Math.min(X.bench.length, (M.subN ? M.subN() : 3) + (f.et ? 1 : 0)) - (RS ? RS.used[side] : 0)); // Einwechselspieler (beim selbst geführten Team wechselt nur der Trainer)
+      if (nb) { const subs = M.subPick ? M.subPick(X, side, nb, ev, f, RS, side ? f.a : f.h) : R.shuffle(X.bench.filter(p => p.pos > 0 && !(RS && RS.gone[p.id]))).slice(0, nb); subs.forEach(p => { if (nat) p.i[0]++; else { p.s[0]++; if (M.debut) M.debut(p, side ? f.a : f.h); } });
+        if (M.keep && f.ev) { const gone = {}; subs.forEach(p => { let m = M.subMin ? M.subMin(X, t0, f.et) : R.int(Math.max(46, t0), Math.max(t0, f.et ? 105 : 86)); const lastEv = {}; ev.forEach(e => { if (e[2] === side) { lastEv[e[3]] = Math.max(lastEv[e[3]] || 0, e[0]); if (e[4] && e[1] === 'g') lastEv[e[4]] = Math.max(lastEv[e[4]] || 0, e[0]); } }); const oc = X.p.filter(q => q.pos > 0 && !gone[q.id] && (lastEv[q.id] || 0) < m && !ev.some(e => e[3] === q.id && (e[1] === 'r' || e[1] === 'yr' || e[1] === 's'))); let out = M.subOut ? M.subOut(oc, p, X, ev, side) : R.pick(oc);
           { const hq = ev.filter(e => e[1] === 'i' && e[2] === side && e[0] >= t0 - 1 && e[0] < 90 && !gone[e[3]] && (lastEv[e[3]] || 0) <= e[0])[0], hp = hq && X.p.filter(q => q.id === hq[3] && q.pos > 0 && q.pos === p.pos)[0] || (hq && X.p.filter(q => q.id === hq[3] && q.pos > 0)[0]); if (hp) { out = hp; m = hq[0] + 1; } } // wer sich verletzt, wird sofort ausgewechselt
           if (out) { gone[out.id] = 1; ev.push([m, 's', side, p.id, out.id]); } }); }
       }

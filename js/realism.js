@@ -175,7 +175,8 @@
   };
   Car.ptabs = function (car, tab, head, main, offers, laufH, nOff) {
     const T = [['', 'Übersicht'], ['angebote', 'Angebote' + (nOff ? ' (' + nOff + ')' : '')], ['laufbahn', 'Laufbahn']], cur = T.some(x => x[0] === tab) ? tab : '';
-    return head + tabsNav(T, cur) + (cur === 'angebote' ? offers : cur === 'laufbahn' ? laufH : inbox(0) + main);
+    const hint = nOff && cur === '' ? '<div class="carnote good row wrap sp"><span>Du hast <b>' + nOff + (nOff === 1 ? ' Angebot' : ' Angebote') + '</b> von Vereinen. Solange du nicht antwortest, läuft die Zeit normal weiter.</span><button class="btn sm primary" data-go="career/angebote">Angebote ansehen</button></div>' : '';
+    return head + tabsNav(T, cur) + (cur === 'angebote' ? offers : cur === 'laufbahn' ? laufH : hint + inbox(0) + main);
   };
   // Vereinsseite: Trainer mit Alter, Stil und Rückhalt, dazu die Transfer-Linie
   { const o = U.pages.club; U.pages.club = function (id) { let h = o.apply(this, arguments); const c = S.clubs[+id]; if (!c || !c.coach || typeof h !== 'string') return h;
